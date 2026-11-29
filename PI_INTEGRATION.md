@@ -1,6 +1,6 @@
 # Pi Network Integration — Quiz Master Rwanda
 
-Release: 4.5.0
+Release: 4.5.1
 
 ## Implemented in this repository
 
@@ -9,6 +9,7 @@ Release: 4.5.0
 - Optional Pi authentication requesting the `username` scope only.
 - Server-side token verification through `GET https://api.minepi.com/v2/me`.
 - Vercel function: `POST /api/pi/verify`.
+- Pi authentication now times out after 45 seconds with retry guidance; backend verification times out after 12 seconds.
 - Access tokens are not intentionally persisted in localStorage, sessionStorage, cookies or the app database.
 - The app remains usable for basic quiz learning without a Pi account.
 - No Pi payment flow is included because this release does not sell paid access, goods or services.
@@ -49,5 +50,8 @@ Release: 4.5.0
 - Payments: https://developers.minepi.com/docs/accept-payment/Payments
 
 ## Limitations
+
+The current implementation verifies the Pi identity for the current page session; it does not create a persistent app session or synchronize quiz progress across devices. Add that only with an intentional server-side session and database design.
+
 
 This repository update cannot complete Developer KYC, verify the Pi Developer Portal app URL, approve a wallet, change a listing status, or submit an application on the developer's behalf. It also cannot guarantee Ecosystem Listing approval. These actions must be completed in the developer's Pi account.

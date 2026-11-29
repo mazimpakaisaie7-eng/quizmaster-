@@ -1,6 +1,6 @@
 # Quiz Master Rwanda 🇷🇼
 
-**Release:** 4.5.0  
+**Release:** 4.5.1  
 **Live website:** https://quizmaster-liard-five.vercel.app/  
 **GitHub:** https://github.com/mazimpakaisaie7-eng/quizmaster-
 
@@ -128,7 +128,7 @@ Website: https://quizmaster-liard-five.vercel.app/
 **Learn • Practise • Improve**
 
 
-## Pi Network integration — release 4.5.0
+## Pi Network integration — release 4.5.1
 
 This release adds an optional Pi Browser sign-in flow:
 
@@ -144,3 +144,15 @@ See `PI_INTEGRATION.md` for deployment, security, Developer Portal and listing c
 ### Pi Developer Portal actions still required
 
 The developer must use their own Pi account to confirm KYC, registered app URL, Mainnet configuration, app information, repository/license declarations and Ecosystem Listing submission. A code archive cannot complete those account-level actions or guarantee review approval.
+
+
+## Google measurement and advertising (v4.5.3)
+
+- Google Analytics 4 uses the Google tag / Measurement ID `G-3FP8R0NDZN` on the public content pages.
+- Google AdSense uses Auto ads with publisher ID `ca-pub-2666698676518429` on the public content pages.
+- There are no manually positioned AdSense ad units and no `data-ad-slot` values in this release. Google Auto ads decides whether and where an ad can appear.
+- The offline fallback page intentionally has no analytics or advertising code.
+- `ads.txt` authorizes the publisher record already supplied for this project.
+- Google Tag Manager was removed from page markup in this release because the GTM container configuration was not available for verification. The direct Google tag is used for a single, clear GA4 installation and Tag Assistant detection.
+
+After deployment, verify the GA4 property in Realtime and connect Tag Assistant to the production URL. In AdSense, enable Auto ads for this site and save the site-level settings. Google may choose not to show ads on pages or visits where it considers an ad unsuitable; adding code does not guarantee approval or ad serving.

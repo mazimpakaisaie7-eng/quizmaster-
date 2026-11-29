@@ -1,7 +1,7 @@
 /* Quiz Master Rwanda — Pi Network Authentication
- * Release 4.5.0
- * Access tokens are used in memory and sent to the same-origin verifier.
- * They are never written to localStorage, sessionStorage, cookies or logs.
+ * Release 4.5.1
+ * Pi access tokens stay in memory and are sent only to the same-origin verifier.
+ * They are never written to browser storage or intentionally logged.
  */
 (() => {
   "use strict";
@@ -11,6 +11,9 @@
   const account = document.getElementById("piAccountName");
 
   if (!button || !status) return;
+
+  const AUTH_TIMEOUT_MS = 45000;
+  const VERIFY_TIMEOUT_MS = 12000;
 
   let initialized = false;
   let busy = false;
@@ -24,13 +27,17 @@
     busy = value;
     button.disabled = value;
     button.textContent = value ? "Connecting to Pi…" : "Sign in with Pi";
+    button.setAttribute("aria-busy", value ? "true" : "false");
   }
 
   function initPi() {
     if (initialized) return true;
 
     if (!window.Pi || typeof window.Pi.init !== "function") {
-      setStatus("Pi sign-in is available inside Pi Browser. You can still use the quiz in this browser.", "notice");
+      setStatus(
+        "Pi sign-in is available inside Pi Browser. You can still use the quiz without signing in.",
+        "notice"
+      );
       return false;
     }
 
@@ -38,11 +45,25 @@
       window.Pi.init({ version: "2.0", sandbox: false });
       initialized = true;
       return true;
-    } catch (error) {
-      console.warn("[Quiz Master] Pi SDK initialization failed.");
-      setStatus("Pi sign-in could not start. Open this app in Pi Browser and try again.", "error");
+    } catch (_) {
+      setStatus(
+        "Pi SDK could not initialize. Update Pi Browser, reload this page and try again.",
+        "error"
+      );
       return false;
     }
+  }
+
+  function withTimeout(promise, milliseconds, message) {
+    let timer;
+
+    const timeout = new Promise((_, reject) => {
+      timer = window.setTimeout(() => reject(new Error(message)), milliseconds);
+    });
+
+    return Promise.race([promise, timeout]).finally(() => {
+      window.clearTimeout(timer);
+    });
   }
 
   async function verifyWithServer(accessToken) {
@@ -54,13 +75,18 @@
       },
       credentials: "same-origin",
       cache: "no-store",
-      body: JSON.stringify({})
+      signal: AbortSignal.timeout(VERIFY_TIMEOUT_MS),
+      body: "{}"
     });
 
     const result = await response.json().catch(() => ({}));
-    if (!response.ok || !result.verified) {
-      throw new Error(result.message || "Pi could not verify this account.");
+
+    if (!response.ok || result.verified !== true || !result.user || !result.user.uid) {
+      throw new Error(
+        result.message || `Server verification failed (HTTP ${response.status}).`
+      );
     }
+
     return result.user;
   }
 
@@ -69,42 +95,69 @@
     if (!initPi()) return;
 
     setBusy(true);
-    setStatus("Requesting secure Pi authentication…", "info");
+    setStatus(
+      "Requesting Pi authentication. Approve the request in Pi Browser if prompted…",
+      "info"
+    );
+
+    let accessToken = "";
 
     try {
-      const auth = await window.Pi.authenticate(
-        ["username"],
-        (incompletePayment) => {
-          // Quiz Master does not currently sell paid features or initiate Pi payments.
-          // If a prior integration ever left a payment incomplete, do not silently fulfil it.
-          console.warn("[Quiz Master] An incomplete Pi payment was reported. No automatic fulfilment was performed.");
-          setStatus("Pi reported an incomplete payment from an earlier session. Please contact support before retrying any related purchase.", "notice");
-        }
+      const auth = await withTimeout(
+        window.Pi.authenticate(
+          ["username"],
+          () => {
+            // This app has no purchase or payment feature. Do not pretend to
+            // complete a payment from an unrelated or earlier integration.
+            setStatus(
+              "Pi reported an incomplete payment. Quiz Master has no payment feature; contact support if you previously started a purchase.",
+              "notice"
+            );
+          }
+        ),
+        AUTH_TIMEOUT_MS,
+        "Pi authentication timed out. Check Pi Browser, your internet connection and the app's Developer Portal configuration, then retry."
       );
 
-      if (!auth || !auth.accessToken) {
-        throw new Error("Pi authentication did not return an access token.");
+      accessToken = auth && typeof auth.accessToken === "string"
+        ? auth.accessToken
+        : "";
+
+      if (!accessToken) {
+        throw new Error("Pi did not return an access token. Please retry in Pi Browser.");
       }
 
-      const verifiedUser = await verifyWithServer(auth.accessToken);
+      setStatus("Pi responded. Verifying your Pioneer account securely…", "info");
+
+      const verifiedUser = await verifyWithServer(accessToken);
 
       if (account) {
-        account.textContent = verifiedUser.username ? `Signed in as ${verifiedUser.username}` : "Pi account verified";
+        account.textContent = verifiedUser.username
+          ? `Signed in as ${verifiedUser.username}`
+          : "Pi account verified";
       }
-      setStatus("Pi account successfully verified. You can continue learning.", "success");
+
+      setStatus(
+        "Pi account successfully verified. You can continue learning.",
+        "success"
+      );
       button.textContent = "Pi account verified";
       button.disabled = true;
-
-      // Do not persist the access token or user identifier in browser storage.
-      auth.accessToken = null;
+      button.setAttribute("aria-busy", "false");
     } catch (error) {
-      console.warn("[Quiz Master] Pi sign-in was not completed:", error && error.message ? error.message : "unknown error");
-      setStatus(error && error.message ? error.message : "Pi sign-in was not completed. Please try again in Pi Browser.", "error");
+      const message = error && error.message
+        ? error.message
+        : "Pi sign-in was not completed. Please retry in Pi Browser.";
+
+      setStatus(message, "error");
       setBusy(false);
+    } finally {
+      // Drop the in-memory reference as soon as verification is finished.
+      accessToken = "";
     }
   });
 
-  // Initialize only when the Pi SDK is available; non-Pi browsers remain usable.
+  // The SDK script is loaded in index.html before this deferred script runs.
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initPi, { once: true });
   } else {

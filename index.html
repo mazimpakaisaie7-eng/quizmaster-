@@ -59,23 +59,6 @@
     "url": "https://quizmaster-liard-five.vercel.app/"
   }
   </script>
-
-
-  <!-- Google AdSense: homepage placement only -->
-  <script async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2666698676518429"
-    crossorigin="anonymous"></script>
-
-  <!-- Google Tag Manager -->
-  <script>
-  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-KQJCNKFL');
-  </script>
-  <!-- End Google Tag Manager -->
-
 <style>
     :root {
       --bg: #071426;
@@ -850,17 +833,24 @@
   </style>
   <!-- Official Pi Network SDK -->
   <script src="https://sdk.minepi.com/pi-sdk.js"></script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FP8R0NDZN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3FP8R0NDZN');
+  </script>
+
+  <!-- Google AdSense Auto ads: Google chooses placements automatically. No manual ad unit. -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2666698676518429"
+    crossorigin="anonymous"></script>
+
 </head>
 
 <body>
-
-<!-- Google Tag Manager (noscript) -->
-<noscript>
-  <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQJCNKFL"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe>
-</noscript>
-<!-- End Google Tag Manager (noscript) -->
-
 <header class="app-header">
   <div class="brand"><span class="brand-trophy" aria-hidden="true">🏆</span><span>Quiz Master <strong>Rwanda</strong></span></div>
 
@@ -988,10 +978,7 @@
           Loading questions...
         </p>
       </div>
-
-      <!-- AdSense Auto ads are controlled from the AdSense account; no manual unit is placed beside game controls. -->
-    </div>
-  </section>
+</section>
 
   <!-- QUIZ SCREEN -->
   <section class="screen" id="quizScreen">
