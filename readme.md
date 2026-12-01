@@ -1,4 +1,4 @@
-# Quiz Master Rwanda — v4.6.0
+# Quiz Master Rwanda — v4.6.1
 
 Bilingual learning and quiz Progressive Web App for road safety, road signs and general knowledge.
 
@@ -54,8 +54,3 @@ Do not delete the existing GitHub repository or Vercel project.
 The 100 sign illustrations are original educational drawings of common international sign concepts. They are not a complete official Rwanda sign catalogue and are not certified reproductions of the full Rwanda Standard. The four road-scene images are generated illustrations, not photographs of actual named locations. Sign designs and legal effects can vary by jurisdiction. Learners must follow the actual signs installed on the road, current local law and instructions from authorised officers.
 
 Mock tests are practice assessments, not official driving examinations or guarantees of passing. Static source checks cannot guarantee every runtime scenario, Pi platform approval, AdSense approval or compatibility with every phone/browser. Test a Vercel preview on the target device before production deployment.
-
-
-## Smart Study Helper — v4.6.2
-
-The built-in Smart Study Helper searches the app's local questions, articles, road-sign catalogue and road-safety lessons. It does not call OpenAI or another paid AI API, does not require an API key, and can work offline after its learning files have been cached. It retrieves relevant learning material; it is not a free-form generative AI system and does not replace current official traffic laws or instructions.

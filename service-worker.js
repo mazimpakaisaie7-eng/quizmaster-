@@ -26,7 +26,7 @@
    ========================================================= */
 
 const CACHE_PREFIX = "quizmaster-cache-";
-const CACHE_VERSION = "4.6.2";
+const CACHE_VERSION = "4.6.1";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* =========================================================
@@ -45,9 +45,6 @@ const APP_SHELL = [
 
   "./questions.js",
   "./road-signs.js",
-  "./ai-tutor.js",
-  "./questions.json",
-  "./articles.json",
   "./road-signs.json",
   "./road-lessons.json",
   "./road-scenarios/signalised-junction.webp",

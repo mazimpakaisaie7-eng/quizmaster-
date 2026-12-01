@@ -44,3 +44,12 @@ The 100 sign illustrations are original learning drawings and common internation
 - `questions.json` — 839-question bank.
 - `service-worker.js` — PWA offline cache.
 - `AUDIT_REPORT.md` — audit scope and limitations.
+
+
+## Release 4.6.1 visual update (1 December 2026)
+
+- Refined the interface to a white and green learning palette with technology blue accents.
+- Kept black/dark text for readability and reserved red for error/wrong-answer states.
+- Updated compact mobile home quick links and cache version to 4.6.1.
+- No AI service/API credentials or new paid features are included in this visual-only release.
+- The existing 4.6.0 learning content and Pi/GA4/AdSense integrations are retained; live provider behaviour still requires deployment testing.

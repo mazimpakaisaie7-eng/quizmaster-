@@ -57,3 +57,12 @@ The four road-scene images are original generated educational illustrations. The
 ## Not certified by static checks
 
 A static archive audit cannot guarantee 100% runtime behaviour across all phones/browsers, live Pi authentication, Google AdSense approval, or official driving-test equivalence. Deploy to a Vercel preview and test on the target phone before replacing the production deployment.
+
+
+## Release 4.6.1 visual update (1 December 2026)
+
+- Refined the interface to a white and green learning palette with technology blue accents.
+- Kept black/dark text for readability and reserved red for error/wrong-answer states.
+- Updated compact mobile home quick links and cache version to 4.6.1.
+- No AI service/API credentials or new paid features are included in this visual-only release.
+- The existing 4.6.0 learning content and Pi/GA4/AdSense integrations are retained; live provider behaviour still requires deployment testing.
