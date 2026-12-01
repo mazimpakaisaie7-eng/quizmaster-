@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Quiz Master Rwanda – Learn, Practice and Improve",
+  "name": "Quiz Master Rwanda – Road Safety Academy and Learning",
   "short_name": "Quiz Master",
-  "description": "Bilingual learning and quiz platform for road safety, science, geography and general knowledge in English and Kinyarwanda.",
+  "description": "Bilingual road signs encyclopedia, road safety lessons, practice quizzes, mock exams and general learning in English and Kinyarwanda.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/",
@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "portrait",
-  "background_color": "#f3f7ff",
-  "theme_color": "#0759d8",
+  "background_color": "#0b111b",
+  "theme_color": "#0b111b",
   "categories": [
     "education",
     "games"

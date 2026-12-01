@@ -1,0 +1,97 @@
+/* Quiz Master Rwanda — Smart Study Helper (offline/local knowledge search)
+ * Uses only the app's reviewed local learning files. No API key, network AI,
+ * account, or paid service is required. It retrieves and explains matching
+ * material; it does not generate unrestricted answers.
+ */
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const ui = { modal: $('qmTutorModal'), input: $('qmTutorInput'), send: $('qmTutorSend'), close: $('qmTutorClose'), results: $('qmTutorResults'), status: $('qmTutorStatus'), quick: $('qmTutorQuick') };
+  if (!ui.modal || !ui.input || !ui.send || !ui.results) return;
+
+  let records = [];
+  let ready = false;
+  const language = () => (localStorage.getItem('quizmasterLanguage') || 'rw').toLowerCase() === 'en' ? 'en' : 'rw';
+  const value = (obj, key, lang) => { const raw=obj?.[key]; if(raw && typeof raw==='object' && !Array.isArray(raw)) return raw[lang] ?? raw.en ?? ''; if(lang==='rw' && obj?.[key+'_rw']) return obj[key+'_rw']; return raw ?? ''; };
+  const clean = v => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9\s']/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = s => [...new Set(clean(s).split(' ').filter(w => w.length > 2))];
+  const flatten = v => Array.isArray(v) ? v.map(flatten).join(' ') : v && typeof v === 'object' ? Object.values(v).map(flatten).join(' ') : String(v ?? '');
+  const textFor = (o, lang) => {
+    const bits = [];
+    for (const k of ['title','name','question','description','meaning','action','summary','definition','takeaway','body','points','explanation','options']) {
+      if (o?.[k] !== undefined) bits.push(typeof o[k] === 'object' && !Array.isArray(o[k]) ? value(o,k,lang) : flatten(o[k]));
+      const rw = o?.[k + '_rw']; if (lang === 'rw' && rw) bits.push(flatten(rw));
+    }
+    return bits.join(' ');
+  };
+  function add(type, item, lang) {
+    const title = value(item,'title',lang) || value(item,'name',lang) || value(item,'question',lang) || item.id;
+    const bodyParts = [];
+    for (const k of ['summary','description','meaning','action','definition','body','points','takeaway']) {
+      if (item[k] !== undefined) bodyParts.push(typeof item[k] === 'object' && !Array.isArray(item[k]) ? value(item,k,lang) : flatten(item[k]));
+      if (lang === 'rw' && item[k+'_rw']) bodyParts.push(flatten(item[k+'_rw']));
+    }
+    const body = bodyParts.join(' ').trim();
+    records.push({type,item,title:String(title || ''),body,hay:clean(textFor(item,lang) + ' ' + textFor(item,lang === 'rw' ? 'en' : 'rw'))});
+  }
+  async function load() {
+    try {
+      const [q,a,s,l] = await Promise.all(['questions.json','articles.json','road-signs.json','road-lessons.json'].map(async f => { const r=await fetch('./'+f,{cache:'no-cache'}); if(!r.ok) throw new Error(f); return r.json(); }));
+      const lang=language();
+      (Array.isArray(q)?q:[]).forEach(x=>add('question',x,lang));
+      (a.articles||[]).forEach(x=>add('article',x,lang));
+      (s||[]).forEach(x=>add('sign',x,lang));
+      (l.lessons||[]).forEach(x=>add('lesson',x,lang));
+      ready=true;
+      ui.status.textContent = lang==='rw' ? `Umufasha yiteguye: amasoko ${records.length} yo kwigiraho.` : `Study helper ready: ${records.length} learning references loaded.`;
+    } catch (e) {
+      ui.status.textContent = language()==='rw' ? 'Amakuru yo kwigiraho ntiyafungutse. Ongera ugerageze internet cyangwa refresh.' : 'Learning files could not be loaded. Refresh and try again.';
+    }
+  }
+  function answer(query) {
+    if (!ready) { ui.results.textContent = language()==='rw'?'Tegereza amasomo abanze gufunguka.':'Please wait for the learning library to load.'; return; }
+    const lang=language(), terms=words(query);
+    if (!terms.length) { ui.results.textContent=lang==='rw'?'Andika ikibazo kirimo amagambo make asobanura icyo ushaka kumenya.':'Type a question with a few topic words.'; return; }
+    const ranked=records.map(r=>{
+      let score=0;
+      const title=clean(r.title), hay=r.hay;
+      for(const w of terms){ if(title.includes(w)) score+=5; if(hay.includes(w)) score+=2; }
+      if(r.type==='question' && (query.includes('?') || /question|ikibazo|ikibazo cya/.test(clean(query)))) score+=0.3;
+      return {...r,score};
+    }).filter(r=>r.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
+    ui.results.replaceChildren();
+    if(!ranked.length){
+      const p=document.createElement('p'); p.textContent=lang==='rw'?'Sinabonye isomo rihuye neza n’amagambo wanditse. Gerageza amagambo nka: icyapa, amatara, kwambuka, umuvuduko, moto, cyangwa umutekano.':'I could not find a close match in the current study library. Try words such as road sign, traffic lights, crossing, speed, motorcycle or safety.';
+      ui.results.append(p); return;
+    }
+    const intro=document.createElement('p'); intro.className='qm-tutor-intro'; intro.textContent=lang==='rw'?'Dore amasomo n’ingero bihuye n’ikibazo cyawe. Soma ibisobanuro n’aho byavuye.':'Here are matching lessons and examples from the study library. Read the explanation and its source.'; ui.results.append(intro);
+    for(const r of ranked){
+      const card=document.createElement('article'); card.className='qm-tutor-result';
+      const h=document.createElement('h3'); h.textContent=r.title; card.append(h);
+      const label=document.createElement('span'); label.className='qm-tutor-tag'; label.textContent=({question:lang==='rw'?'Ikibazo cyo kwitoza':'Practice question',article:lang==='rw'?'Learning Centre':'Learning Centre',sign:lang==='rw'?'Icyapa':'Road sign',lesson:lang==='rw'?'Isomo':'Lesson'})[r.type]; card.append(label);
+      if(r.type==='sign' && r.item.image){const img=document.createElement('img');img.src=r.item.image;img.alt=r.title;img.loading='lazy';card.append(img);}
+      if(r.type==='question'){
+        const correct=value(r.item,'answer',lang); const explanation=value(r.item,'explanation',lang);
+        const p=document.createElement('p');p.textContent=lang==='rw'?'Igisubizo cy’icyo kibazo: ':'Answer: '; const strong=document.createElement('strong');strong.textContent=correct;p.append(strong);card.append(p);
+        if(explanation){const e=document.createElement('p');e.textContent=explanation;card.append(e);}
+      } else if(r.body){const p=document.createElement('p');p.textContent=r.body.slice(0,900)+(r.body.length>900?'…':'');card.append(p);}
+      if(r.type==='sign'){
+        const meaning=value(r.item,'meaning',lang)||value(r.item,'description',lang); if(meaning){const p=document.createElement('p');p.textContent=meaning;card.append(p);}
+        const caution=document.createElement('small');caution.textContent=lang==='rw'?'Icyitonderwa: ibipimo by’ibyapa n’amategeko bishobora gutandukana; kurikiza amabwiriza yemewe y’u Rwanda.':'Note: sign standards and rules can vary; follow current official Rwanda guidance.';card.append(caution);
+      }
+      ui.results.append(card);
+    }
+    const note=document.createElement('p');note.className='qm-tutor-note';note.textContent=lang==='rw'?'Uyu mufasha ashakisha mu masomo ari muri app; si umwarimu wemewe kandi ntusimbura amategeko agezweho cyangwa amabwiriza y’inzego zibifitiye ububasha.':'This helper searches the app’s learning materials; it is not an official authority and does not replace current law or instructions from the relevant authorities.';ui.results.append(note);
+  }
+  function open(){ui.modal.hidden=false;document.body.classList.add('qm-tutor-open');ui.input.focus();if(!ready)load();}
+  function close(){ui.modal.hidden=true;document.body.classList.remove('qm-tutor-open');}
+  $('qmTutorMenuBtn')?.addEventListener('click',open);
+  $('qmTutorHomeBtn')?.addEventListener('click',open);
+  ui.close?.addEventListener('click',close);
+  ui.modal.addEventListener('click',e=>{if(e.target===ui.modal)close();});
+  ui.send.addEventListener('click',()=>answer(ui.input.value));
+  ui.input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();answer(ui.input.value);}});
+  ui.quick?.addEventListener('click',e=>{const b=e.target.closest('button[data-query]');if(!b)return;ui.input.value=b.dataset.query;answer(ui.input.value);});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ui.modal.hidden)close();});
+  load();
+})();

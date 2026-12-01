@@ -830,7 +830,132 @@
     #piAuthStatus[data-state="notice"] { color: #805b00; }
     #piAccountName { font-weight: 700; }
 
-  </style>
+    /* Road Safety Academy — responsive dark study interface */
+    #roadSignsScreen .rs-panel { color:#f3f7ff!important; background:#0b111b!important; border:1px solid #263446!important; border-radius:22px; padding:clamp(14px,3vw,28px); }
+    #roadSignsScreen .rs-heading-row { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:18px; }
+    #roadSignsScreen .rs-heading-row h1 { margin:0; color:#f7fbff; font-size:clamp(1.8rem,5vw,2.8rem); letter-spacing:-.04em; }
+    #roadSignsScreen .rs-eyebrow,.rs-kicker { margin:0 0 5px; color:#5ee18c; font-size:.72rem; font-weight:900; letter-spacing:1.6px; text-transform:uppercase; }
+    #roadSignsScreen .rs-subtitle { margin:5px 0 0; color:#68d9f7; font-weight:700; }
+    #roadSignsScreen .rs-action-row { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:18px 0; }
+    #roadSignsScreen .rs-action-row .btn { min-height:48px; border-radius:13px; font-weight:800; }
+    #roadSignsScreen .rs-action-row .btn.success { background:#f18b20!important; border-color:#f18b20!important; color:#111!important; }
+    #roadSignsScreen .rs-intro { color:#b5c4d8; line-height:1.65; margin:12px 0 18px; }
+    .rs-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; margin:14px 0 18px; }
+    .rs-stat { padding:12px; border:1px solid #26384b; background:#121c29; border-radius:13px; text-align:center; }
+    .rs-stat strong { display:block; color:#5ee18c; font-size:1.35rem; }
+    .rs-stat span { color:#aab9ca; font-size:.75rem; }
+    .rs-search-wrap { position:relative; margin:16px 0 12px; }
+    .rs-search-wrap input { width:100%; box-sizing:border-box; min-height:52px; border:1px solid #34475d; border-radius:14px; background:#172331; color:#f5f8fc; padding:12px 16px 12px 46px; font-size:1rem; outline:none; }
+    .rs-search-wrap input:focus { border-color:#29b8ec; box-shadow:0 0 0 3px #29b8ec25; }
+    .rs-search-wrap:before { content:"⌕"; position:absolute; left:16px; top:7px; color:#aab9ca; font-size:28px; }
+    .rs-filters { display:flex; gap:8px; overflow-x:auto; padding:5px 1px 12px; margin:10px 0 14px; scrollbar-width:thin; }
+    .rs-filter { flex:0 0 auto; border:1px solid #34465a; border-radius:999px; padding:9px 14px; background:#172331; color:#c2cede; font-weight:750; white-space:nowrap; }
+    .rs-filter.selected { color:#07130c; background:#5ee18c; border-color:#5ee18c; }
+    .rs-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:11px; }
+    .rs-card { min-width:0; display:flex; flex-direction:column; align-items:center; gap:5px; padding:10px 8px 12px; border:1px solid #26384b; border-radius:15px; background:linear-gradient(160deg,#172331,#101925); color:#f5f8fc; text-align:center; cursor:pointer; transition:transform .15s,border-color .15s; }
+    .rs-card:active { transform:scale(.98); border-color:#5ee18c; }
+    .rs-card-image { width:100%; height:108px; display:flex; align-items:center; justify-content:center; background:#0b121c; border-radius:10px; }
+    .rs-card-image img { width:100%; height:100%; object-fit:contain; padding:8px; box-sizing:border-box; }
+    .rs-card-title { font-size:.88rem; font-weight:850; line-height:1.2; }
+    .rs-card-type { font-size:.72rem; color:#91a4ba; }
+    .rs-empty { color:#b8c7d8; padding:20px; text-align:center; }
+    .rs-detail { display:grid; grid-template-columns:minmax(170px,280px) 1fr; gap:22px; align-items:center; padding:18px; margin:16px 0; border:1px solid #28506a; border-radius:18px; background:linear-gradient(140deg,#122233,#0e1723); }
+    .rs-detail-visual { display:flex; justify-content:center; align-items:center; min-height:210px; border-radius:14px; background:#0a111a; }
+    .rs-detail img { width:100%; max-height:240px; object-fit:contain; }
+    .rs-detail h2,.rs-lesson-detail h2 { color:#f5f8fc; margin:5px 0 12px; font-size:1.5rem; }
+    .rs-detail h3 { color:#65d7f4; margin:14px 0 4px; font-size:1rem; }
+    .rs-detail p,.rs-lesson-detail p,.rs-lesson-detail li { color:#c3cfdd; line-height:1.7; }
+    .rs-region-note { border-left:3px solid #f1a23c; padding:8px 12px; background:#211d18; border-radius:7px; font-size:.82rem; }
+    .rs-button { border:1px solid transparent; border-radius:12px; padding:12px 17px; font-weight:850; cursor:pointer; }
+    .rs-button.primary { background:#f18b20; color:#111; }
+    .rs-button.secondary { background:#1a2939; color:#edf4fc; border-color:#40556b; }
+    .rs-section-heading { display:flex; justify-content:space-between; align-items:end; gap:12px; margin:28px 0 12px; }
+    .rs-section-heading h2 { margin:0; color:#f5f8fc; font-size:1.25rem; }
+    .rs-section-heading p { margin:3px 0 0; color:#91a4ba; font-size:.85rem; }
+    .rs-lesson-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+    .rs-lesson-card { display:flex; flex-direction:column; align-items:flex-start; gap:8px; padding:15px; text-align:left; border:1px solid #293c50; border-radius:15px; background:#142130; color:#f5f8fc; cursor:pointer; }
+    .rs-lesson-card strong { font-size:1rem; }
+    .rs-lesson-card span:not(.rs-lesson-icon) { color:#aebed0; font-size:.85rem; line-height:1.5; }
+    .rs-lesson-card small { color:#5ee18c; font-weight:800; }
+    .rs-lesson-icon { color:#5ee18c; font-size:1.3rem; }
+    .rs-lesson-detail { border:1px solid #2c4359; background:#121e2b; border-radius:16px; padding:18px; }
+    .rs-lesson-detail ol { padding-left:22px; }
+    .rs-lesson-detail li { margin:9px 0; }
+    .rs-takeaway { background:#153328; border:1px solid #286c4d; border-radius:12px; padding:12px; margin:16px 0; }
+    .rs-takeaway strong { color:#5ee18c; }
+    .rs-quiz-top { display:flex; justify-content:space-between; gap:10px; color:#62d9f5; font-weight:850; }
+    .rs-quiz-top strong { color:#ffc16b; font-variant-numeric:tabular-nums; }
+    .rs-progress-track { height:7px; background:#273447; border-radius:99px; overflow:hidden; margin:12px 0 20px; }
+    .rs-progress-track span { display:block; height:100%; background:#13b7e9; border-radius:99px; }
+    .rs-question-image { display:block; width:min(100%,290px); height:220px; object-fit:contain; margin:12px auto; padding:12px; border-radius:16px; background:#111d2a; }
+    .rs-question-title { color:#f5f8fc; font-size:1.2rem; line-height:1.45; margin:16px 0; }
+    .rs-options { display:grid; gap:10px; margin:18px 0; }
+    .rs-option { padding:14px 15px; border:2px solid #35465b; border-radius:13px; background:#151f2c; color:#edf4fc; text-align:left; font-weight:700; cursor:pointer; }
+    .rs-option.chosen { border-color:#1caee8; background:#132b3c; }
+    .rs-option.correct-choice { border-color:#25d878; background:#103b2c; }
+    .rs-option.wrong-choice { border-color:#e25b66; background:#3a1b25; }
+    .rs-option:disabled { opacity:1; }
+    .rs-feedback { margin:12px 0; padding:13px; border-radius:12px; color:#d5e1ef; background:#182738; line-height:1.6; }
+    .rs-feedback.good { color:#7ff0ad; background:#123729; }
+    .rs-feedback.bad { color:#ffabb1; background:#3a1b25; }
+    .rs-quiz-controls { display:flex; justify-content:space-between; gap:10px; margin:18px 0; }
+    .rs-result { text-align:center; padding:18px; border:1px solid #29445a; border-radius:16px; background:#121f2d; }
+    .rs-result-score { color:#5ee18c; font-size:3rem; font-weight:950; }
+    .rs-review-list { display:grid; gap:10px; margin:16px 0; }
+    .rs-review-item { display:flex; gap:13px; align-items:flex-start; padding:13px; border:1px solid #304358; border-radius:13px; background:#131f2d; color:#dce6f2; }
+    .rs-review-item>img { width:76px; height:76px; flex:0 0 76px; object-fit:contain; background:#0b131e; border-radius:9px; }
+    .rs-review-item p { margin:5px 0; color:#c2cedd; font-size:.88rem; line-height:1.5; }
+    .rs-review-item strong { display:block; color:#f5f8fc; margin:4px 0; }
+    .rs-review-item small { color:#7f9ab5; }
+    .rs-review-item.is-correct { border-left:4px solid #25d878; }
+    .rs-review-item.is-wrong { border-left:4px solid #e25b66; }
+    .rs-correct { color:#5ee18c!important; font-weight:850; }
+    .rs-wrong { color:#ff929b!important; font-weight:850; }
+    .rs-source-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+    .rs-source-links a { color:#79d6f2; text-decoration:underline; font-size:.82rem; }
+    .rs-disclaimer { margin-top:22px; padding:13px; border-top:1px solid #26384b; color:#91a4ba; font-size:.8rem; line-height:1.6; }
+    .rs-error { color:#ff929b; }
+    @media(max-width:700px) {
+      .rs-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+      .rs-card-image { height:105px; }
+      #roadSignsScreen .rs-action-row { grid-template-columns:1fr; }
+      .rs-detail { grid-template-columns:1fr; }
+      .rs-detail-visual { min-height:160px; }
+      .rs-detail img { max-height:180px; }
+    }
+    @media(max-width:430px) {
+      .rs-lesson-grid { grid-template-columns:1fr; }
+      .rs-stats { gap:6px; }
+      .rs-stat { padding:9px 5px; }
+      .rs-stat span { font-size:.68rem; }
+      .rs-review-item { gap:8px; padding:10px; }
+      .rs-review-item>img { width:60px; height:60px; flex-basis:60px; }
+    }
+
+  
+    .qm-tutor-modal{position:fixed;inset:0;z-index:1000;background:rgba(3,15,29,.78);display:flex;align-items:center;justify-content:center;padding:12px}
+    .qm-tutor-modal[hidden]{display:none}
+    .qm-tutor-panel{width:min(760px,100%);max-height:min(90vh,900px);overflow:auto;background:#fff;color:#152b45;border:1px solid #cbdcf1;border-radius:18px;padding:20px;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+    .qm-tutor-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+    .qm-tutor-head h2{margin:0 0 5px;color:#12345b}
+    .qm-tutor-head p{margin:4px 0;color:#53677f}
+    .qm-tutor-description{color:#435a74;line-height:1.55}
+    .qm-tutor-quick{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+    .qm-tutor-quick button{border:1px solid #c7d9ed;border-radius:999px;background:#eef6ff;color:#174c82;padding:8px 11px;font-weight:650}
+    .qm-tutor-label{display:block;font-weight:750;margin:14px 0 6px;color:#17365f}
+    .qm-tutor-form{display:flex;gap:8px}
+    .qm-tutor-form input{min-width:0;flex:1;border:1px solid #aebfd3;border-radius:10px;padding:12px;color:#10243a;background:#fff}
+    .qm-tutor-results{display:grid;gap:10px;margin-top:16px}
+    .qm-tutor-intro,.qm-tutor-note{color:#53677f;line-height:1.5}
+    .qm-tutor-result{border:1px solid #d5e2f0;border-left:4px solid #1687d9;border-radius:12px;padding:13px;background:#f8fbff}
+    .qm-tutor-result h3{margin:0 0 7px;color:#12345b;font-size:1.03rem}
+    .qm-tutor-result p{margin:8px 0;color:#263e59;line-height:1.55;overflow-wrap:anywhere}
+    .qm-tutor-result img{display:block;width:112px;height:112px;object-fit:contain;background:#fff;border:1px solid #e1e9f2;border-radius:10px;margin:8px 0}
+    .qm-tutor-result small{display:block;color:#5c6d80;line-height:1.45}
+    .qm-tutor-tag{display:inline-block;border-radius:999px;background:#e3f1ff;color:#15548b;padding:4px 8px;font-size:.75rem;font-weight:750}
+    body.qm-tutor-open{overflow:hidden}
+    @media(max-width:560px){.qm-tutor-panel{padding:14px}.qm-tutor-form{flex-direction:column}.qm-tutor-form .btn{width:100%}.qm-tutor-head h2{font-size:1.2rem}}
+</style>
   <!-- Official Pi Network SDK -->
   <script src="https://sdk.minepi.com/pi-sdk.js"></script>
 
@@ -864,8 +989,10 @@
     </button>
 
     <nav class="menu" id="moreMenu" aria-label="Main menu">
+      <button type="button" id="qmTutorMenuBtn">🤖 Smart Study Helper</button>
       <button type="button" id="roundsBtn">🏆 My Progress & Quiz Rounds</button>
       <button type="button" id="reviewAnswersBtn">📝 Review Answers</button>
+      <button type="button" id="roadSignsMenuBtn">🚦 Road Safety Academy</button>
       <button type="button" id="settingsBtn">⚙️ Settings</button>
       <button type="button" id="shareBtn">📤 Share Quiz Master</button>
       <button type="button" id="musicMenuBtn">🎵 Music Settings</button>
@@ -902,6 +1029,8 @@
         <p class="welcome-description">Hitamo ururimi n'ubwoko bw'ibibazo, wige kandi ugerageze ubumenyi bwawe.</p>
         <div class="home-quick-links" aria-label="Learning resources">
           <a href="./articles.html">📚 Learning Centre <span>Read practical lessons</span></a>
+          <button type="button" class="rs-home-link" id="qmTutorHomeBtn">🤖 Smart Study Helper <span>Ask questions using the app’s lessons and road signs — works offline after loading</span></button>
+          <button type="button" class="rs-home-link" id="openRoadSignsBtn">🚦 Road Safety Academy <span>Study 100 illustrated signs, learn and take mock tests</span></button>
           <a href="./about.html">ℹ️ About Quiz Master <span>How the platform works</span></a>
         </div>
       </div>
@@ -1091,7 +1220,66 @@
     </div>
   </section>
 
+  <!-- ROAD SAFETY ACADEMY -->
+  <section class="screen" id="roadSignsScreen">
+    <div class="panel rs-panel">
+      <div class="rs-heading-row">
+        <div><p class="rs-eyebrow">QUIZ MASTER RWANDA • ROAD SAFETY ACADEMY</p><h1>🚦 <span id="roadSignTitle">Road Signs Encyclopedia</span></h1><p class="rs-subtitle" id="roadSignCount">Study • Practice • Review</p></div>
+        <button type="button" class="btn secondary" id="roadSignsHomeBtn">← Home</button>
+      </div>
+      <p class="rs-intro" id="roadSignIntro">Search, study and practise with illustrated signs, clear notes and mock tests.</p>
+      <div class="rs-stats" aria-label="Learning progress">
+        <div class="rs-stat"><strong id="rsSeenCount">0</strong><span>Signs studied</span></div>
+        <div class="rs-stat"><strong id="rsPracticeBest">0</strong><span>Best sign practice</span></div>
+        <div class="rs-stat"><strong id="rsExamBest">0%</strong><span>Best mock exam</span></div>
+      </div>
+      <div class="rs-action-row">
+        <button type="button" class="btn" id="roadSignsStudyBtn">📖 Study library</button>
+        <button type="button" class="btn success" id="roadSignsQuizBtn">✍️ Sign practice</button>
+        <button type="button" class="btn" id="roadSignsExamBtn">📝 Road safety mock exam</button>
+        <button type="button" class="btn" id="roadScenesQuizBtn">🖼️ Road scene practice</button>
+      </div>
+      <p class="rs-exam-note" id="roadExamNote">Sign practice: 10 questions • Road-scene practice: 16 questions • Mock exam: 30 questions in 30 minutes • Practice target: 70% (not an official exam standard).</p>
+      <div id="roadSignStudyArea">
+        <div class="rs-section-heading"><div><h2>Road Signs Encyclopedia</h2><p>Browse, search and open any sign to learn its meaning</p></div></div>
+        <div class="rs-search-wrap" id="roadSignSearchWrap"><input id="roadSignSearch" type="search" placeholder="Search road signs…" autocomplete="off" aria-label="Search road signs"></div>
+        <div class="rs-filters" id="roadSignCategories" aria-label="Filter road sign categories"></div>
+        <div id="roadSignDetail" hidden></div>
+        <div class="rs-grid" id="roadSignGrid"><p>Loading road signs…</p></div>
+        <div class="rs-section-heading"><div><h2 id="roadLessonHeading">Road safety lessons</h2><p>Understand the rules, not only memorise the signs</p></div></div>
+        <div id="roadLessonDetail" hidden></div>
+        <div class="rs-lesson-grid" id="roadLessonGrid"></div>
+        <div class="rs-section-heading"><div><h2>Learn more</h2><p>General knowledge and wider learning resources</p></div></div>
+        <a class="rs-button secondary" href="./articles.html">📚 Open the Learning Centre</a>
+        <div class="rs-source-links">
+          <a href="https://police.gov.rw/uploads/tx_download/OG_n___Special_of_10.03.2026__Ikoreshwa_ry_umuhanda.pdf" target="_blank" rel="noopener">🇷🇼 Rwanda Official Gazette — Law No. 014/2026</a>
+          <a href="https://portal.rsb.gov.rw/webstore_view.php?i=NDg2NThGQmtOd1ozQTNw" target="_blank" rel="noopener">Rwanda Standards Board — RS 312:2016 Traffic Control Devices</a>
+        </div>
+      </div>
+      <div id="roadSignQuizArea" hidden></div>
+      <div id="roadSignReviewArea" hidden></div>
+      <p class="rs-disclaimer" id="roadSignDisclaimer">Independent educational resource. Sign illustrations are learning aids and may not reproduce every official national sign design.</p>
+    </div>
+  </section>
+
 </main>
+
+<!-- LOCAL SMART STUDY HELPER: no API key or paid AI service -->
+<div class="qm-tutor-modal" id="qmTutorModal" hidden role="dialog" aria-modal="true" aria-labelledby="qmTutorHeading">
+  <section class="qm-tutor-panel">
+    <div class="qm-tutor-head"><div><p class="rs-eyebrow">QUIZ MASTER RWANDA</p><h2 id="qmTutorHeading">🤖 Smart Study Helper</h2><p id="qmTutorStatus" aria-live="polite">Loading study materials…</p></div><button type="button" class="btn secondary" id="qmTutorClose" aria-label="Close study helper">✕</button></div>
+    <p class="qm-tutor-description">Ask about road signs, road safety, lessons or quiz topics. The helper searches the learning materials included in this app.</p>
+    <div class="qm-tutor-quick" id="qmTutorQuick">
+      <button type="button" data-query="Ibyapa biburira">Ibyapa biburira</button>
+      <button type="button" data-query="Traffic lights">Amatara yo mu muhanda</button>
+      <button type="button" data-query="Pedestrian crossing">Kwambuka umuhanda</button>
+      <button type="button" data-query="Safe speed">Umuvuduko utekanye</button>
+    </div>
+    <label class="qm-tutor-label" for="qmTutorInput">Andika ikibazo / Ask a question</label>
+    <div class="qm-tutor-form"><input id="qmTutorInput" type="search" maxlength="180" placeholder="Urugero: Icyapa cya STOP gisobanura iki?" autocomplete="off"><button type="button" class="btn success" id="qmTutorSend">Shaka igisubizo</button></div>
+    <div id="qmTutorResults" class="qm-tutor-results" aria-live="polite"><p>Gutegura amasomo…</p></div>
+  </section>
+</div>
 
 <footer>
   <p><strong>Quiz Master 🇷🇼</strong></p>
@@ -1188,6 +1376,8 @@
 
 <!-- QUIZ ENGINE -->
 <script src="./questions.js" defer></script>
+<script src="./road-signs.js" defer></script>
+<script src="./ai-tutor.js" defer></script>
 <script src="./pi-auth.js" defer></script>
 
 <!-- MENU, SHARE AND FOOTER -->

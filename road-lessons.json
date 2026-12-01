@@ -1,0 +1,265 @@
+{
+  "version": "1.0.0",
+  "language": [
+    "en",
+    "rw"
+  ],
+  "lessons": [
+    {
+      "id": "sign-shapes-colours",
+      "category": "foundations",
+      "title": {
+        "en": "How to read road signs",
+        "rw": "Uko wasoma ibyapa byo mu muhanda"
+      },
+      "summary": {
+        "en": "Recognise common sign shapes, colours and what they usually communicate.",
+        "rw": "Menya imiterere n'amabara y'ibyapa n'ubutumwa bikunze gutanga."
+      },
+      "points": {
+        "en": [
+          "Warning signs commonly alert road users to a hazard or change ahead. Many systems use a triangular shape, often with a red border.",
+          "Prohibitory or regulatory signs tell road users what is not allowed or what restriction applies. Circular signs are common, but exact designs vary.",
+          "Mandatory signs give an instruction that must be followed, such as a required direction. Blue circular designs are common in many sign systems.",
+          "Information and service signs guide road users to facilities, destinations or routes. They are often rectangular and use colours defined by the local standard.",
+          "Shape and colour are clues, not a substitute for reading the symbol, supplementary plate and local rules."
+        ],
+        "rw": [
+          "Ibyapa biburira bikangurira abakoresha umuhanda kwitondera ibyago cyangwa impinduka biri imbere. Mu buryo bwinshi biba ari mpandeshatu bifite umuzenguruko utukura.",
+          "Ibyapa bibuza cyangwa bigena imikoreshereze y'umuhanda bigaragaza ikitemewe cyangwa imbogamizi igomba kubahirizwa. Akenshi biba ari uruziga, ariko imiterere nyayo iratandukana.",
+          "Ibyapa bitegeka bigaragaza amabwiriza agomba gukurikizwa, urugero nk'icyerekezo ugomba kunyuramo. Mu buryo bwinshi biba ari uruziga rw'ubururu.",
+          "Ibyapa bitanga amakuru biyobora abakoresha umuhanda ku bikorwa remezo, aho berekeza cyangwa inzira. Akenshi biba ari urukiramende kandi bigakoresha amabara agengwa n'igipimo cy'igihugu.",
+          "Imiterere n'amabara ni ibimenyetso bigufasha kumva, ariko ntibisimbura gusoma ikimenyetso kiri ku cyapa, inyandiko y'inyongera n'amategeko y'aho uri."
+        ]
+      },
+      "takeaway": {
+        "en": "Always read the whole sign and any supplementary plate; do not guess from colour alone.",
+        "rw": "Buri gihe soma icyapa cyose n'inyandiko y'inyongera; ntugashingire ku ibara gusa."
+      }
+    },
+    {
+      "id": "warning-signs",
+      "category": "warning",
+      "title": {
+        "en": "Warning signs and hazard anticipation",
+        "rw": "Ibyapa biburira n'uko witegura ibyago"
+      },
+      "summary": {
+        "en": "Learn to notice hazards early and adjust speed and attention.",
+        "rw": "Menya kubona ibyago hakiri kare no guhindura umuvuduko n'uburyo witonda."
+      },
+      "points": {
+        "en": [
+          "Warning signs provide advance notice; they do not automatically give you priority.",
+          "Look for the hazard shown, scan the road environment and anticipate what another road user may do.",
+          "Reduce speed early and smoothly when visibility, grip or road width may change.",
+          "Temporary roadworks signs may be different from permanent signs. Follow the current temporary layout and authorised directions.",
+          "An animal, pedestrian, cyclist or queue warning means you should be ready to respond, not that the hazard is guaranteed to be present."
+        ],
+        "rw": [
+          "Ibyapa biburira bitanga amakuru mbere y'uko ugera ku kintu gishobora guteza ibyago; ntibihita biguha uburenganzira bwo kubanza.",
+          "Reba icyago cyerekanwe, genzura uko umuhanda uteye kandi utekereze icyo abandi bakoresha umuhanda bashobora gukora.",
+          "Gabanya umuvuduko hakiri kare kandi buhoro igihe kureba, gufata neza amapine cyangwa ubugari bw'umuhanda bishobora guhinduka.",
+          "Ibyapa by'agateganyo by'imirimo yo mu muhanda bishobora gutandukana n'iby'igihe cyose. Kurikiza uko umuhanda uteye ubu n'amabwiriza y'ababifitiye ububasha.",
+          "Icyapa kiburira inyamaswa, abanyamaguru, abanyamagare cyangwa umurongo w'imodoka gisaba kwitegura, si ukuvuga ko icyo cyago gihari byanze bikunze."
+        ]
+      },
+      "takeaway": {
+        "en": "A warning sign means anticipate, slow down when needed and stay ready.",
+        "rw": "Icyapa kiburira gisaba gutekereza ibyago biri imbere, kugabanya umuvuduko igihe bikenewe no gukomeza kuba maso."
+      }
+    },
+    {
+      "id": "regulatory-signs",
+      "category": "regulatory",
+      "title": {
+        "en": "Prohibitory and mandatory signs",
+        "rw": "Ibyapa bibuza n'ibyapa bitegeka"
+      },
+      "summary": {
+        "en": "Understand restrictions, required movements and signs that end a restriction.",
+        "rw": "Sobanukirwa ibibujijwe, ibyerekezo bitegetswe n'ibyapa birangiza imbogamizi."
+      },
+      "points": {
+        "en": [
+          "Prohibitory signs restrict an action, vehicle type, movement or dimension. Read any number, arrow, time plate or vehicle symbol carefully.",
+          "Mandatory signs require a particular movement or route. Follow them early enough to avoid a sudden lane change.",
+          "An end-of-restriction sign ends only the restriction it identifies. Other speed limits, road rules and hazards still apply.",
+          "Do not assume a sign used in one country has exactly the same design or legal effect in another country."
+        ],
+        "rw": [
+          "Ibyapa bibuza bigena igikorwa, ubwoko bw'ikinyabiziga, icyerekezo cyangwa ingano bit permitido. Soma neza imibare, umwambi, amasaha cyangwa ikimenyetso cy'ikinyabiziga.",
+          "Ibyapa bitegeka bisaba kunyura mu cyerekezo cyangwa inzira runaka. Bishyire mu bikorwa hakiri kare wirinde guhindura umurongo utunguranye.",
+          "Icyapa kirangiza imbogamizi kirangiza gusa imbogamizi cyerekana. Indi mipaka y'umuvuduko, amategeko n'ibyago biracyakurikizwa.",
+          "Ntukibwire ko icyapa cyo mu gihugu kimwe gifite imiterere cyangwa ingaruka z'amategeko bisa neza neza n'iby'ikindi gihugu."
+        ]
+      },
+      "takeaway": {
+        "en": "Read the symbol and every supplementary detail before acting.",
+        "rw": "Banza usome ikimenyetso n'ibisobanuro byose by'inyongera mbere yo kugira icyo ukora."
+      }
+    },
+    {
+      "id": "road-markings",
+      "category": "marking",
+      "title": {
+        "en": "Road markings and lane guidance",
+        "rw": "Imirongo yo mu muhanda n'uko igena inzira"
+      },
+      "summary": {
+        "en": "Learn the purpose of centre lines, stop lines and pedestrian crossings.",
+        "rw": "Menya akamaro k'imirongo yo hagati, uwo guhagararaho n'iy'abanyamaguru."
+      },
+      "points": {
+        "en": [
+          "Road markings work together with signs and signals to organise traffic.",
+          "A stop line shows where a vehicle must stop when a stop control or signal requires it.",
+          "Centre-line markings may separate opposing traffic. Whether a line may be crossed depends on its pattern and the local rules.",
+          "Pedestrian crossings identify a place where pedestrians may cross; approach carefully and comply with applicable priority rules.",
+          "Keep marked junction boxes and other restricted areas clear as required by local rules."
+        ],
+        "rw": [
+          "Imirongo yo mu muhanda ikorana n'ibyapa n'amatara mu gutunganya uko ibinyabiziga bigenda.",
+          "Umurongo wo guhagararaho werekana aho ikinyabiziga kigomba guhagarara igihe icyapa cyangwa itara ribitegetse.",
+          "Imirongo yo hagati ishobora gutandukanya ibinyabiziga bigenda mu byerekezo bitandukanye. Kumenya niba wemerewe kuwambuka biterwa n'imiterere yawo n'amategeko y'aho uri.",
+          "Ahambukira abanyamaguru hagaragaza aho bashobora kwambukira; wegera witonze kandi ukurikize amategeko agenga uburenganzira bwo gutambuka.",
+          "Agace k'ihuriro kagaragajwe n'ibara cyangwa indi mirongo kagomba kuguma katambamiwe nk'uko amategeko y'aho abiteganya."
+        ]
+      },
+      "takeaway": {
+        "en": "Observe markings before you reach them; never make a sudden manoeuvre.",
+        "rw": "Reba imirongo hakiri kare mbere yo kuyigeraho; wirinde guhindura icyerekezo utunguranye."
+      }
+    },
+    {
+      "id": "traffic-signals",
+      "category": "signal",
+      "title": {
+        "en": "Traffic lights and authorised directions",
+        "rw": "Amatara yo mu muhanda n'amabwiriza y'ababifitiye ububasha"
+      },
+      "summary": {
+        "en": "Understand basic signal meanings and why instructions must be followed.",
+        "rw": "Sobanukirwa ibisobanuro by'amatara n'impamvu amabwiriza agomba gukurikizwa."
+      },
+      "points": {
+        "en": [
+          "Traffic signals regulate movement at junctions and other locations. Stop or proceed according to the displayed signal and local rules.",
+          "A green signal does not mean you should enter a blocked junction. Proceed only when the way ahead is clear.",
+          "An authorised officer may give directions to manage traffic and protect road users.",
+          "Rwanda Law No. 014/2026, Article 6(3), states that instructions given by an investigator or authorised officer supersede road traffic signs or signals in that situation.",
+          "Never accelerate to beat a changing signal; approach with enough control to stop safely."
+        ],
+        "rw": [
+          "Amatara yo mu muhanda agenga uko ibinyabiziga bigenda ku mahuriro no mu tundi duce. Hagarara cyangwa ukomeze ukurikije itara n'amategeko y'aho uri.",
+          "Itara ry'icyatsi ntirisobanura ko ugomba kwinjira mu ihuriro ryuzuye. Komeza gusa igihe inzira iri imbere ifunguye.",
+          "Umukozi ubifitiye ububasha ashobora gutanga amabwiriza agenga ibinyabiziga mu rwego rwo kurinda abakoresha umuhanda.",
+          "Itegeko ry'u Rwanda No 014/2026, Ingingo ya 6(3), rivuga ko amabwiriza atanzwe n'umugenzacyaha cyangwa umukozi ubifitiye ububasha asimbura ibimenyetso byo mu muhanda muri icyo gihe.",
+          "Ntukongere umuvuduko ushaka kurenga itara rigiye guhinduka; rigereho ushobora guhagarara mu mutekano."
+        ]
+      },
+      "takeaway": {
+        "en": "In Rwanda, follow an authorised officer's traffic directions when they are managing traffic.",
+        "rw": "Mu Rwanda, kurikiza amabwiriza y'umukozi ubifitiye ububasha igihe ayobora ibinyabiziga."
+      }
+    },
+    {
+      "id": "junction-priority",
+      "category": "junction",
+      "title": {
+        "en": "Junctions, priority and safe decisions",
+        "rw": "Amahuriro y'imihanda, uburenganzira bwo gutambuka n'ibyemezo bitekanye"
+      },
+      "summary": {
+        "en": "Approach junctions carefully and never assume another road user has seen you.",
+        "rw": "Egera amahuriro witonze kandi ntukibwire ko abandi bakubonye."
+      },
+      "points": {
+        "en": [
+          "Scan for signs, road markings, signals and authorised officer directions before entering a junction.",
+          "At a stop control, make the required complete stop at the correct position before proceeding when safe.",
+          "At a give-way control, reduce speed and yield to traffic that has priority under the applicable rules.",
+          "Do not enter a junction if traffic ahead is blocking your exit.",
+          "Watch for pedestrians, cyclists and motorcycles, which may be harder to see in blind spots."
+        ],
+        "rw": [
+          "Mbere yo kwinjira mu ihuriro, genzura ibyapa, imirongo, amatara n'amabwiriza y'umukozi ubifitiye ububasha.",
+          "Ku cyapa gisaba guhagarara, hagarara burundu ahabugenewe mbere yo gukomeza igihe bitekanye.",
+          "Ku cyapa gisaba gutanga inzira, gabanya umuvuduko kandi uhe inzira abafite uburenganzira bwo kubanza hakurikijwe amategeko.",
+          "Ntukinjire mu ihuriro igihe ibinyabiziga biri imbere byafunze aho ushobora gusohokera.",
+          "Wite ku banyamaguru, abanyamagare na moto kuko bishobora kutagaragara neza mu myanya utabona."
+        ]
+      },
+      "takeaway": {
+        "en": "Only enter when you can clear the junction safely.",
+        "rw": "Injira mu ihuriro gusa igihe ushobora kurivamo mu mutekano."
+      }
+    },
+    {
+      "id": "safe-driving",
+      "category": "safety",
+      "title": {
+        "en": "Safe driving habits",
+        "rw": "Imyitwarire itekanye mu gutwara ikinyabiziga"
+      },
+      "summary": {
+        "en": "Build habits that reduce risk for drivers and all other road users.",
+        "rw": "Itoze imyitwarire igabanya ibyago ku bashoferi n'abandi bakoresha umuhanda."
+      },
+      "points": {
+        "en": [
+          "Keep attention on the road and avoid activities that distract you.",
+          "Choose a speed that is legal and suitable for visibility, traffic, weather and road surface.",
+          "Leave enough following distance to respond smoothly if traffic slows.",
+          "Check mirrors and blind spots before changing direction or position.",
+          "Make your vehicle visible when required and ensure it is in safe operating condition."
+        ],
+        "rw": [
+          "Komeza kwita ku muhanda kandi wirinde ibikorwa bikurangaza.",
+          "Hitamo umuvuduko wemewe kandi ukwiranye n'uko ubona, ubwinshi bw'ibinyabiziga, ikirere n'imiterere y'umuhanda.",
+          "Sigaza intera ihagije hagati yawe n'ikinyabiziga kiri imbere kugira ngo ubashe kugabanya umuvuduko buhoro.",
+          "Reba mu ndorerwamo no mu myanya utabona mbere yo guhindura icyerekezo cyangwa umwanya.",
+          "Menyesha abandi aho uri igihe bisabwa kandi urebe ko ikinyabiziga cyawe kimeze neza ku buryo gishobora kugenda mu mutekano."
+        ]
+      },
+      "takeaway": {
+        "en": "Safe driving is a continuous process of observing, anticipating and choosing a controlled response.",
+        "rw": "Gutwara mu mutekano bisaba guhora ureba, utekereza ibishobora kuba no guhitamo igikorwa kigenzurwa."
+      }
+    },
+    {
+      "id": "rwanda-law-basics",
+      "category": "foundations",
+      "title": {
+        "en": "Rwanda road traffic law: key starting points",
+        "rw": "Amategeko y’u Rwanda agenga umuhanda: iby’ingenzi"
+      },
+      "summary": {
+        "en": "A short orientation to Law No. 014/2026 and where to verify the current legal text.",
+        "rw": "Intangiriro ngufi ku Itegeko No 014/2026 n’aho wagenzura inyandiko y’amategeko agezweho."
+      },
+      "points": {
+        "en": [
+          "Law No. 014/2026 of 6 March 2026 governs road traffic in Rwanda and states that its purpose is to prevent road traffic accidents (Article 1).",
+          "Article 4 states that vehicles use the right-hand side of the road in Rwanda.",
+          "Article 5 includes road traffic signs among the matters covered by road traffic rules.",
+          "Article 6(3) states that instructions from an investigator or authorised officer supersede road traffic signs or signals in that situation.",
+          "Article 5(2) says a Ministerial Order sets out detailed road traffic rules. This app is a learning aid, not a replacement for the complete law, orders or official training.",
+          "Use the official Gazette link below to check the full law and later amendments before relying on a legal detail."
+        ],
+        "rw": [
+          "Itegeko No 014/2026 ryo ku wa 6 Werurwe 2026 rigenga ikoreshwa ry’umuhanda mu Rwanda, kandi Ingingo ya 1 ivuga ko rigamije gukumira impanuka zo mu muhanda.",
+          "Ingingo ya 4 ivuga ko mu Rwanda ikinyabiziga kigendera ku ruhande rw’iburyo rw’umuhanda.",
+          "Ingingo ya 5 ivuga ko ibimenyetso bigenga ikoreshwa ry’umuhanda biri mu bigize amategeko y’imikoreshereze y’umuhanda.",
+          "Ingingo ya 6(3) ivuga ko amabwiriza atanzwe n’umugenzacyaha cyangwa umukozi ubifitiye ububasha asimbura ibimenyetso byo mu muhanda muri icyo gihe.",
+          "Ingingo ya 5(2) ivuga ko Iteka rya Minisitiri rigena mu buryo burambuye ibyubahirizwa mu ikoreshwa ry’umuhanda. Iyi app ni inyigisho ifasha kwiga, ntisimbura itegeko ryose, amateka arishyira mu bikorwa cyangwa amahugurwa yemewe.",
+          "Koresha umurongo wa Gazeti ya Leta uri hepfo kugira ngo urebe itegeko ryose n’ivugururwa rishya mbere yo kwishingikiriza ku ngingo y’amategeko."
+        ]
+      },
+      "takeaway": {
+        "en": "For Rwanda-specific legal questions, verify the current Official Gazette and applicable Ministerial Orders.",
+        "rw": "Ku bibazo by’amategeko yihariye y’u Rwanda, genzura Igazeti ya Leta n’Amateka ya Minisitiri akurikizwa."
+      }
+    }
+  ]
+}
