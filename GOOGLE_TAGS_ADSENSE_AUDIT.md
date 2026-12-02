@@ -1,37 +1,29 @@
-# Google Analytics, Google Tag Manager and AdSense audit
-Release: 4.5.2
-Date: 27 November 2026
+# Google Analytics 4 and AdSense configuration — Release 4.6.3
+Build date: 2 December 2026
 
-## Changes made in this ZIP
+## Google Analytics 4
+- Measurement ID retained: `G-3FP8R0NDZN`.
+- The GA4 Google tag is included in the HTML pages.
+- No Google Tag Manager container snippet is included in these archives. A private GTM workspace/configuration is not part of the ZIP files.
+- Avoid adding a second GA4 implementation through GTM unless the direct Google tag is intentionally removed, or page views/events may be duplicated.
+- Verify with Tag Assistant and GA4 Realtime after deployment; ZIP checks cannot confirm incoming analytics events.
 
-- Added the GA4 Google tag to every HTML page using measurement ID `G-3FP8R0NDZN`.
-- Preserved the existing Google Tag Manager container `GTM-KQJCNKFL` and its noscript iframe.
-- Preserved the AdSense loader and publisher ID `ca-pub-2666698676518429`.
-- Added the existing AdSense ad unit `9045712897` to the homepage only, after the language/category/setup/Continue controls. No ad unit was added to the Learning Centre or policy pages.
-- Preserved `ads.txt` with the matching publisher record:
-  `google.com, pub-2666698676518429, DIRECT, f08c47fec0942fa0`
-- Bumped the service-worker cache to 4.5.2 so deployed clients can fetch the updated HTML.
+## Google AdSense
+- Publisher ID retained: `ca-pub-2666698676518429`.
+- `ads.txt` retains: `google.com, pub-2666698676518429, DIRECT, f08c47fec0942fa0`.
+- Auto Ads loader is included on `articles.html` (Learning Centre) only.
+- The loader is intentionally absent from `index.html`, quiz flow, About, Contact, Privacy and Terms pages. This keeps ads out of the home/quiz controls in this release.
+- There is no manually coded ad unit in the quiz interface.
+- Google, not the app code, determines site eligibility, ad serving, ad inventory and policy review.
 
-## Important Google Tag Manager note
+## Before requesting or repeating review
+1. Confirm the deployed public site is reachable over HTTPS.
+2. Check `https://quizmaster-liard-five.vercel.app/ads.txt` returns the exact publisher record.
+3. Confirm AdSense Sites lists the same canonical domain that is deployed.
+4. Check that Google can crawl the Learning Centre and other public pages; do not block the crawler in `robots.txt`.
+5. Review the articles for originality, usefulness, factual accuracy, clear sourcing and sufficient depth. A count of articles alone does not guarantee approval.
+6. Confirm the account and payee meet Google's eligibility rules and the correct adult account holder is responsible where required.
+7. After deployment, use Tag Assistant and GA4 Realtime to test analytics. Do not infer tracking success from the presence of the script alone.
 
-The ZIP contains the GTM container ID, but it does not contain the private GTM workspace/container configuration. The GA4 tag is therefore installed directly on the site so GA4 can receive data even if the GTM workspace has not been configured.
-
-If the GTM container already contains a GA4 Google tag or GA4 Configuration tag for `G-3FP8R0NDZN`, disable one implementation or page views/events may be counted twice. In Tag Manager, also link the GA4 destination to the container if Tag Assistant displays the message that the container was loaded by an event sent to a destination.
-
-## Deploy and verify
-
-1. Upload the ZIP contents to the root of the Vercel project (do not upload the ZIP file itself as the site root).
-2. Deploy and open `https://quizmaster-liard-five.vercel.app/`.
-3. In Tag Assistant, connect to the homepage. Confirm that a Google tag with ID `G-3FP8R0NDZN` is detected and that a page_view hit is sent.
-4. In Google Analytics, open Reports > Realtime and visit the site in a separate tab. Allow a short delay for the visit to appear.
-5. In AdSense, verify the site and review the ad unit. Ad serving can be limited or absent until Google approves the site and the ad unit is eligible.
-6. Check `https://quizmaster-liard-five.vercel.app/ads.txt` returns the publisher record above.
-
-## What this ZIP cannot guarantee
-
-- Google AdSense approval, policy compliance approval, or that ads will fill on every visit.
-- Google Analytics data appearing instantly; browser privacy settings, consent controls, blockers, network conditions and processing delays can affect collection.
-- Correct configuration inside the private GTM account, AdSense account, GA4 property, or Vercel project settings.
-- A successful Tag Assistant debug session in every browser.
-
-Do not add a second copy of the GA4 tag to GTM unless the direct GA4 tag in the site is intentionally removed.
+## Scope
+This document records source-code configuration only. It cannot guarantee AdSense approval, ad fill, GA4 event collection, or the correctness of private account settings.

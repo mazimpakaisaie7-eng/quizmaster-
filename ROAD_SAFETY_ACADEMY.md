@@ -1,4 +1,4 @@
-# Road Safety Academy — v4.6.0
+# Road Safety Academy — v4.6.3
 
 A bilingual (English/Kinyarwanda) learning module inside Quiz Master Rwanda.
 
@@ -53,3 +53,13 @@ The 100 sign illustrations are original learning drawings and common internation
 - Updated compact mobile home quick links and cache version to 4.6.1.
 - No AI service/API credentials or new paid features are included in this visual-only release.
 - The existing 4.6.0 learning content and Pi/GA4/AdSense integrations are retained; live provider behaviour still requires deployment testing.
+
+
+## Release 4.6.3 integration (2 December 2026)
+
+- Integrated the offline Smart Study Helper into the Main interface.
+- The helper searches questions, articles, road signs and lessons already included in the app; it does not use a generative AI API.
+- Restored the complete road-sign SVG directory in the Testnet preview archive as well as Main.
+- Updated the PWA cache version to 4.6.3.
+- Main uses Pi Mainnet configuration (`sandbox: false`); the separate preview archive uses Testnet (`sandbox: true`).
+- AdSense Auto Ads loader is limited to the Learning Centre; it is not loaded on the home/quiz flow.
