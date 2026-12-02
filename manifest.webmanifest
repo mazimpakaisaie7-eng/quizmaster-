@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "portrait",
-  "background_color": "#0b111b",
-  "theme_color": "#0b111b",
+  "background_color": "#f5faf7",
+  "theme_color": "#ffffff",
   "categories": [
     "education",
     "games"

@@ -11,7 +11,15 @@
 
   let records = [];
   let ready = false;
-  const language = () => (localStorage.getItem('quizmasterLanguage') || 'rw').toLowerCase() === 'en' ? 'en' : 'rw';
+  let loading = false;
+  let lastFocus = null;
+  const language = () => {
+    try {
+      return (localStorage.getItem('quizmasterLanguage') || 'rw').toLowerCase() === 'en' ? 'en' : 'rw';
+    } catch (_) {
+      return 'rw';
+    }
+  };
   const value = (obj, key, lang) => { const raw=obj?.[key]; if(raw && typeof raw==='object' && !Array.isArray(raw)) return raw[lang] ?? raw.en ?? ''; if(lang==='rw' && obj?.[key+'_rw']) return obj[key+'_rw']; return raw ?? ''; };
   const clean = v => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9\s']/g, ' ').replace(/\s+/g, ' ').trim();
   const words = s => [...new Set(clean(s).split(' ').filter(w => w.length > 2))];
@@ -35,6 +43,9 @@
     records.push({type,item,title:String(title || ''),body,hay:clean(textFor(item,lang) + ' ' + textFor(item,lang === 'rw' ? 'en' : 'rw'))});
   }
   async function load() {
+    if (ready || loading) return;
+    loading = true;
+    records = [];
     try {
       const [q,a,s,l] = await Promise.all(['questions.json','articles.json','road-signs.json','road-lessons.json'].map(async f => { const r=await fetch('./'+f,{cache:'no-cache'}); if(!r.ok) throw new Error(f); return r.json(); }));
       const lang=language();
@@ -46,6 +57,8 @@
       ui.status.textContent = lang==='rw' ? `Umufasha yiteguye: amasoko ${records.length} yo kwigiraho.` : `Study helper ready: ${records.length} learning references loaded.`;
     } catch (e) {
       ui.status.textContent = language()==='rw' ? 'Amakuru yo kwigiraho ntiyafungutse. Ongera ugerageze internet cyangwa refresh.' : 'Learning files could not be loaded. Refresh and try again.';
+    } finally {
+      loading = false;
     }
   }
   function answer(query) {
@@ -83,8 +96,18 @@
     }
     const note=document.createElement('p');note.className='qm-tutor-note';note.textContent=lang==='rw'?'Uyu mufasha ashakisha mu masomo ari muri app; si umwarimu wemewe kandi ntusimbura amategeko agezweho cyangwa amabwiriza y’inzego zibifitiye ububasha.':'This helper searches the app’s learning materials; it is not an official authority and does not replace current law or instructions from the relevant authorities.';ui.results.append(note);
   }
-  function open(){ui.modal.hidden=false;document.body.classList.add('qm-tutor-open');ui.input.focus();if(!ready)load();}
-  function close(){ui.modal.hidden=true;document.body.classList.remove('qm-tutor-open');}
+  function open(){
+    lastFocus = document.activeElement;
+    ui.modal.hidden = false;
+    document.body.classList.add('qm-tutor-open');
+    ui.input.focus();
+    if(!ready) load();
+  }
+  function close(){
+    ui.modal.hidden = true;
+    document.body.classList.remove('qm-tutor-open');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
   $('qmTutorMenuBtn')?.addEventListener('click',open);
   $('qmTutorHomeBtn')?.addEventListener('click',open);
   ui.close?.addEventListener('click',close);
@@ -92,6 +115,22 @@
   ui.send.addEventListener('click',()=>answer(ui.input.value));
   ui.input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();answer(ui.input.value);}});
   ui.quick?.addEventListener('click',e=>{const b=e.target.closest('button[data-query]');if(!b)return;ui.input.value=b.dataset.query;answer(ui.input.value);});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ui.modal.hidden)close();});
+  document.addEventListener('keydown',e=>{
+    if (ui.modal.hidden) return;
+    if (e.key === 'Escape') {
+      close();
+      return;
+    }
+    if (e.key === 'Tab') {
+      const focusable = [...ui.modal.querySelectorAll('button:not([disabled]), input:not([disabled]), [href], [tabindex]:not([tabindex="-1"])')];
+      if (!focusable.length) return;
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault(); last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault(); first.focus();
+      }
+    }
+  });
   load();
 })();

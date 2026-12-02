@@ -932,7 +932,9 @@
       .rs-review-item>img { width:60px; height:60px; flex-basis:60px; }
     }
 
-  
+
+
+  /* Offline Smart Study Helper */
     .qm-tutor-modal{position:fixed;inset:0;z-index:1000;background:rgba(3,15,29,.78);display:flex;align-items:center;justify-content:center;padding:12px}
     .qm-tutor-modal[hidden]{display:none}
     .qm-tutor-panel{width:min(760px,100%);max-height:min(90vh,900px);overflow:auto;background:#fff;color:#152b45;border:1px solid #cbdcf1;border-radius:18px;padding:20px;box-shadow:0 24px 70px rgba(0,0,0,.3)}
@@ -955,7 +957,7 @@
     .qm-tutor-tag{display:inline-block;border-radius:999px;background:#e3f1ff;color:#15548b;padding:4px 8px;font-size:.75rem;font-weight:750}
     body.qm-tutor-open{overflow:hidden}
     @media(max-width:560px){.qm-tutor-panel{padding:14px}.qm-tutor-form{flex-direction:column}.qm-tutor-form .btn{width:100%}.qm-tutor-head h2{font-size:1.2rem}}
-</style>
+  </style>
   <!-- Official Pi Network SDK -->
   <script src="https://sdk.minepi.com/pi-sdk.js"></script>
 
@@ -968,10 +970,99 @@
     gtag('config', 'G-3FP8R0NDZN');
   </script>
 
-  <!-- Google AdSense Auto ads: Google chooses placements automatically. No manual ad unit. -->
-  <script async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2666698676518429"
-    crossorigin="anonymous"></script>
+
+<style id="quizmaster-463-green-white-tech-blue">
+  :root {
+    --bg:#f5faf7; --header:#ffffff; --panel:#ffffff; --panel-light:#eef8f1;
+    --blue:#1769d2; --blue-light:#2787f5; --green:#168447; --red:#c62828;
+    --white:#ffffff; --text:#151b18; --muted:#52635a;
+    --border:#dce9e0; --shadow:0 10px 28px rgba(20,75,45,.09);
+  }
+  body { background:#f5faf7!important; color:#151b18!important; }
+  .app-header { background:rgba(255,255,255,.97)!important; color:#151b18!important; border-bottom:1px solid #dce9e0!important; }
+  .brand,h1,h2,h3,p,label,small,strong { text-shadow:none; }
+  .app-header,.panel,#homeScreen .panel { color:#151b18; }
+  a { color:#1769d2; }
+  .btn { background:#168447; color:#fff; }
+  .btn.secondary { background:#eaf3ed; color:#145b34; }
+  .btn.success { background:#168447; color:#fff; }
+  .btn.danger { background:#c62828; color:#fff; }
+  .menu { background:#fff; border:1px solid #dce9e0; box-shadow:0 14px 32px rgba(20,75,45,.13); }
+  .menu button,.menu a { color:#151b18; }
+  .menu button:hover,.menu a:hover { background:#edf6ef; }
+  .panel { background:#fff!important; color:#151b18!important; border:1px solid #dce9e0!important; box-shadow:var(--shadow)!important; }
+  .muted,.question-meta,.welcome-description { color:#52635a!important; }
+  .choice { color:#151b18!important; background:#fff!important; border-color:#dce9e0!important; }
+  .choice:hover { background:#edf6ef!important; border-color:#168447!important; }
+  .choice.selected { color:#fff!important; background:#168447!important; border-color:#168447!important; }
+  .summary,.review-item,.feedback,.explanation { color:#151b18!important; background:#f2f8f4!important; border-color:#dce9e0!important; }
+  .option { color:#151b18!important; background:#f7faf8!important; border-color:#dce9e0!important; }
+  .option:hover:not(:disabled),.option.selected { color:#145b34!important; background:#edf6ef!important; border-color:#168447!important; }
+  .option.correct { border-color:#168447!important; }
+  .option.wrong { border-color:#c62828!important; }
+  .progress-track { background:#e5eee8!important; }
+  #progressFill { background:linear-gradient(90deg,#168447,#1769d2)!important; }
+  .success-text,.correct-text { color:#168447!important; }
+  .wrong-text,.error { color:#c62828!important; }
+  .app-header .btn,.app-header button { color:#151b18; }
+  #homeScreen .panel { background:#fff!important; }
+  #homeScreen .welcome h1,#homeScreen .section-heading { color:#151b18!important; }
+  #homeScreen .tagline { color:#168447!important; }
+  #homeScreen .tagline span { color:#1769d2!important; }
+  #homeScreen .welcome-description,#homeScreen #homeMessage { color:#52635a!important; }
+  #homeScreen .setup-section { background:#f5faf7!important; border-color:#dce9e0!important; }
+  #homeScreen .choice-grid { gap:9px!important; margin-bottom:12px!important; }
+  #homeScreen .choice { min-height:58px!important; padding:10px!important; }
+  #homeScreen .category-choice { color:#fff!important; background:linear-gradient(135deg,#168447,#116638)!important; }
+  #homeScreen .category-choice:hover { background:linear-gradient(135deg,#1b9652,#147342)!important; }
+  #homeScreen .category-choice[aria-pressed="true"] { outline:3px solid #1769d2!important; }
+  #homeScreen .step-number { background:#1769d2!important; }
+  #homeScreen #confirmSetupBtn,#homeScreen #startBtn { background:#168447!important; color:#fff!important; }
+  #homeScreen #continueBtn { background:#1769d2!important; color:#fff!important; }
+  .home-quick-links a { color:#145b34!important; background:#f0f7f2!important; border-color:#dce9e0!important; }
+  .home-quick-links a span { color:#52635a!important; }
+  .home-quick-links a:hover { background:#e6f2e9!important; border-color:#168447!important; }
+  .pi-auth-panel { background:#f0f7f2!important; border-color:#dce9e0!important; color:#151b18!important; }
+  #piLoginBtn { background:#1769d2!important; color:#fff!important; }
+  /* Road Safety Academy: same clean white/green base, with blue as the technology accent. */
+  #roadSignsScreen .rs-panel { color:#151b18!important; background:#fff!important; border:1px solid #dce9e0!important; }
+  #roadSignsScreen .rs-heading-row h1,.rs-detail h2,.rs-lesson-detail h2,.rs-section-heading h2,.rs-question-title { color:#151b18!important; }
+  #roadSignsScreen .rs-eyebrow,.rs-kicker,.rs-stat strong,.rs-lesson-card small,.rs-lesson-icon,.rs-correct { color:#168447!important; }
+  #roadSignsScreen .rs-subtitle,.rs-detail h3,.rs-quiz-top,.rs-source-links a { color:#1769d2!important; }
+  .rs-intro,.rs-detail p,.rs-lesson-detail p,.rs-lesson-detail li,.rs-section-heading p,.rs-card-type,.rs-lesson-card span:not(.rs-lesson-icon),.rs-disclaimer { color:#52635a!important; }
+  .rs-stat,.rs-search-wrap input,.rs-filter,.rs-card,.rs-card-image,.rs-detail,.rs-detail-visual,.rs-lesson-card,.rs-lesson-detail,.rs-takeaway,.rs-option,.rs-feedback,.rs-result,.rs-review-item { background:#f5faf7!important; color:#151b18!important; border-color:#dce9e0!important; }
+  .rs-search-wrap input { color:#151b18!important; }
+  .rs-search-wrap input:focus { border-color:#1769d2!important; box-shadow:0 0 0 3px #1769d222!important; }
+  .rs-filter { color:#145b34!important; }
+  .rs-filter.selected { background:#168447!important; color:#fff!important; border-color:#168447!important; }
+  .rs-card:active { border-color:#1769d2!important; }
+  .rs-button.primary { background:#168447!important; color:#fff!important; }
+  .rs-button.secondary { background:#eaf3ed!important; color:#145b34!important; border-color:#dce9e0!important; }
+  .rs-progress-track { background:#e5eee8!important; }
+  .rs-progress-track span { background:#1769d2!important; }
+  .rs-option { border-color:#cbd9d0!important; }
+  .rs-option.chosen { border-color:#1769d2!important; background:#edf4ff!important; }
+  .rs-option.correct-choice { border-color:#168447!important; background:#eaf6ee!important; }
+  .rs-option.wrong-choice { border-color:#c62828!important; background:#fff0f0!important; }
+  .rs-feedback { color:#151b18!important; }
+  .rs-feedback.good { color:#145b34!important; background:#eaf6ee!important; }
+  .rs-feedback.bad { color:#9f2020!important; background:#fff0f0!important; }
+  .rs-result-score { color:#168447!important; }
+  .rs-review-item { color:#151b18!important; }
+  .rs-review-item p,.rs-review-item small { color:#52635a!important; }
+  .rs-review-item strong { color:#151b18!important; }
+  .rs-review-item.is-correct { border-left-color:#168447!important; }
+  .rs-review-item.is-wrong { border-left-color:#c62828!important; }
+  .rs-region-note { border-left-color:#1769d2!important; background:#edf4ff!important; color:#151b18!important; }
+  footer { background:#fff!important; color:#52635a!important; border-color:#dce9e0!important; }
+  @media(max-width:520px) {
+    .home-quick-links { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:7px!important; }
+    .home-quick-links a { min-height:58px!important; padding:10px!important; font-size:.88rem!important; }
+    #homeScreen .panel { padding:13px!important; }
+    #homeScreen .setup-section { padding:12px!important; }
+    #homeScreen .category-choice { min-height:84px!important; }
+  }
+</style>
 
 </head>
 
@@ -1264,10 +1355,18 @@
 
 </main>
 
-<!-- LOCAL SMART STUDY HELPER: no API key or paid AI service -->
+
+<!-- LOCAL SMART STUDY HELPER: searches the app's included learning library; no paid API -->
 <div class="qm-tutor-modal" id="qmTutorModal" hidden role="dialog" aria-modal="true" aria-labelledby="qmTutorHeading">
   <section class="qm-tutor-panel">
-    <div class="qm-tutor-head"><div><p class="rs-eyebrow">QUIZ MASTER RWANDA</p><h2 id="qmTutorHeading">🤖 Smart Study Helper</h2><p id="qmTutorStatus" aria-live="polite">Loading study materials…</p></div><button type="button" class="btn secondary" id="qmTutorClose" aria-label="Close study helper">✕</button></div>
+    <div class="qm-tutor-head">
+      <div>
+        <p class="rs-eyebrow">QUIZ MASTER RWANDA</p>
+        <h2 id="qmTutorHeading">🤖 Smart Study Helper</h2>
+        <p id="qmTutorStatus" aria-live="polite">Loading study materials…</p>
+      </div>
+      <button type="button" class="btn secondary" id="qmTutorClose" aria-label="Close study helper">✕</button>
+    </div>
     <p class="qm-tutor-description">Ask about road signs, road safety, lessons or quiz topics. The helper searches the learning materials included in this app.</p>
     <div class="qm-tutor-quick" id="qmTutorQuick">
       <button type="button" data-query="Ibyapa biburira">Ibyapa biburira</button>
@@ -1276,7 +1375,10 @@
       <button type="button" data-query="Safe speed">Umuvuduko utekanye</button>
     </div>
     <label class="qm-tutor-label" for="qmTutorInput">Andika ikibazo / Ask a question</label>
-    <div class="qm-tutor-form"><input id="qmTutorInput" type="search" maxlength="180" placeholder="Urugero: Icyapa cya STOP gisobanura iki?" autocomplete="off"><button type="button" class="btn success" id="qmTutorSend">Shaka igisubizo</button></div>
+    <div class="qm-tutor-form">
+      <input id="qmTutorInput" type="search" maxlength="180" placeholder="Urugero: Icyapa cya STOP gisobanura iki?" autocomplete="off">
+      <button type="button" class="btn success" id="qmTutorSend">Shaka igisubizo</button>
+    </div>
     <div id="qmTutorResults" class="qm-tutor-results" aria-live="polite"><p>Gutegura amasomo…</p></div>
   </section>
 </div>

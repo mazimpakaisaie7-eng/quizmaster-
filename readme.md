@@ -1,4 +1,4 @@
-# Quiz Master Rwanda — v4.6.0
+# Quiz Master Rwanda — v4.6.3
 
 Bilingual learning and quiz Progressive Web App for road safety, road signs and general knowledge.
 
@@ -15,7 +15,7 @@ Bilingual learning and quiz Progressive Web App for road safety, road signs and 
 - Preserves the original 623 questions and 22 bilingual Learning Centre articles.
 - Total question bank: 839 records (513 traffic/road safety; 326 general knowledge).
 - Optional Pi sign-in; the basic quiz remains usable without signing in.
-- Existing Google Analytics 4 measurement ID `G-3FP8R0NDZN` and AdSense publisher integration retained.
+- GA4 measurement ID `G-3FP8R0NDZN` retained; AdSense Auto Ads loader is limited to the Learning Centre.
 
 ## Main files
 
@@ -29,6 +29,7 @@ Bilingual learning and quiz Progressive Web App for road safety, road signs and 
 | `road-scenarios/` | Four generated road-scene illustrations |
 | `road-lessons.json` | 8 bilingual road-safety lessons |
 | `road-signs.js` | Sign search, learning, practice, mock exam and progress |
+| `ai-tutor.js` | Offline Smart Study Helper search over included learning files |
 | `articles.html` / `articles.json` | Existing Learning Centre |
 | `pi-auth.js` / `api/pi/verify.js` | Optional Pi authentication |
 | `service-worker.js` | PWA offline cache |
@@ -56,6 +57,15 @@ The 100 sign illustrations are original educational drawings of common internati
 Mock tests are practice assessments, not official driving examinations or guarantees of passing. Static source checks cannot guarantee every runtime scenario, Pi platform approval, AdSense approval or compatibility with every phone/browser. Test a Vercel preview on the target device before production deployment.
 
 
-## Smart Study Helper — v4.6.2
+## Release 4.6.3 integration notes
 
-The built-in Smart Study Helper searches the app's local questions, articles, road-sign catalogue and road-safety lessons. It does not call OpenAI or another paid AI API, does not require an API key, and can work offline after its learning files have been cached. It retrieves relevant learning material; it is not a free-form generative AI system and does not replace current official traffic laws or instructions.
+- Integrated the offline Smart Study Helper into the green/white/blue Main interface.
+- Restored the complete `road-signs/` SVG asset directory and road-scene assets in both archives.
+- Updated the service-worker cache to 4.6.3 and included the offline helper script.
+- Kept Pi sign-in optional; the app remains usable without Pi Browser authentication.
+- AdSense Auto Ads loader is retained on the Learning Centre only. It is removed from the homepage, quiz interface, and policy/contact pages to avoid ads beside quiz/navigation controls. This is a code-level placement choice; final ad delivery and review remain controlled by Google.
+- The Smart Study Helper is a local search/retrieval feature over the app's learning files. It is not a generative AI service and needs no API key.
+
+
+## Branch archive — Testnet preview
+This branch archive uses `sandbox: true` in `pi-auth.js` and is intended for a separately registered Testnet preview URL. It contains the same integrated offline Smart Study Helper and road-safety assets as the Main release. It is not the production Mainnet archive.
