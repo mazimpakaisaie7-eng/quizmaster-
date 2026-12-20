@@ -960,7 +960,7 @@
   </style>
   <!-- Official Pi Network SDK -->
   <script src="https://sdk.minepi.com/pi-sdk.js"></script>
-
+  <!-- AdSense is intentionally not loaded on quiz/home screens. -->
   <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FP8R0NDZN"></script>
   <script>
@@ -1344,7 +1344,7 @@
         <a class="rs-button secondary" href="./articles.html">📚 Open the Learning Centre</a>
         <div class="rs-source-links">
           <a href="https://police.gov.rw/uploads/tx_download/OG_n___Special_of_10.03.2026__Ikoreshwa_ry_umuhanda.pdf" target="_blank" rel="noopener">🇷🇼 Rwanda Official Gazette — Law No. 014/2026</a>
-          <a href="https://portal.rsb.gov.rw/webstore_view.php?i=NDg2NThGQmtOd1ozQTNw" target="_blank" rel="noopener">Rwanda Standards Board — RS 312:2016 Traffic Control Devices</a>
+          <a href="https://www.rsb.gov.rw/fileadmin/user_upload/DRS_312_2023.pdf" target="_blank" rel="noopener">Rwanda Standards Board — DRS 312:2023 Road Traffic Control Devices</a>
         </div>
       </div>
       <div id="roadSignQuizArea" hidden></div>
@@ -1388,6 +1388,9 @@
   <p>Learn • Play • Improve</p>
   <p>
     <a href="./about.html">About</a>
+    <a href="./articles.html">Learning Centre</a>
+    <a href="./learning-library.html">All lessons</a>
+    <a href="./editorial-policy.html">Editorial Standards</a>
     <a href="./privacy-policy.html">Privacy Policy</a>
     <a href="./terms.html">Terms</a>
     <a href="./contact.html">Contact</a>
@@ -1561,10 +1564,27 @@
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js")
-      .catch(error => {
-        console.warn("Service Worker registration failed:", error);
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let refreshing = false;
+
+    // Reload existing app tabs once when a newly deployed worker takes control.
+    // Do not force a reload during the very first installation.
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+
+    navigator.serviceWorker.register("./service-worker.js", {
+      updateViaCache: "none"
+    }).then(registration => {
+      // Check the deployed worker on each app visit so published fixes are found promptly.
+      registration.update().catch(error => {
+        console.info("Service Worker update check deferred:", error);
       });
+    }).catch(error => {
+      console.warn("Service Worker registration failed:", error);
+    });
   });
 }
 </script>

@@ -1,7 +1,7 @@
 
 /* =========================================================
    🇷🇼 QUIZ MASTER — COMPLETE QUIZ ENGINE
-   Version: 4.4.0
+   Version: 4.7.0
 
    Compatible with the existing index.html
    Questions file: ./questions.json

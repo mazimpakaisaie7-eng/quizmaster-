@@ -1,37 +1,40 @@
-# Google setup — Quiz Master Rwanda v4.5.6
+# Google setup and AdSense readiness — Quiz Master Rwanda 4.7.0
 
-## Included in this ZIP
+## Current code configuration
+- GA4 measurement ID: `G-3FP8R0NDZN`.
+- AdSense publisher ID: `ca-pub-2666698676518429`.
+- `ads.txt`: `google.com, pub-2666698676518429, DIRECT, f08c47fec0942fa0`.
+- AdSense loader is limited to content pages: `articles.html` and the static educational pages in `learning/`.
+- The loader is not present on the quiz homepage, quiz screens, utility pages, legal pages, editorial policy, library index or offline fallback.
+- No manually coded ad slots are embedded beside quiz answers or navigation controls.
 
-- GA4 Google tag: `G-3FP8R0NDZN`
-- AdSense Auto ads publisher: `ca-pub-2666698676518429`
-- `ads.txt`: `google.com, pub-2666698676518429, DIRECT, f08c47fec0942fa0`
-- No manually positioned ad units; the old ad slot `9045712897` is not used.
-- Google Tag Manager container snippet has been removed. The source project did not include a verified GTM container configuration, so this release uses one direct GA4 Google tag instead.
+## Why content pages only
+Google's publisher policies prohibit ads on non-content pages and prohibit deceptive placements that can be mistaken for navigation or controls. The app therefore keeps advertisements away from quiz controls, results, sign-in and utility screens. Google chooses whether ads appear and where eligible formats are placed; Auto Ads settings remain account-side.
 
-## What Auto ads means
+## Before requesting review
+1. Deploy this release to the exact canonical domain listed in AdSense.
+2. Open `https://quizmaster-liard-five.vercel.app/ads.txt` and confirm it returns HTTP 200 with the publisher record above.
+3. Open `https://quizmaster-liard-five.vercel.app/robots.txt` and `https://quizmaster-liard-five.vercel.app/sitemap.xml`; ensure both are publicly accessible.
+4. Open the Learning Centre and several static lesson URLs in a private browser window. Confirm text, translations, sources and navigation load without requiring a sign-in.
+5. Test the homepage and quiz on a phone. Confirm no AdSense script or ad is placed among quiz answers, controls, results or Pi sign-in.
+6. In AdSense, confirm the site is added, the correct domain is selected, the site review status is understood and Auto Ads/page exclusions are configured deliberately.
+7. Review the AdSense Policy Centre and fix any account/site-specific issues before requesting another review.
+8. Use Tag Assistant and GA4 Realtime after deployment to verify actual tag activity. A tag in source code is not proof of analytics collection.
+9. Confirm that all text, illustrations, audio and other assets are original, licensed or otherwise authorised for use.
 
-The AdSense Auto ads script is installed in the `<head>` of the public content pages. There is no ad container, `data-ad-slot`, or hard-coded placement in the HTML. Google analyzes each page and chooses eligible placements automatically. Google may decide not to show an ad on a particular page or visit.
+## Low-value-content preparation
+This release adds original bilingual lessons with definitions, explanatory paragraphs, learning objectives, key points, practical activities, reflection prompts and further-reading sources. Static HTML lesson URLs are included in the sitemap so crawlers can access the actual lesson text without relying only on client-side rendering.
 
-## Required account-side steps
+A larger article count is not a guarantee of approval. Read every lesson and translation, remove anything inaccurate or repetitive, ensure the site has genuine users and useful navigation, and keep the content maintained.
 
-1. In the AdSense account, confirm this site is listed and complete any ownership/site review steps.
-2. Open **Ads → By site → Edit** for this domain.
-3. Turn **Auto ads** on, review the formats and page exclusions, then choose **Apply now → Save**.
-4. Wait for Google's review and processing. Ad serving is not guaranteed merely by deploying code.
-5. In Google Analytics, open **Reports → Realtime** while visiting the live site in another tab.
-6. In Tag Assistant, connect to `https://quizmaster-liard-five.vercel.app/` and check for the Google tag with ID `G-3FP8R0NDZN`.
+## Age and account eligibility
+The AdSense publisher/payee must meet Google's eligibility requirements, including the minimum age requirement. A person under 18 must not misstate their age or use another person's identity. Where Google permits a parent or guardian to manage the account, that adult must use their own eligible Google Account and take responsibility for the publisher/payee relationship.
 
-## Important
+## Official references
+- AdSense site readiness: https://support.google.com/adsense/answer/7299563
+- Common disapproval reasons: https://support.google.com/adsense/answer/81904
+- AdSense program policies: https://support.google.com/adsense/answer/48182
+- Publisher policies and restrictions: https://support.google.com/adsense/answer/10008391
 
-The AdSense account holder must meet Google's age and account eligibility requirements. If the site owner is under 18, a parent or legal guardian must own and manage the AdSense account and payment arrangements; do not enter a false birth date or bypass Google's eligibility checks.
-
-## Pages carrying tags
-
-- `index.html`
-- `articles.html`
-- `about.html`
-- `contact.html`
-- `privacy-policy.html`
-- `terms.html`
-
-`offline.html` intentionally carries no ads or analytics.
+## Limitations
+A ZIP archive cannot submit an AdSense review, configure private account settings, prove a live crawl, validate traffic quality or guarantee approval, monetisation or revenue. Those checks must be completed after deployment in the publisher account.

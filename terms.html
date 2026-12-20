@@ -392,7 +392,7 @@
       <h1>Terms of Service</h1>
 
       <p class="updated">
-        <strong>Last updated: November 26, 2026</strong>
+        <strong>Last updated: December 20, 2026</strong>
       </p>
 
       <p>
@@ -1052,6 +1052,8 @@
       <a href="./index.html">Home</a>
       <a href="./about.html">About</a>
       <a href="./articles.html">Learning Centre</a>
+      <a href="./learning-library.html">All lessons</a>
+      <a href="./editorial-policy.html">Editorial Standards</a>
       <a href="./contact.html">Contact</a>
       <a href="./privacy-policy.html">Privacy Policy</a>
       <a href="./terms.html" aria-current="page">Terms</a>
@@ -1059,6 +1061,25 @@
 
     <p>© 2026 Quiz Master Rwanda. All rights reserved.</p>
   </footer>
+
+
+<script>
+(() => {
+  if (!("serviceWorker" in navigator)) return;
+  const hadController = Boolean(navigator.serviceWorker.controller);
+  let refreshing = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!hadController || refreshing) return;
+    refreshing = true;
+    window.location.reload();
+  });
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" })
+      .then(registration => registration.update().catch(() => {}))
+      .catch(error => console.warn("Service worker registration failed:", error));
+  });
+})();
+</script>
 
 </body>
 </html>

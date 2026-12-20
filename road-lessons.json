@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "language": [
     "en",
     "rw"
@@ -259,6 +259,278 @@
       "takeaway": {
         "en": "For Rwanda-specific legal questions, verify the current Official Gazette and applicable Ministerial Orders.",
         "rw": "Ku bibazo by’amategeko yihariye y’u Rwanda, genzura Igazeti ya Leta n’Amateka ya Minisitiri akurikizwa."
+      }
+    },
+    {
+      "id": "pedestrian-risk-awareness",
+      "category": "road-safety",
+      "title": {
+        "en": "Pedestrian Awareness and Safe Crossing",
+        "rw": "Kwitwararika kw'abanyamaguru no kwambuka mu mutekano"
+      },
+      "summary": {
+        "en": "Learn how visibility, crossing points and attention reduce pedestrian risk.",
+        "rw": "Menya uko kugaragara neza, ahambukirwa no kwitwararika bigabanya ibyago ku banyamaguru."
+      },
+      "points": {
+        "en": [
+          "Choose a designated crossing when available and obey the crossing signal or authorised officer.",
+          "Stop where you can see approaching traffic and where drivers can see you.",
+          "Look for turning vehicles, motorcycles and bicycles as well as cars.",
+          "Do not step into the road while using a phone or from behind an obstruction.",
+          "Drivers should anticipate pedestrians near schools, homes, markets and crossing points.",
+          "Poor visibility requires extra care; bright or reflective clothing can help others notice you but does not replace safe judgement."
+        ],
+        "rw": [
+          "Hitamo ahagenewe kwambukira iyo hahari kandi wumvire itara cyangwa umukozi ubifitiye ububasha.",
+          "Hagarara ahantu ubona ibinyabiziga byegera kandi abashoferi bakakubona.",
+          "Reba ibinyabiziga bihindukira, moto n'amagare kimwe n'imodoka.",
+          "Ntukinjire mu muhanda ukoresha telefoni cyangwa uvuye inyuma y'ikikubuza kubona.",
+          "Abashoferi bagomba kwitegura abanyamaguru hafi y'amashuri, ingo, amasoko n'ahambukirwa.",
+          "Igihe hatagaragara neza gisaba kwitonda; imyenda igaragara cyangwa y'urumuri ishobora gufasha ariko ntisimbura gufata icyemezo cyiza."
+        ]
+      },
+      "takeaway": {
+        "en": "Crossing safely requires a clear view, attention and a suitable crossing place.",
+        "rw": "Kwambuka mu mutekano bisaba kureba neza, kwitwararika no guhitamo ahabugenewe."
+      }
+    },
+    {
+      "id": "motorcycle-protection",
+      "category": "road-safety",
+      "title": {
+        "en": "Motorcycle Protection and Passenger Conduct",
+        "rw": "Ibikoresho birinda kuri moto n'imyitwarire y'umugenzi"
+      },
+      "summary": {
+        "en": "Understand protective equipment, motorcycle checks and passenger responsibility.",
+        "rw": "Sobanukirwa n'ibikoresho birinda, igenzura rya moto n'inshingano z'umugenzi."
+      },
+      "points": {
+        "en": [
+          "A correctly fitted, standards-compliant helmet is an important protective measure.",
+          "Use the protective equipment required by current local rules.",
+          "Check tyres, brakes, lights and mirrors before a journey.",
+          "Do not ride a motorcycle that appears unsafe; ask a qualified person to inspect it.",
+          "Passengers should sit securely and avoid sudden movement or distracting the rider.",
+          "Protective equipment reduces some risks but cannot make reckless behaviour safe."
+        ],
+        "rw": [
+          "Ingofero yujuje ibipimo kandi ikwira neza ni igikoresho cy'ingenzi kirinda umutwe.",
+          "Koresha ibikoresho birinda bisabwa n'amabwiriza y'aho uri agezweho.",
+          "Genzura amapine, feri, amatara n'indorerwamo mbere y'urugendo.",
+          "Ntukagendere kuri moto igaragara ko itameze neza; saba umuhanga kuyisuzuma.",
+          "Abagenzi bicare neza birinde kunyeganyega cyangwa kurangaza umutwara.",
+          "Ibikoresho birinda bigabanya ibyago bimwe ariko ntibituma imyitwarire mibi iba umutekano."
+        ]
+      },
+      "takeaway": {
+        "en": "A safe motorcycle journey combines protective equipment, a well-maintained vehicle and responsible behaviour.",
+        "rw": "Urugendo rwa moto rutekanye ruhuza ibikoresho birinda, moto ibungabunzwe n'imyitwarire myiza."
+      }
+    },
+    {
+      "id": "rain-weather-driving",
+      "category": "road-safety",
+      "title": {
+        "en": "Wet Roads and Poor Visibility",
+        "rw": "Imihanda itose no kutabona neza"
+      },
+      "summary": {
+        "en": "Recognise how weather changes visibility, grip and the space needed to respond.",
+        "rw": "Menya uko ikirere gihindura uko umuntu abona, uko amapine afata umuhanda n'intera ikenewe yo kwirinda."
+      },
+      "points": {
+        "en": [
+          "Rain can reduce tyre grip and hide road markings.",
+          "Reduce speed smoothly and leave more space behind the vehicle ahead.",
+          "Keep windscreens, lights, wipers, tyres and brakes in good condition.",
+          "Avoid sudden steering or braking on slippery surfaces.",
+          "Expect pedestrians and cyclists to be harder to see in rain or darkness.",
+          "If conditions become unsafe, stop only at a safe and permitted place."
+        ],
+        "rw": [
+          "Imvura ishobora kugabanya uko amapine afata umuhanda no guhisha imirongo yo mu muhanda.",
+          "Gabanya umuvuduko buhoro kandi usige intera nini n'ikinyabiziga kiri imbere.",
+          "Bungabunga ibirahure, amatara, ibyuma bisukura ikirahure, amapine na feri.",
+          "Irinde guhindukira cyangwa gufata feri gitunguranye ahanyerera.",
+          "Teganya ko abanyamaguru n'abanyamagare bashobora kutagaragara neza mu mvura cyangwa mu mwijima.",
+          "Iyo ibihe bitakiri umutekano, hagarara ahantu hatekanye kandi hemewe gusa."
+        ]
+      },
+      "takeaway": {
+        "en": "Adjust speed, space and attention to the weather and road surface.",
+        "rw": "Huza umuvuduko, intera no kwitwararika n'uko ikirere n'umuhanda bimeze."
+      }
+    },
+    {
+      "id": "emergency-scene-safety",
+      "category": "road-safety",
+      "title": {
+        "en": "Safety at a Road Emergency Scene",
+        "rw": "Umutekano ahabereye ikibazo cyihutirwa mu muhanda"
+      },
+      "summary": {
+        "en": "Learn safe first-response priorities and how to communicate with emergency responders.",
+        "rw": "Menya iby'ingenzi mu gutabara mu mutekano n'uko wavugana n'abatanga ubutabazi."
+      },
+      "points": {
+        "en": [
+          "Protect yourself first; do not stand in a live traffic lane or approach fire or unknown hazards.",
+          "Contact the appropriate emergency service and give a clear location.",
+          "Describe visible hazards and the type of help that may be needed.",
+          "Do not move an injured person unless immediate danger or trained instructions require it.",
+          "Do not give food, drink or medicine to an injured person.",
+          "Protect the privacy of people involved and avoid sharing images online."
+        ],
+        "rw": [
+          "Banza wirinde; ntuhagarare mu murongo w'ibinyabiziga bigenda cyangwa ngo wegerane n'umuriro n'ibintu utazi.",
+          "Hamagara ubutabazi bukwiye kandi utange aho ikibazo kiri neza.",
+          "Sobanura ibyago bigaragara n'ubufasha bushobora gukenerwa.",
+          "Ntukimure uwakomeretse keretse hari akaga kihutirwa cyangwa amabwiriza y'umuhuguriwe.",
+          "Ntugahe uwakomeretse ibiryo, amazi cyangwa imiti.",
+          "Rinda ubuzima bwite bw'abahuye n'ikibazo kandi wirinde gushyira amafoto yabo kuri internet."
+        ]
+      },
+      "takeaway": {
+        "en": "Stay safe, call trained responders and follow their instructions.",
+        "rw": "Guma mu mutekano, hamagara abahuguriwe ubutabazi kandi ukurikize amabwiriza yabo."
+      }
+    },
+    {
+      "id": "digital-source-checking",
+      "category": "general",
+      "title": {
+        "en": "Checking Digital Information",
+        "rw": "Kugenzura amakuru yo kuri internet"
+      },
+      "summary": {
+        "en": "Use source, date and evidence checks before trusting or sharing online claims.",
+        "rw": "Genzura isoko, itariki n'ibimenyetso mbere yo kwemera cyangwa gusangiza abandi amakuru yo kuri internet."
+      },
+      "points": {
+        "en": [
+          "Find the original publisher rather than relying only on a forwarded message.",
+          "Check when the information was published and whether it is still current.",
+          "Look for evidence, references and independent confirmation.",
+          "Separate facts from opinions and advertisements.",
+          "Be careful with dramatic headlines, anonymous claims and edited images.",
+          "Never share passwords, PINs or private personal information."
+        ],
+        "rw": [
+          "Shaka uwatangaje amakuru ya mbere aho gushingira ku butumwa bwohererejwe abandi gusa.",
+          "Genzura igihe amakuru yatangarijweho n'uko akiri mashya.",
+          "Shaka ibimenyetso, amasoko n'andi makuru yigenga abyemeza.",
+          "Tandukanya ukuri, ibitekerezo n'amatangazo yamamaza.",
+          "Witondere imitwe y'inkuru ikabiriza, amakuru atagira uyiyemeza n'amafoto yahinduwe.",
+          "Ntugasangize abandi amagambo y'ibanga, PIN cyangwa amakuru yawe bwite."
+        ]
+      },
+      "takeaway": {
+        "en": "Pause, verify the original source and protect personal information.",
+        "rw": "Banza utekereze, genzura isoko rya mbere kandi urinde amakuru bwite."
+      }
+    },
+    {
+      "id": "study-review-methods",
+      "category": "general",
+      "title": {
+        "en": "Active Recall and Spaced Review",
+        "rw": "Kwibuka no gusubiramo mu bihe bitandukanye"
+      },
+      "summary": {
+        "en": "Use recall, feedback and short review sessions to strengthen understanding.",
+        "rw": "Koresha kwibuka, ibisubizo bigusubiza amakuru n'amasomo magufi kugira ngo urusheho gusobanukirwa."
+      },
+      "points": {
+        "en": [
+          "After reading a short section, close it and recall the main ideas.",
+          "Check your recall against the lesson and correct missing details.",
+          "Review topics on different days instead of cramming everything at once.",
+          "Use incorrect answers to identify what you need to understand better.",
+          "Explain concepts in your own words and connect them to examples.",
+          "Set small study goals and take breaks when needed."
+        ],
+        "rw": [
+          "Nyuma yo gusoma agace gato, pfuka inyandiko ugerageze kwibuka ibitekerezo by'ingenzi.",
+          "Gereranya ibyo wibutse n'isomo maze ukosore ibisobanuro wibagiwe.",
+          "Subiramo ingingo mu minsi itandukanye aho kwiga byose icyarimwe.",
+          "Koresha ibisubizo bitari byo kugira ngo umenye ibyo ugomba gusobanukirwa kurushaho.",
+          "Sobanura ibitekerezo mu magambo yawe kandi ubihuze n'ingero.",
+          "Shyiraho intego nto zo kwiga kandi ufate akaruhuko igihe bikenewe."
+        ]
+      },
+      "takeaway": {
+        "en": "Recall, check, explain and revisit: learning improves through active practice.",
+        "rw": "Ibuka, genzura, sobanura kandi wongere usubiremo: kwiga birushaho kunoga iyo ubigizemo uruhare."
+      }
+    },
+    {
+      "id": "water-hygiene",
+      "category": "general",
+      "title": {
+        "en": "Safe Water and Hand Hygiene",
+        "rw": "Amazi meza n'isuku y'intoki"
+      },
+      "summary": {
+        "en": "Learn safe water storage, handwashing and the role of sanitation.",
+        "rw": "Menya kubika amazi neza, gukaraba intoki n'akamaro k'isuku y'ubwiherero."
+      },
+      "points": {
+        "en": [
+          "Water that looks clear is not automatically safe to drink.",
+          "Store drinking water in clean, covered containers.",
+          "Wash hands with soap and clean water after toilet use and before food preparation or eating.",
+          "Keep toilets and shared sanitation facilities clean.",
+          "Follow local health authority instructions during water-quality alerts.",
+          "Seek qualified health advice when someone is unwell."
+        ],
+        "rw": [
+          "Amazi asa n'aho asukuye si ko buri gihe aba meza yo kunywa.",
+          "Bika amazi yo kunywa mu bikoresho bisukuye bifunze.",
+          "Karaba intoki n'isabune n'amazi meza nyuma yo kuva mu bwiherero na mbere yo gutegura cyangwa kurya ibiryo.",
+          "Sukura ubwiherero n'ibikoresho by'isuku rusange.",
+          "Kurikiza amabwiriza y'inzego z'ubuzima mu gihe hatanzwe umuburo ku bwiza bw'amazi.",
+          "Shaka inama z'umukozi w'ubuzima ubifitiye ubumenyi igihe umuntu arwaye."
+        ]
+      },
+      "takeaway": {
+        "en": "Safe water, handwashing and sanitation protect people together.",
+        "rw": "Amazi meza, gukaraba intoki n'isuku y'ubwiherero birinda abantu bifatanyije."
+      }
+    },
+    {
+      "id": "scientific-method",
+      "category": "general",
+      "title": {
+        "en": "The Scientific Method and Fair Tests",
+        "rw": "Uburyo bwa siyansi n'igerageza riboneye"
+      },
+      "summary": {
+        "en": "Understand questions, hypotheses, variables and evidence.",
+        "rw": "Sobanukirwa ibibazo, ibitekerezo byo kugerageza, ibihinduka n'ibimenyetso."
+      },
+      "points": {
+        "en": [
+          "Start with a clear question that can be investigated.",
+          "A hypothesis is a testable prediction, not a proven fact.",
+          "Identify what changes, what is measured and what stays the same.",
+          "Record observations accurately, including unexpected results.",
+          "Consider measurement errors and other possible explanations.",
+          "Revise conclusions when stronger evidence becomes available."
+        ],
+        "rw": [
+          "Tangira ikibazo gisobanutse gishobora gukorwaho ubushakashatsi.",
+          "Igitekerezo cyo kugerageza ni ibyo uteganya bishobora kugenzurwa, si ukuri kwamaze kwemezwa.",
+          "Menya icyo uhindura, icyo upima n'icyo ugumana uko kiri.",
+          "Andika ibyo witegereje neza, harimo n'ibyo utari witeze.",
+          "Tekereza ku makosa yo gupima n'ibindi bisobanuro bishoboka.",
+          "Vugurura imyanzuro igihe habonetse ibimenyetso bikomeye kurushaho."
+        ]
+      },
+      "takeaway": {
+        "en": "Good science tests explanations and reports evidence honestly.",
+        "rw": "Siyansi nziza igerageza ibisobanuro kandi ikavuga ibimenyetso mu kuri."
       }
     }
   ]

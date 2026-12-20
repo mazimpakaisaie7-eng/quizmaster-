@@ -61,13 +61,25 @@
       loading = false;
     }
   }
+  function recordTitle(record, lang) {
+    const item = record.item;
+    return value(item,'title',lang) || value(item,'name',lang) || value(item,'question',lang) || item.id || '';
+  }
+  function recordBody(item, lang) {
+    const parts = [];
+    for (const key of ['summary','description','meaning','action','definition','body','points','takeaway']) {
+      if (item[key] !== undefined) parts.push(typeof item[key] === 'object' && !Array.isArray(item[key]) ? value(item,key,lang) : flatten(item[key]));
+      if (lang === 'rw' && item[key+'_rw']) parts.push(flatten(item[key+'_rw']));
+    }
+    return parts.join(' ').trim();
+  }
   function answer(query) {
     if (!ready) { ui.results.textContent = language()==='rw'?'Tegereza amasomo abanze gufunguka.':'Please wait for the learning library to load.'; return; }
     const lang=language(), terms=words(query);
     if (!terms.length) { ui.results.textContent=lang==='rw'?'Andika ikibazo kirimo amagambo make asobanura icyo ushaka kumenya.':'Type a question with a few topic words.'; return; }
     const ranked=records.map(r=>{
       let score=0;
-      const title=clean(r.title), hay=r.hay;
+      const title=clean(recordTitle(r,lang)), hay=r.hay;
       for(const w of terms){ if(title.includes(w)) score+=5; if(hay.includes(w)) score+=2; }
       if(r.type==='question' && (query.includes('?') || /question|ikibazo|ikibazo cya/.test(clean(query)))) score+=0.3;
       return {...r,score};
@@ -80,14 +92,18 @@
     const intro=document.createElement('p'); intro.className='qm-tutor-intro'; intro.textContent=lang==='rw'?'Dore amasomo n’ingero bihuye n’ikibazo cyawe. Soma ibisobanuro n’aho byavuye.':'Here are matching lessons and examples from the study library. Read the explanation and its source.'; ui.results.append(intro);
     for(const r of ranked){
       const card=document.createElement('article'); card.className='qm-tutor-result';
-      const h=document.createElement('h3'); h.textContent=r.title; card.append(h);
+      const title=recordTitle(r,lang);
+      const h=document.createElement('h3'); h.textContent=title; card.append(h);
       const label=document.createElement('span'); label.className='qm-tutor-tag'; label.textContent=({question:lang==='rw'?'Ikibazo cyo kwitoza':'Practice question',article:lang==='rw'?'Learning Centre':'Learning Centre',sign:lang==='rw'?'Icyapa':'Road sign',lesson:lang==='rw'?'Isomo':'Lesson'})[r.type]; card.append(label);
-      if(r.type==='sign' && r.item.image){const img=document.createElement('img');img.src=r.item.image;img.alt=r.title;img.loading='lazy';card.append(img);}
+      if(r.type==='sign' && r.item.image){const img=document.createElement('img');img.src=r.item.image;img.alt=title;img.loading='lazy';card.append(img);}
       if(r.type==='question'){
         const correct=value(r.item,'answer',lang); const explanation=value(r.item,'explanation',lang);
         const p=document.createElement('p');p.textContent=lang==='rw'?'Igisubizo cy’icyo kibazo: ':'Answer: '; const strong=document.createElement('strong');strong.textContent=correct;p.append(strong);card.append(p);
         if(explanation){const e=document.createElement('p');e.textContent=explanation;card.append(e);}
-      } else if(r.body){const p=document.createElement('p');p.textContent=r.body.slice(0,900)+(r.body.length>900?'…':'');card.append(p);}
+      } else {
+        const body=recordBody(r.item,lang);
+        if(body){const p=document.createElement('p');p.textContent=body.slice(0,900)+(body.length>900?'…':'');card.append(p);}
+      }
       if(r.type==='sign'){
         const meaning=value(r.item,'meaning',lang)||value(r.item,'description',lang); if(meaning){const p=document.createElement('p');p.textContent=meaning;card.append(p);}
         const caution=document.createElement('small');caution.textContent=lang==='rw'?'Icyitonderwa: ibipimo by’ibyapa n’amategeko bishobora gutandukana; kurikiza amabwiriza yemewe y’u Rwanda.':'Note: sign standards and rules can vary; follow current official Rwanda guidance.';card.append(caution);

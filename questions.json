@@ -18675,5 +18675,445 @@
     "explanation": "When unsure, do not improvise; slow down and seek the clear authorised direction.",
     "explanation_rw": "Iyo utizeye, ntukore ibyo wiboneye; gabanya umuvuduko ukurikize amabwiriza asobanutse yemewe.",
     "image": "./road-scenarios/roadworks.webp"
+  },
+  {
+    "id": "traffic_1001",
+    "category": "traffic",
+    "question": "A pedestrian is waiting at a marked crossing. What should a driver do?",
+    "question_rw": "Umunyamaguru ategereje ahambukirwa hagenewe. Umushoferi agomba gukora iki?",
+    "options": [
+      "Approach cautiously and follow the applicable crossing rules",
+      "Speed up to pass before the pedestrian",
+      "Sound the horn continuously",
+      "Drive around other vehicles without checking"
+    ],
+    "options_rw": [
+      "Kwegera yitonze kandi agakurikiza amabwiriza agenga aho kwambukira",
+      "Kongera umuvuduko kugira ngo anyure mbere y'umunyamaguru",
+      "Gukomeza kuvuza ihoni",
+      "Kunyura ku zindi modoka atagenzuye"
+    ],
+    "answer": "Approach cautiously and follow the applicable crossing rules",
+    "answer_rw": "Kwegera yitonze kandi agakurikiza amabwiriza agenga aho kwambukira",
+    "explanation": "A marked crossing is a place where drivers should expect pedestrians and respond according to the signs, signals and current rules.",
+    "explanation_rw": "Ahambukirwa hagenewe ni ahantu abashoferi bagomba kwitegura abanyamaguru kandi bakurikiza ibyapa, amatara n'amabwiriza agezweho."
+  },
+  {
+    "id": "traffic_1002",
+    "category": "traffic",
+    "question": "Rain makes the road surface slippery. Which adjustment is safest?",
+    "question_rw": "Imvura itumye umuhanda unyerera. Ni iyihe mpinduka itekanye kurusha izindi?",
+    "options": [
+      "Reduce speed smoothly and increase following distance",
+      "Follow the vehicle ahead more closely",
+      "Brake sharply at every bend",
+      "Ignore the road surface if the tyres are new"
+    ],
+    "options_rw": [
+      "Kugabanya umuvuduko buhoro no kongera intera ukurikira ikinyabiziga",
+      "Kugendera hafi cyane y'ikinyabiziga kiri imbere",
+      "Gufata feri bikomeye kuri buri kona",
+      "Kwirengagiza uko umuhanda umeze niba amapine ari mashya"
+    ],
+    "answer": "Reduce speed smoothly and increase following distance",
+    "answer_rw": "Kugabanya umuvuduko buhoro no kongera intera ukurikira ikinyabiziga",
+    "explanation": "Wet surfaces can reduce grip. A smooth speed reduction and greater space allow more time to respond.",
+    "explanation_rw": "Imihanda itose ishobora kugabanya uko amapine afata umuhanda. Kugabanya umuvuduko buhoro no gusiga intera bitanga igihe cyo kwirinda."
+  },
+  {
+    "id": "traffic_1003",
+    "category": "traffic",
+    "question": "You see a road sign with a supplementary plate. What should you do?",
+    "question_rw": "Ubonye icyapa kiriho inyandiko y'inyongera. Ugomba gukora iki?",
+    "options": [
+      "Read the main sign and the supplementary plate together",
+      "Ignore the plate and read only the symbol",
+      "Assume the plate is decorative",
+      "Follow only the colour"
+    ],
+    "options_rw": [
+      "Gusoma icyapa nyamukuru n'inyandiko y'inyongera ubifatanyije",
+      "Kwirengagiza inyandiko ugasoma ikimenyetso gusa",
+      "Gufata inyandiko nk'umutako",
+      "Gukurikiza ibara gusa"
+    ],
+    "answer": "Read the main sign and the supplementary plate together",
+    "answer_rw": "Gusoma icyapa nyamukuru n'inyandiko y'inyongera ubifatanyije",
+    "explanation": "A supplementary plate can add conditions or details that affect how the main sign applies.",
+    "explanation_rw": "Inyandiko y'inyongera ishobora kongeraho ibisabwa cyangwa ibisobanuro bihindura uko icyapa nyamukuru gikurikizwa."
+  },
+  {
+    "id": "traffic_1004",
+    "category": "traffic",
+    "question": "At a road emergency, what should a bystander prioritise first?",
+    "question_rw": "Mu gihe habaye ikibazo cyihutirwa mu muhanda, umuntu uhageze agomba kubanza iki?",
+    "options": [
+      "Keep themselves and others away from immediate danger",
+      "Run into moving traffic to stop vehicles",
+      "Move every injured person immediately",
+      "Take photographs before calling for help"
+    ],
+    "options_rw": [
+      "Kwirinda no kurinda abandi akaga kihutirwa",
+      "Kwirukira mu binyabiziga bigenda kugira ngo abihagarike",
+      "Guhita yimura abakomeretse bose",
+      "Gufotora mbere yo guhamagara ubutabazi"
+    ],
+    "answer": "Keep themselves and others away from immediate danger",
+    "answer_rw": "Kwirinda no kurinda abandi akaga kihutirwa",
+    "explanation": "A responder should not become another casualty. Personal safety comes before approaching the scene.",
+    "explanation_rw": "Utabara ntagomba kuba undi ukeneye gutabarwa. Umutekano we uza mbere yo kwegera ahabereye ikibazo."
+  },
+  {
+    "id": "traffic_1005",
+    "category": "traffic",
+    "question": "Why should a motorcycle passenger avoid sudden movements?",
+    "question_rw": "Kuki umugenzi kuri moto agomba kwirinda kunyeganyega gitunguranye?",
+    "options": [
+      "Sudden movement can affect the motorcycle's balance",
+      "It makes the motorcycle use less fuel",
+      "It improves the rider's view",
+      "It changes the road signs"
+    ],
+    "options_rw": [
+      "Kuko bishobora guhungabanya uburinganire bwa moto",
+      "Kuko bituma moto ikoresha lisansi nke",
+      "Kuko byongera uko umutwara abona",
+      "Kuko bihindura ibyapa byo mu muhanda"
+    ],
+    "answer": "Sudden movement can affect the motorcycle's balance",
+    "answer_rw": "Kuko bishobora guhungabanya uburinganire bwa moto",
+    "explanation": "A passenger's movement can affect balance and distract the rider, so passengers should sit securely and follow instructions.",
+    "explanation_rw": "Kunyeganyega k'umugenzi bishobora guhungabanya uburinganire no kurangaza umutwara, bityo agomba kwicara neza agakurikiza amabwiriza."
+  },
+  {
+    "id": "traffic_1006",
+    "category": "traffic",
+    "question": "A driver notices that heavy rain makes it difficult to see. What is the safest choice?",
+    "question_rw": "Umushoferi abonye ko imvura nyinshi ituma kubona bigorana. Ni ikihe cyemezo gitekanye?",
+    "options": [
+      "Slow down and stop at a safe permitted place if continuing is unsafe",
+      "Continue at the same speed",
+      "Turn off all lights",
+      "Stop in the middle of the traffic lane"
+    ],
+    "options_rw": [
+      "Kugabanya umuvuduko no guhagarara ahantu hatekanye hemewe niba gukomeza biteje ibyago",
+      "Gukomeza ku muvuduko umwe",
+      "Kuzimya amatara yose",
+      "Guhagarara hagati mu murongo w'ibinyabiziga"
+    ],
+    "answer": "Slow down and stop at a safe permitted place if continuing is unsafe",
+    "answer_rw": "Kugabanya umuvuduko no guhagarara ahantu hatekanye hemewe niba gukomeza biteje ibyago",
+    "explanation": "If visibility is too poor, continuing may be unsafe. Stop only where stopping is safe and permitted.",
+    "explanation_rw": "Iyo utabona neza, gukomeza bishobora guteza ibyago. Hagarara gusa ahantu hatekanye kandi hemewe."
+  },
+  {
+    "id": "traffic_1007",
+    "category": "traffic",
+    "question": "What is the main purpose of checking tyres and brakes before a journey?",
+    "question_rw": "Intego nyamukuru yo kugenzura amapine na feri mbere y'urugendo ni iyihe?",
+    "options": [
+      "To identify problems that could affect safe control",
+      "To make the vehicle look newer",
+      "To increase the number of passengers",
+      "To avoid reading road signs"
+    ],
+    "options_rw": [
+      "Kumenya ibibazo bishobora kugira ingaruka ku kugenzura ikinyabiziga mu mutekano",
+      "Gutuma ikinyabiziga gisa n'ikishya",
+      "Kongera umubare w'abagenzi",
+      "Kwirinda gusoma ibyapa"
+    ],
+    "answer": "To identify problems that could affect safe control",
+    "answer_rw": "Kumenya ibibazo bishobora kugira ingaruka ku kugenzura ikinyabiziga mu mutekano",
+    "explanation": "Tyres and brakes are important for grip and stopping. Checks can identify faults before travel.",
+    "explanation_rw": "Amapine na feri ni ingenzi mu gufata umuhanda no guhagarara. Igenzura rifasha kumenya ibibazo mbere y'urugendo."
+  },
+  {
+    "id": "traffic_1008",
+    "category": "traffic",
+    "question": "A traffic officer gives a clear instruction at a junction. What should a road user do?",
+    "question_rw": "Umukozi wo mu muhanda atanze amabwiriza asobanutse mu ihuriro ry'imihanda. Umukoresha umuhanda agomba gukora iki?",
+    "options": [
+      "Follow the authorised instruction and remain alert",
+      "Ignore it if a different movement seems faster",
+      "Ask passengers to decide",
+      "Follow another driver's guess"
+    ],
+    "options_rw": [
+      "Gukurikiza amabwiriza yemewe kandi agakomeza kwitwararika",
+      "Kuyirengagiza niba hari indi nzira isa n'iyihuta",
+      "Gusaba abagenzi gufata icyemezo",
+      "Gukurikiza ibyo undi mushoferi akeka"
+    ],
+    "answer": "Follow the authorised instruction and remain alert",
+    "answer_rw": "Gukurikiza amabwiriza yemewe kandi agakomeza kwitwararika",
+    "explanation": "Current road rules give authorised officers responsibilities for directing traffic. Road users should follow lawful instructions.",
+    "explanation_rw": "Amategeko y'umuhanda agezweho aha abakozi babifitiye ububasha inshingano zo kuyobora urujya n'uruza. Abakoresha umuhanda bagomba gukurikiza amabwiriza yemewe."
+  },
+  {
+    "id": "traffic_1009",
+    "category": "traffic",
+    "question": "Why should a driver leave extra space behind the vehicle ahead?",
+    "question_rw": "Kuki umushoferi agomba gusiga intera ihagije hagati ye n'ikinyabiziga kiri imbere?",
+    "options": [
+      "To allow time and distance to respond if it slows or stops",
+      "To prevent other vehicles from using the road",
+      "To make overtaking compulsory",
+      "To avoid checking mirrors"
+    ],
+    "options_rw": [
+      "Kugira igihe n'intera byo kwitwara iyo kigabanyije umuvuduko cyangwa gihagaze",
+      "Kubuza ibindi binyabiziga gukoresha umuhanda",
+      "Gutuma kurenga biba itegeko",
+      "Kwirinda kureba mu ndorerwamo"
+    ],
+    "answer": "To allow time and distance to respond if it slows or stops",
+    "answer_rw": "Kugira igihe n'intera byo kwitwara iyo kigabanyije umuvuduko cyangwa gihagaze",
+    "explanation": "A safe following distance gives the driver more time to notice and respond to changes ahead.",
+    "explanation_rw": "Intera itekanye itanga igihe kinini cyo kubona no kwitwara ku mpinduka ziri imbere."
+  },
+  {
+    "id": "traffic_1010",
+    "category": "traffic",
+    "question": "A sign is damaged and its message is unclear. What is the safest response?",
+    "question_rw": "Icyapa cyangiritse ku buryo ubutumwa butumvikana. Ni iyihe myitwarire itekanye?",
+    "options": [
+      "Slow down, observe the road and follow clear official instructions",
+      "Guess the meaning and accelerate",
+      "Ignore all other road users",
+      "Stop suddenly in a dangerous place"
+    ],
+    "options_rw": [
+      "Kugabanya umuvuduko, kwitegereza umuhanda no gukurikiza amabwiriza yemewe asobanutse",
+      "Gukeka icyo gisobanura no kongera umuvuduko",
+      "Kwirengagiza abandi bakoresha umuhanda bose",
+      "Guhagarara gitunguranye ahateje ibyago"
+    ],
+    "answer": "Slow down, observe the road and follow clear official instructions",
+    "answer_rw": "Kugabanya umuvuduko, kwitegereza umuhanda no gukurikiza amabwiriza yemewe asobanutse",
+    "explanation": "When a sign is unclear, do not guess. Adjust cautiously and use other reliable road information.",
+    "explanation_rw": "Iyo icyapa kitumvikana, ntukagereke. Witware witonze kandi ukoreshe andi makuru yizewe yo mu muhanda."
+  },
+  {
+    "id": "general_1001",
+    "category": "general",
+    "question": "Which action best checks whether an online claim is reliable?",
+    "question_rw": "Ni ikihe gikorwa gifasha kugenzura neza niba amakuru yo kuri internet yizewe?",
+    "options": [
+      "Find the original source and check its evidence and date",
+      "Share it because many people forwarded it",
+      "Trust it because it has a dramatic headline",
+      "Ignore the publication date"
+    ],
+    "options_rw": [
+      "Gushaka isoko rya mbere no kugenzura ibimenyetso n'itariki",
+      "Kuyasangiza abandi kuko abantu benshi bayohereje",
+      "Kuyemera kuko ifite umutwe ukabiriza",
+      "Kwirengagiza itariki yatangarijweho"
+    ],
+    "answer": "Find the original source and check its evidence and date",
+    "answer_rw": "Gushaka isoko rya mbere no kugenzura ibimenyetso n'itariki",
+    "explanation": "Original sources, evidence and publication dates help readers judge reliability and current relevance.",
+    "explanation_rw": "Amasoko ya mbere, ibimenyetso n'amatariki bifasha abasomyi gusuzuma niba amakuru yizewe kandi akiri mashya."
+  },
+  {
+    "id": "general_1002",
+    "category": "general",
+    "question": "What is retrieval practice in learning?",
+    "question_rw": "Imyitozo yo kwibuka mu myigire ni iki?",
+    "options": [
+      "Trying to recall information without looking at the material",
+      "Copying a paragraph repeatedly",
+      "Reading without checking understanding",
+      "Memorising page numbers only"
+    ],
+    "options_rw": [
+      "Kugerageza kwibuka amakuru utareba mu nyandiko",
+      "Gukoporora igika inshuro nyinshi",
+      "Gusoma utagenzura niba wasobanukiwe",
+      "Kufata mu mutwe nimero z'impapuro gusa"
+    ],
+    "answer": "Trying to recall information without looking at the material",
+    "answer_rw": "Kugerageza kwibuka amakuru utareba mu nyandiko",
+    "explanation": "Retrieval practice strengthens learning by asking the learner to bring information to mind before checking it.",
+    "explanation_rw": "Imyitozo yo kwibuka ifasha kwiga kuko isaba uwiga kuzana amakuru mu mutwe mbere yo kuyagenzura."
+  },
+  {
+    "id": "general_1003",
+    "category": "general",
+    "question": "In a fair simple experiment, what should a learner do with other conditions?",
+    "question_rw": "Mu igerageza ryoroshye riboneye, uwiga agomba gukora iki ku bindi bintu?",
+    "options": [
+      "Keep them the same while changing the factor being tested",
+      "Change every factor at the same time",
+      "Hide unexpected observations",
+      "Choose the result before testing"
+    ],
+    "options_rw": [
+      "Kubigumana uko biri mu gihe ahindura ikintu kiri kugeragezwa",
+      "Guhindura ibintu byose icyarimwe",
+      "Guhisha ibyo yitegereje bitari byitezwe",
+      "Guhitamo igisubizo mbere yo kugerageza"
+    ],
+    "answer": "Keep them the same while changing the factor being tested",
+    "answer_rw": "Kubigumana uko biri mu gihe ahindura ikintu kiri kugeragezwa",
+    "explanation": "Keeping other conditions stable helps identify which factor may have caused the observed result.",
+    "explanation_rw": "Kugumana ibindi bintu uko biri bifasha kumenya ikintu gishobora kuba cyateye igisubizo cyabonetse."
+  },
+  {
+    "id": "general_1004",
+    "category": "general",
+    "question": "What is the main purpose of a household budget?",
+    "question_rw": "Intego nyamukuru y'ingengo y'imari y'urugo ni iyihe?",
+    "options": [
+      "Plan expected income and spending over a period",
+      "Guarantee that income will increase",
+      "Remove every unexpected cost",
+      "Replace all financial records"
+    ],
+    "options_rw": [
+      "Guteganya amafaranga yinjira n'akoreshwa mu gihe runaka",
+      "Kwemeza ko amafaranga yinjira aziyongera",
+      "Gukuraho amafaranga yose atari ateganyijwe",
+      "Gusimbura inyandiko zose z'imari"
+    ],
+    "answer": "Plan expected income and spending over a period",
+    "answer_rw": "Guteganya amafaranga yinjira n'akoreshwa mu gihe runaka",
+    "explanation": "A budget is a plan for comparing expected income with planned spending and saving.",
+    "explanation_rw": "Ingengo y'imari ni gahunda yo kugereranya amafaranga ateganyijwe kwinjira n'ayo gukoresha cyangwa kuzigama."
+  },
+  {
+    "id": "general_1005",
+    "category": "general",
+    "question": "Why should drinking water be stored in a clean covered container?",
+    "question_rw": "Kuki amazi yo kunywa agomba kubikwa mu kintu gisukuye gifunze?",
+    "options": [
+      "To reduce the chance of contamination",
+      "To make the water sweeter",
+      "To change its mineral content",
+      "To make it boil faster"
+    ],
+    "options_rw": [
+      "Kugabanya ibyago byo kwandura",
+      "Kugira ngo amazi aryohere",
+      "Guhindura imyunyu irimo",
+      "Kuyatuma abira vuba"
+    ],
+    "answer": "To reduce the chance of contamination",
+    "answer_rw": "Kugabanya ibyago byo kwandura",
+    "explanation": "A clean covered container helps protect stored water from dirt and other sources of contamination.",
+    "explanation_rw": "Igikoresho gisukuye gifunze gifasha kurinda amazi abitswe umwanda n'ibindi bishobora kuyanduza."
+  },
+  {
+    "id": "general_1006",
+    "category": "general",
+    "question": "Which statement best describes the difference between weather and climate?",
+    "question_rw": "Ni iyihe nteruro isobanura neza itandukaniro riri hagati y'ibihe n'imiterere y'ikirere mu gihe kirekire?",
+    "options": [
+      "Weather is short-term; climate describes patterns over many years",
+      "Weather and climate mean exactly the same thing",
+      "Climate changes every hour",
+      "Weather is measured only over centuries"
+    ],
+    "options_rw": [
+      "Ibihe ni iby'igihe gito; imiterere y'ikirere isobanura uko ibintu bigenda mu myaka myinshi",
+      "Ibihe n'imiterere y'ikirere bisobanura ikintu kimwe neza neza",
+      "Imiterere y'ikirere ihinduka buri saha",
+      "Ibihe bipimwa mu binyejana gusa"
+    ],
+    "answer": "Weather is short-term; climate describes patterns over many years",
+    "answer_rw": "Ibihe ni iby'igihe gito; imiterere y'ikirere isobanura uko ibintu bigenda mu myaka myinshi",
+    "explanation": "Weather describes current or short-term atmospheric conditions, while climate is based on long-term patterns.",
+    "explanation_rw": "Ibihe bisobanura uko ikirere kimeze ubu cyangwa mu gihe gito, naho imiterere y'ikirere ishingira ku buryo bw'igihe kirekire."
+  },
+  {
+    "id": "general_1007",
+    "category": "general",
+    "question": "Which is the best first step in reducing household waste?",
+    "question_rw": "Ni iyihe ntambwe ya mbere nziza mu kugabanya imyanda yo mu rugo?",
+    "options": [
+      "Avoid creating unnecessary waste",
+      "Burn all mixed rubbish",
+      "Throw rubbish into a drain",
+      "Buy more disposable packaging"
+    ],
+    "options_rw": [
+      "Kwirinda gukora imyanda idakenewe",
+      "Gutwika imyanda yose ivanze",
+      "Kujugunya imyanda mu muyoboro w'amazi",
+      "Kugura ibipfunyika byinshi bijugunywa nyuma yo gukoreshwa"
+    ],
+    "answer": "Avoid creating unnecessary waste",
+    "answer_rw": "Kwirinda gukora imyanda idakenewe",
+    "explanation": "Preventing unnecessary waste reduces the amount that must later be collected and managed.",
+    "explanation_rw": "Gukumira imyanda idakenewe bigabanya ingano igomba gukusanywa no gucungwa nyuma."
+  },
+  {
+    "id": "general_1008",
+    "category": "general",
+    "question": "Which item is most important to keep private when making a digital payment?",
+    "question_rw": "Ni ikihe kintu cy'ingenzi kurinda ubuzima bwite mu gihe wishyura hakoreshejwe ikoranabuhanga?",
+    "options": [
+      "Your PIN or one-time verification code",
+      "The shop's public opening hours",
+      "The public name of the service",
+      "The advertised product description"
+    ],
+    "options_rw": [
+      "PIN yawe cyangwa kode yo kwemeza ikoreshwa rimwe",
+      "Amasaha rusange iduka rifunguriraho",
+      "Izina rusange rya serivisi",
+      "Ibisobanuro by'ibicuruzwa byamamaza"
+    ],
+    "answer": "Your PIN or one-time verification code",
+    "answer_rw": "PIN yawe cyangwa kode yo kwemeza ikoreshwa rimwe",
+    "explanation": "PINs and one-time codes can authorise access or transactions and should never be shared with others.",
+    "explanation_rw": "PIN na kode ikoreshwa rimwe bishobora kwemeza kwinjira cyangwa kwishyura, bityo ntibigomba gusangizwa abandi."
+  },
+  {
+    "id": "general_1009",
+    "category": "general",
+    "question": "What does a scientific hypothesis represent?",
+    "question_rw": "Igitekerezo cya siyansi cyo kugerageza kigaragaza iki?",
+    "options": [
+      "A testable proposed explanation or prediction",
+      "A fact that can never change",
+      "A result selected before an experiment",
+      "A personal opinion without a test"
+    ],
+    "options_rw": [
+      "Ibisobanuro cyangwa ibyo umuntu ateganya bishobora kugeragezwa",
+      "Ukuri kudashobora na rimwe guhinduka",
+      "Igisubizo cyatoranyijwe mbere y'igerageza",
+      "Igitekerezo bwite kidashobora kugeragezwa"
+    ],
+    "answer": "A testable proposed explanation or prediction",
+    "answer_rw": "Ibisobanuro cyangwa ibyo umuntu ateganya bishobora kugeragezwa",
+    "explanation": "A hypothesis is a proposed explanation or prediction that can be tested against observations.",
+    "explanation_rw": "Igitekerezo cyo kugerageza ni ibisobanuro cyangwa ibyo umuntu ateganya bishobora kugenzurwa hifashishijwe ibyo yitegereje."
+  },
+  {
+    "id": "general_1010",
+    "category": "general",
+    "question": "Why is it useful to explain a lesson in your own words?",
+    "question_rw": "Kuki ari byiza gusobanura isomo mu magambo yawe bwite?",
+    "options": [
+      "It shows whether you understand the idea",
+      "It guarantees a perfect score",
+      "It removes the need to check facts",
+      "It makes every source unnecessary"
+    ],
+    "options_rw": [
+      "Bigaragaza niba wasobanukiwe igitekerezo",
+      "Bituma ubona amanota yuzuye byanze bikunze",
+      "Bikuraho gukenera kugenzura amakuru",
+      "Bituma amasoko yose ataba akenewe"
+    ],
+    "answer": "It shows whether you understand the idea",
+    "answer_rw": "Bigaragaza niba wasobanukiwe igitekerezo",
+    "explanation": "Explaining in your own words helps reveal gaps in understanding and supports meaningful learning.",
+    "explanation_rw": "Gusobanura mu magambo yawe bifasha kugaragaza ibyo utarasobanukirwa kandi bigashyigikira imyigire ifite ireme."
   }
 ]
