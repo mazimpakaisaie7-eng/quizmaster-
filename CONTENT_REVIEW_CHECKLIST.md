@@ -1,4 +1,4 @@
-# Content and AdSense review checklist — 4.7.0
+# Content and AdSense review checklist — 4.7.1
 
 Use this after deployment and before requesting a new review.
 

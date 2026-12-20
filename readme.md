@@ -1,4 +1,4 @@
-# Quiz Master Rwanda — Release 4.7.0
+# Quiz Master Rwanda — Release 4.7.1
 
 A bilingual English/Kinyarwanda educational website and PWA focused on road safety and general knowledge.
 
@@ -15,7 +15,7 @@ A bilingual English/Kinyarwanda educational website and PWA focused on road safe
 The road-law learning material links to Rwanda's Official Gazette publication of Law No. 014/2026. Always check the complete current law and any implementing orders before relying on a legal requirement. The illustrated sign catalogue is a learning aid and is not represented as a certified complete national catalogue.
 
 ## Update behaviour
-The service worker cache is versioned `4.7.0`. HTML, JSON, JavaScript and CSS use a network-first strategy with cached fallback for offline use. A new service worker activates promptly, claims open pages and causes an existing controlled page to reload once when the new worker takes control. The homepage and content pages check for a new worker on visits.
+The service worker cache is versioned `4.7.1`. HTML, JSON, JavaScript and CSS use a network-first strategy with cached fallback for offline use. A new service worker activates promptly, claims open pages and causes an existing controlled page to reload once when the new worker takes control. The homepage and content pages check for a new worker on visits.
 
 ## Google Analytics and AdSense
 - GA4 Measurement ID: `G-3FP8R0NDZN`.

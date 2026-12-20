@@ -1,4 +1,4 @@
-# Google setup and AdSense readiness — Quiz Master Rwanda 4.7.0
+# Google setup and AdSense readiness — Quiz Master Rwanda 4.7.1
 
 ## Current code configuration
 - GA4 measurement ID: `G-3FP8R0NDZN`.

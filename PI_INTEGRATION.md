@@ -1,5 +1,5 @@
 # Pi Network Integration — Quiz Master Rwanda
-Release: 4.7.0 — production/Mainnet build
+Release: 4.7.1 — production/Mainnet build
 
 ## Implemented in this archive
 - Official Pi SDK loaded from `https://sdk.minepi.com/pi-sdk.js`.

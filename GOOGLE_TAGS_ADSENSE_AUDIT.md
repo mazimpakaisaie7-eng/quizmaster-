@@ -1,4 +1,4 @@
-# Google Analytics and AdSense code audit — 4.7.0
+# Google Analytics and AdSense code audit — 4.7.1
 
 Build date: 20 December 2026.
 
