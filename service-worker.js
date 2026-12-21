@@ -1,7 +1,7 @@
 
 /* =========================================================
    🇷🇼 QUIZ MASTER RWANDA
-   SERVICE WORKER — VERSION 4.7.0
+   SERVICE WORKER — VERSION 4.7.1
 
    Compatible with:
    - questions.js VERSION 4.4.0 (existing quiz engine; unchanged)
@@ -26,7 +26,7 @@
    ========================================================= */
 
 const CACHE_PREFIX = "quizmaster-cache-";
-const CACHE_VERSION = "4.7.0";
+const CACHE_VERSION = "4.7.1";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* =========================================================
