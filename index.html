@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
 
-  <title>Quiz Master Rwanda | Learn, Practise & Grow</title>
-  <meta name="description" content="Learn with Quiz Master Rwanda through interactive road-safety and general-knowledge quizzes, clear explanations, progress tracking and bilingual learning in English and Kinyarwanda.">
+  <title>Quiz Master Rwanda | Road Rules & Road Safety Learning</title>
+  <meta name="description" content="Learn Rwanda road safety, traffic rules and road signs with interactive quizzes, clear explanations and lessons in English, Kinyarwanda and French.">
   <meta name="robots" content="index,follow">
   <meta name="author" content="Quiz Master Rwanda">
 
@@ -20,14 +20,14 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Quiz Master Rwanda | Bilingual Learning and Quizzes">
-  <meta property="og:description" content="Practise road safety and general knowledge, read practical lessons and track learning progress in English and Kinyarwanda.">
+  <meta property="og:title" content="Quiz Master Rwanda | Road Rules & Road Safety">
+  <meta property="og:description" content="Learn Rwanda road rules, understand traffic signs and practise safe road use in English, Kinyarwanda and French.">
   <meta property="og:url" content="https://quizmaster-liard-five.vercel.app/">
   <meta property="og:site_name" content="Quiz Master Rwanda">
   <meta property="og:image" content="https://quizmaster-liard-five.vercel.app/icon-512-3.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Quiz Master Rwanda">
-  <meta name="twitter:description" content="Bilingual learning, practical lessons and interactive quizzes.">
+  <meta name="twitter:description" content="Road rules, traffic signs, original lessons and interactive road-safety practice in three languages.">
   <meta name="twitter:image" content="https://quizmaster-liard-five.vercel.app/icon-512-3.png">
 
   <script type="application/ld+json">
@@ -36,8 +36,8 @@
     "@type": "WebSite",
     "name": "Quiz Master Rwanda",
     "url": "https://quizmaster-liard-five.vercel.app/",
-    "description": "A bilingual educational website offering road-safety and general-knowledge learning materials and quizzes.",
-    "inLanguage": ["en", "rw"],
+    "description": "A road-safety education website with Rwanda traffic rules, illustrated road signs, original lessons and quizzes.",
+    "inLanguage": ["en", "rw", "fr"],
     "publisher": {
       "@type": "Organization",
       "name": "Quiz Master Rwanda",
@@ -51,11 +51,11 @@
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Quiz Master Rwanda",
-    "description": "Self-guided bilingual learning activities covering road safety and general knowledge.",
+    "description": "Self-guided road-safety learning activities covering traffic rules, signs, safe driving and pedestrian safety.",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Any",
     "browserRequirements": "A modern web browser with JavaScript enabled",
-    "inLanguage": ["en", "rw"],
+    "inLanguage": ["en", "rw", "fr"],
     "url": "https://quizmaster-liard-five.vercel.app/"
   }
   </script>
@@ -957,10 +957,33 @@
     .qm-tutor-tag{display:inline-block;border-radius:999px;background:#e3f1ff;color:#15548b;padding:4px 8px;font-size:.75rem;font-weight:750}
     body.qm-tutor-open{overflow:hidden}
     @media(max-width:560px){.qm-tutor-panel{padding:14px}.qm-tutor-form{flex-direction:column}.qm-tutor-form .btn{width:100%}.qm-tutor-head h2{font-size:1.2rem}}
-  </style>
+  
+
+  /* Version 5.2.0: clean road-safety-first home screen */
+  body { background:#f3f8f5!important; color:#17251d!important; }
+  .app-header { background:#ffffff!important; border-bottom:1px solid #d8e8dd!important; box-shadow:0 3px 18px rgba(20,70,42,.06); }
+  .brand { color:#174d32!important; }
+  .app-header .btn { background:#edf5f0!important; border:1px solid #d4e4d9!important; border-radius:12px!important; }
+  #homeScreen .panel { max-width:980px; margin:18px auto!important; border-radius:22px!important; }
+  #homeScreen .welcome { text-align:center; }
+  #homeScreen .hero-banner { width:100%; max-height:190px; object-fit:cover; border-radius:17px; }
+  #homeScreen .welcome h1 { color:#145b36!important; font-size:clamp(1.65rem,4vw,2.35rem)!important; }
+  #homeScreen .tagline { font-weight:800; letter-spacing:.02em; }
+  #homeScreen .home-quick-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:18px 0; }
+  #homeScreen .home-quick-links a,#homeScreen .home-quick-links button { min-height:74px; display:flex; flex-direction:column; justify-content:center; gap:5px; border:1px solid #d5e6db!important; border-radius:14px!important; padding:12px!important; text-align:center; font-weight:800; color:#145b36!important; background:#f1f8f3!important; }
+  #homeScreen .home-quick-links a span,#homeScreen .home-quick-links button span { font-size:.78rem; font-weight:500; color:#53685b!important; }
+  #homeScreen .stats { gap:10px; }
+  #homeScreen .stat { background:#f4f9f5!important; border:1px solid #dce9e0!important; border-radius:13px!important; color:#24382c!important; }
+  #homeScreen .setup-section { border-radius:17px!important; }
+  #homeScreen #confirmSetupBtn,#homeScreen #startBtn { min-height:50px!important; border-radius:13px!important; font-weight:800!important; }
+  #homeScreen #startBtn { background:linear-gradient(120deg,#168447,#1769d2)!important; }
+  .pi-auth-panel { max-width:980px; margin:12px auto!important; border-radius:14px!important; }
+  @media(max-width:620px) { #homeScreen .home-quick-links { grid-template-columns:1fr 1fr!important; } #homeScreen .home-quick-links a,#homeScreen .home-quick-links button { min-height:68px!important; } #homeScreen .hero-banner { max-height:125px; } }
+
+</style>
   <!-- Official Pi Network SDK -->
   <script src="https://sdk.minepi.com/pi-sdk.js"></script>
-  <!-- AdSense is intentionally not loaded on quiz/home screens. -->
+  <!-- Existing AdSense publisher loader is enabled; Auto Ads placement is controlled by Google account settings. -->
   <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FP8R0NDZN"></script>
   <script>
@@ -1064,6 +1087,8 @@
   }
 </style>
 
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2666698676518429" crossorigin="anonymous"></script>
+
 </head>
 
 <body>
@@ -1086,7 +1111,6 @@
       <button type="button" id="roadSignsMenuBtn">🚦 Road Safety Academy</button>
       <button type="button" id="settingsBtn">⚙️ Settings</button>
       <button type="button" id="shareBtn">📤 Share Quiz Master</button>
-      <button type="button" id="musicMenuBtn">🎵 Music Settings</button>
       <a href="./articles.html">📚 Learning Centre</a>
       <a href="./about.html">ℹ️ About</a>
       <a href="./contact.html">✉️ Contact & Help</a>
@@ -1116,23 +1140,22 @@
           alt="The Rwanda flag and Kigali city skyline" width="1440" height="253"
           fetchpriority="high" decoding="async">
         <h1>Ikaze muri Quiz Master Rwanda!</h1>
-        <p class="tagline">Learn <span>•</span> Think <span>•</span> Succeed</p>
-        <p class="welcome-description">Hitamo ururimi n'ubwoko bw'ibibazo, wige kandi ugerageze ubumenyi bwawe.</p>
+        <p class="tagline">Road Rules <span>•</span> Learn <span>•</span> Stay Safe</p>
+        <p class="welcome-description">Hitamo ururimi, wige amategeko y'umuhanda, usobanukirwe ibyapa kandi witoze gukoresha umuhanda neza.</p>
         <div class="home-quick-links" aria-label="Learning resources">
-          <a href="./articles.html">📚 Learning Centre <span>Read practical lessons</span></a>
-          <button type="button" class="rs-home-link" id="qmTutorHomeBtn">🤖 Smart Study Helper <span>Ask questions using the app’s lessons and road signs — works offline after loading</span></button>
-          <button type="button" class="rs-home-link" id="openRoadSignsBtn">🚦 Road Safety Academy <span>Study 100 illustrated signs, learn and take mock tests</span></button>
-          <a href="./about.html">ℹ️ About Quiz Master <span>How the platform works</span></a>
+          <a href="./articles.html">📚 Amasomo y'Umuhanda <span>Read original road-safety lessons</span></a>
+          <button type="button" class="rs-home-link" id="openRoadSignsBtn">🚦 Ibyapa n'Imyitozo <span>Study 100 illustrated signs and take practice tests</span></button>
+          <a href="./about.html">ℹ️ Abo Turibo <span>About this road-safety learning platform</span></a>
         </div>
       </div>
 
       <div class="stats">
         <div class="stat">
-          <span>Current Round</span>
+          <span>Practice Round</span>
           <strong id="homeRound">1</strong>
         </div>
         <div class="stat">
-          <span>Best Score</span>
+          <span>Best Result</span>
           <strong id="homeScore">0</strong>
         </div>
         <div class="stat">
@@ -1153,25 +1176,16 @@
             data-language="rw" aria-pressed="false">
             <span class="choice-flag" aria-hidden="true">🇷🇼</span><span>Kinyarwanda</span>
           </button>
-        </div>
-
-        <h2 class="section-heading"><span class="step-number">2</span> Hitamo ubwoko bw’ibibazo ushaka gukina</h2>
-
-        <div class="choice-grid category-grid">
-          <button type="button" class="choice mode-btn category-choice"
-            data-mode="traffic" aria-pressed="false">
-            <span class="category-symbol" aria-hidden="true">🚦</span>
-            <span class="category-copy"><strong>Road Safety</strong><small>Amategeko y'umuhanda</small></span>
-          </button>
-          <button type="button" class="choice mode-btn category-choice"
-            data-mode="general" aria-pressed="false">
-            <span class="category-symbol" aria-hidden="true">🌍</span>
-            <span class="category-copy"><strong>General Knowledge</strong><small>Ubumenyi rusange</small></span>
+          <button type="button" class="choice language-btn"
+            data-language="fr" aria-pressed="false">
+            <span class="choice-flag" aria-hidden="true">🇫🇷</span><span>Français</span>
           </button>
         </div>
+
+        <p class="setup-hint">🚦 Road safety quizzes, traffic signs, practical lessons and mock examinations.</p>
 
         <div class="summary" id="selectionSummary" aria-live="polite">
-          Choose your language and quiz category to continue.
+          Choose your language to continue with road-safety practice.
         </div>
 
         <div class="error" id="setupError" role="alert"></div>
@@ -1210,7 +1224,7 @@
       </div>
 
       <div class="question-meta">
-        <span id="categoryIndicator">General Knowledge</span>
+        <span id="categoryIndicator">Road Safety</span>
         <span id="timerBox">⏱ <span id="timer">30</span>s</span>
       </div>
 
@@ -1340,7 +1354,7 @@
         <div class="rs-section-heading"><div><h2 id="roadLessonHeading">Road safety lessons</h2><p>Understand the rules, not only memorise the signs</p></div></div>
         <div id="roadLessonDetail" hidden></div>
         <div class="rs-lesson-grid" id="roadLessonGrid"></div>
-        <div class="rs-section-heading"><div><h2>Learn more</h2><p>General knowledge and wider learning resources</p></div></div>
+        <div class="rs-section-heading"><div><h2>Learn more</h2><p>Road-safety lessons and practical learning resources</p></div></div>
         <a class="rs-button secondary" href="./articles.html">📚 Open the Learning Centre</a>
         <div class="rs-source-links">
           <a href="https://police.gov.rw/uploads/tx_download/OG_n___Special_of_10.03.2026__Ikoreshwa_ry_umuhanda.pdf" target="_blank" rel="noopener">🇷🇼 Rwanda Official Gazette — Law No. 014/2026</a>
@@ -1385,7 +1399,7 @@
 
 <footer>
   <p><strong>Quiz Master 🇷🇼</strong></p>
-  <p>Learn • Play • Improve</p>
+  <p>Learn • Practise • Stay Safe</p>
   <p>
     <a href="./about.html">About</a>
     <a href="./articles.html">Learning Centre</a>
