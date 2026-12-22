@@ -24,9 +24,9 @@
     safety: ['Road safety','Umutekano wo mu muhanda'],
     foundations: ['Basics','Iby’ibanze']
   };
-  const t = (en,rw) => state.language === 'rw' ? rw : en;
-  const field = (o,k) => t(o?.[k] || '', o?.[k+'_rw'] || o?.[k] || '');
-  const bi = o => t(o?.en || '', o?.rw || o?.en || '');
+  const t = (en,rw,fr) => state.language === 'rw' ? (rw || en || fr || '') : state.language === 'fr' ? (fr || en || rw || '') : (en || rw || fr || '');
+  const field = (o,k) => t(o?.[k] || '', o?.[k+'_rw'] || o?.[k] || '', o?.[k+'_fr'] || '');
+  const bi = o => t(o?.en || '', o?.rw || o?.en || '', o?.fr || '');
   const esc = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const shuffle = a => [...a].sort(()=>Math.random()-.5);
   function readProgress(){
@@ -39,7 +39,7 @@
     try { localStorage.setItem('qmRoadAcademyProgress',JSON.stringify(state.progress)); } catch(_){}
     renderStats();
   }
-  function labelCategory(c){return categoryNames[c]?.[state.language==='rw'?1:0] || c;}
+  function labelCategory(c){const names=categoryNames[c]||[c,c]; if(state.language==='rw')return names[1]||names[0]; if(state.language==='fr')return ({warning:'Panneaux de danger',prohibition:'Interdictions',mandatory:'Obligations',information:'Informations',marking:'Marquages routiers',signal:'Feux de circulation',regulatory:'Réglementation',junction:'Intersections',safety:'Sécurité routière',foundations:'Notions de base'}[c]||names[0]); return names[0];}
   function navigate(id){
     document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));
     $(id)?.classList.add('active');
@@ -60,7 +60,7 @@
       state.lessons=lessonsData.lessons||[];
       state.trafficQuestions=questionsData.filter(q=>q.category==='traffic' && Array.isArray(q.options) && q.options.length===4);
       renderCategories();renderGrid();renderLessons();renderStats();
-      $('roadSignCount').textContent=t(`${state.signs.length} signs • ${state.lessons.length} study lessons`,`Ibyapa ${state.signs.length} • Amasomo ${state.lessons.length}`);
+      updateAcademyCount();
     }catch(err){
       if(grid)grid.innerHTML=`<p class="rs-error">${esc(t('Learning content could not load. Check your connection and refresh.','Inyigisho ntizafungutse. Reba internet wongere ufungure.'))}</p>`;
       console.error('[Road Safety Academy]',err);
@@ -91,7 +91,7 @@
   function visibleSigns(){
     return state.signs.filter(s=>{
       const c=state.category==='regulatory'?['prohibition','mandatory'].includes(s.category):(state.category==='all'||s.category===state.category);
-      const hay=[s.name,s.name_rw,s.meaning,s.meaning_rw,s.action,s.action_rw].join(' ').toLocaleLowerCase();
+      const hay=[s.name,s.name_rw,s.name_fr,s.meaning,s.meaning_rw,s.meaning_fr,s.action,s.action_rw,s.action_fr].join(' ').toLocaleLowerCase();
       return c && (!state.search || hay.includes(state.search.toLocaleLowerCase()));
     });
   }
@@ -128,17 +128,19 @@
     $('roadSignSearchWrap').hidden=true;
     $('roadSignDetail').scrollIntoView({behavior:'smooth',block:'start'});
   }
+  function visibleLessons(){return state.lessons;}
+  function updateAcademyCount(){const el=$('roadSignCount');if(!el)return;const count=visibleLessons().length;el.textContent=state.language==='fr'?`${state.signs.length} panneaux • ${count} leçons disponibles`:state.language==='rw'?`Ibyapa ${state.signs.length} • Amasomo ${count}`:`${state.signs.length} signs • ${count} study lessons`;}
   function renderLessons(){
     const el=$('roadLessonGrid');if(!el)return;
-    el.innerHTML=state.lessons.map(l=>`<button type="button" class="rs-lesson-card" data-lesson="${esc(l.id)}">
+    el.innerHTML=visibleLessons().map(l=>`<button type="button" class="rs-lesson-card" data-lesson="${esc(l.id)}">
       <span class="rs-lesson-icon">▤</span><strong>${esc(bi(l.title))}</strong><span>${esc(bi(l.summary))}</span>
-      <small>${esc(t('Read lesson →','Soma isomo →'))}</small></button>`).join('');
+      <small>${esc(t('Read lesson →','Soma isomo →','Lire la leçon →'))}</small></button>`).join('');
     el.querySelectorAll('[data-lesson]').forEach(b=>b.addEventListener('click',()=>showLesson(b.dataset.lesson)));
   }
   function showLesson(id){
-    const l=state.lessons.find(x=>x.id===id);if(!l)return;
-    const points=state.language==='rw'?l.points.rw:l.points.en;
-    $('roadLessonDetail').innerHTML=`<article class="rs-lesson-detail"><span class="rs-kicker">${esc(labelCategory(l.category))}</span><h2>${esc(bi(l.title))}</h2><p>${esc(bi(l.summary))}</p><ol>${points.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="rs-takeaway"><strong>${esc(t('Key takeaway','Icyo ugomba kwibuka'))}</strong><p>${esc(bi(l.takeaway))}</p></div><button class="rs-button secondary" type="button" id="rsLessonBack">← ${esc(t('Back to lessons','Subira ku masomo'))}</button></article>`;
+    const l=visibleLessons().find(x=>x.id===id);if(!l)return;
+    const points=state.language==='rw'?l.points.rw:state.language==='fr'?(l.points.fr||l.points.en):l.points.en;
+    $('roadLessonDetail').innerHTML=`<article class="rs-lesson-detail"><span class="rs-kicker">${esc(labelCategory(l.category))}</span><h2>${esc(bi(l.title))}</h2><p>${esc(bi(l.summary))}</p><ol>${points.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="rs-takeaway"><strong>${esc(t('Key takeaway','Icyo ugomba kwibuka','À retenir'))}</strong><p>${esc(bi(l.takeaway))}</p></div><button class="rs-button secondary" type="button" id="rsLessonBack">← ${esc(t('Back to lessons','Subira ku masomo','Retour aux leçons'))}</button></article>`;
     $('roadLessonDetail').hidden=false;$('roadLessonGrid').hidden=true;
     $('rsLessonBack').addEventListener('click',()=>{$('roadLessonDetail').hidden=true;$('roadLessonGrid').hidden=false;});
     $('roadLessonDetail').scrollIntoView({behavior:'smooth',block:'start'});
@@ -147,24 +149,25 @@
     const pool=shuffle(state.signs).slice(0,Math.min(10,state.signs.length));
     return pool.map(s=>{
       const wrong=shuffle(state.signs.filter(x=>x.id!==s.id)).slice(0,3);
-      const choices=shuffle([s,...wrong]).map(x=>({id:x.id,en:x.name,rw:x.name_rw}));
-      return {id:s.id,image:s.image,prompt:`What does this road sign mean?`,prompt_rw:'Iki cyapa cyo mu muhanda gisobanura iki?',choices,answerId:s.id,explanation:s.meaning+' '+s.action,explanation_rw:s.meaning_rw+' '+s.action_rw};
+      const choices=shuffle([s,...wrong]).map(x=>({id:x.id,en:x.name,rw:x.name_rw,fr:x.name_fr}));
+      return {id:s.id,image:s.image,prompt:`What does this road sign mean?`,prompt_rw:'Iki cyapa cyo mu muhanda gisobanura iki?',prompt_fr:'Que signifie ce panneau routier ?',choices,answerId:s.id,explanation:s.meaning+' '+s.action,explanation_rw:s.meaning_rw+' '+s.action_rw,explanation_fr:(s.meaning_fr||'')+' '+(s.action_fr||'')};
     });
   }
   function buildScenarioQuiz(){
-    return shuffle(state.trafficQuestions.filter(q=>String(q.id).startsWith('photo_scenario_'))).map(q=>({
-      id:q.id,image:q.image||'',prompt:q.question,prompt_rw:q.question_rw,
-      choices:q.options.map((v,i)=>({id:String(i),en:v,rw:q.options_rw[i]})),
-      answerId:String(q.options.indexOf(q.answer)),
-      explanation:q.explanation||'',explanation_rw:q.explanation_rw||''
+    return shuffle(state.trafficQuestions.filter(q=>String(q.id).startsWith('photo_scenario_') && (state.language!=='fr'||q.question_fr))).map(q=>({
+      id:q.id,image:q.image||'',prompt:q.question,prompt_rw:q.question_rw,prompt_fr:q.question_fr,
+      choices:q.options.map((v,i)=>({id:String(i),en:v,rw:q.options_rw[i],fr:q.options_fr?.[i]||''})),
+      answerId:String(q.answerIndex ?? q.options.indexOf(q.answer)),
+      explanation:q.explanation||'',explanation_rw:q.explanation_rw||'',explanation_fr:q.explanation_fr||''
     }));
   }
   function buildMockExam(){
-    return shuffle(state.trafficQuestions).slice(0,Math.min(30,state.trafficQuestions.length)).map(q=>({
-      id:q.id,image:q.image||'',prompt:q.question,prompt_rw:q.question_rw,
-      choices:q.options.map((v,i)=>({id:String(i),en:v,rw:q.options_rw[i]})),
-      answerId:String(q.options.indexOf(q.answer)),
-      explanation:q.explanation||'',explanation_rw:q.explanation_rw||''
+    const pool=state.language==='fr'?state.trafficQuestions.filter(q=>q.question_fr&&q.options_fr?.length===4):state.trafficQuestions;
+    return shuffle(pool).slice(0,Math.min(30,pool.length)).map(q=>({
+      id:q.id,image:q.image||'',prompt:q.question,prompt_rw:q.question_rw,prompt_fr:q.question_fr,
+      choices:q.options.map((v,i)=>({id:String(i),en:v,rw:q.options_rw[i],fr:q.options_fr?.[i]||''})),
+      answerId:String(q.answerIndex ?? q.options.indexOf(q.answer)),
+      explanation:q.explanation||'',explanation_rw:q.explanation_rw||'',explanation_fr:q.explanation_fr||''
     }));
   }
   function startQuiz(exam=false,scenarioOnly=false){
@@ -192,13 +195,13 @@
   function renderQuestion(){
     const q=state.quiz[state.index];if(!q){finishQuiz(false);return;}
     state.selected=null;
-    const prompt=state.language==='rw'?q.prompt_rw:q.prompt;
+    const prompt=t(q.prompt,q.prompt_rw,q.prompt_fr);
     const image=q.image?`<img class="rs-question-image" src="${esc(q.image)}" alt="${esc(t('Question illustration','Ishusho rijyanye n’ikibazo'))}">`:'';
     const progress=Math.round((state.index/state.quiz.length)*100);
-    $('roadSignQuestion').innerHTML=`<div class="rs-quiz-top"><span>${esc(state.exam?t('Mock examination','Ikizamini cy’igerageza'):t('Sign practice','Imyitozo y’ibyapa'))} · ${state.index+1}/${state.quiz.length}</span>${state.exam?'<strong id="rsTimer">30:00</strong>':''}</div>
+    $('roadSignQuestion').innerHTML=`<div class="rs-quiz-top"><span>${esc(state.exam?t('Mock examination','Ikizamini cy’igerageza'):t('Sign practice','Imyitozo y’ibyapa','Exercices sur les panneaux'))} · ${state.index+1}/${state.quiz.length}</span>${state.exam?'<strong id="rsTimer">30:00</strong>':''}</div>
       <div class="rs-progress-track"><span style="width:${progress}%"></span></div>
       ${image}<h2 class="rs-question-title">${esc(prompt)}</h2>
-      <div class="rs-options">${q.choices.map(c=>`<button type="button" class="rs-option" data-choice="${esc(c.id)}">${esc(state.language==='rw'?c.rw:c.en)}</button>`).join('')}</div>
+      <div class="rs-options">${q.choices.map(c=>`<button type="button" class="rs-option" data-choice="${esc(c.id)}">${esc(t(c.en,c.rw,c.fr))}</button>`).join('')}</div>
       <div class="rs-feedback" id="rsFeedback" aria-live="polite"></div>
       <div class="rs-quiz-controls"><button type="button" class="rs-button secondary" id="rsExit">${esc(t('Exit','Sohoka'))}</button><button type="button" class="rs-button primary" id="rsSubmit" ${state.exam?'':'disabled'}>${esc(state.exam?t('Submit / skip','Ohereza / simbuka'):t('Check answer','Reba igisubizo'))}</button></div>`;
     $('roadSignQuestion').querySelectorAll('[data-choice]').forEach(b=>b.addEventListener('click',()=>{
@@ -236,7 +239,7 @@
       fb.textContent=state.selected?t('Answer saved. Continue to the next question. Feedback is shown after the test.','Igisubizo cyabitswe. Komeza ku kibazo gikurikira. Ibisobanuro urabibona urangije ikizamini.'):t('Question skipped. Continue to the next question.','Iki kibazo uragisimbutse. Komeza ku gikurikira.');
     }else{
       fb.className='rs-feedback '+(correct?'good':'bad');
-      fb.textContent=correct?t('Correct! ','Ni byo! ')+(state.language==='rw'?q.explanation_rw:q.explanation):t('Not quite. ','Si byo neza. ')+(state.language==='rw'?q.explanation_rw:q.explanation);
+      fb.textContent=correct?t('Correct! ','Ni byo! ','Correct ! ')+t(q.explanation,q.explanation_rw,q.explanation_fr):t('Not quite. ','Si byo neza. ','Pas tout à fait. ')+t(q.explanation,q.explanation_rw,q.explanation_fr);
     }
     const btn=$('rsSubmit');btn.disabled=false;
     btn.textContent=state.index===state.quiz.length-1?t('Finish','Soza'):t('Next question','Ikibazo gikurikira');
@@ -256,7 +259,7 @@
       <p>${esc(t('Review the correct answer and explanation for every question below.','Subiramo igisubizo nyacyo n’impamvu kuri buri kibazo hepfo.'))}</p></div>
       <div class="rs-review-list">${state.quiz.map((q,i)=>{
         const a=state.answers[i],chosen=q.choices.find(c=>c.id===a?.selected),right=q.choices.find(c=>c.id===q.answerId);
-        return `<article class="rs-review-item ${a?.correct?'is-correct':'is-wrong'}">${q.image?`<img src="${esc(q.image)}" alt="">`:''}<div><small>${esc(t('Question','Ikibazo'))} ${i+1}</small><strong>${esc(state.language==='rw'?q.prompt_rw:q.prompt)}</strong><p class="${a?.correct?'rs-correct':'rs-wrong'}">${esc(a?.correct?t('Correct','Ni byo'):t('Incorrect','Si byo'))}</p><p><b>${esc(t('Your answer:','Igisubizo cyawe:'))}</b> ${esc(chosen?(state.language==='rw'?chosen.rw:chosen.en):t('Not answered','Nta gisubizo'))}</p><p><b>${esc(t('Correct answer:','Igisubizo nyacyo:'))}</b> ${esc(right?(state.language==='rw'?right.rw:right.en):'')}</p><p>${esc(state.language==='rw'?q.explanation_rw:q.explanation)}</p></div></article>`;
+        return `<article class="rs-review-item ${a?.correct?'is-correct':'is-wrong'}">${q.image?`<img src="${esc(q.image)}" alt="">`:''}<div><small>${esc(t('Question','Ikibazo'))} ${i+1}</small><strong>${esc(t(q.prompt,q.prompt_rw,q.prompt_fr))}</strong><p class="${a?.correct?'rs-correct':'rs-wrong'}">${esc(a?.correct?t('Correct','Ni byo'):t('Incorrect','Si byo'))}</p><p><b>${esc(t('Your answer:','Igisubizo cyawe:'))}</b> ${esc(chosen?t(chosen.en,chosen.rw,chosen.fr):t('Not answered','Nta gisubizo','Sans réponse'))}</p><p><b>${esc(t('Correct answer:','Igisubizo nyacyo:'))}</b> ${esc(right?t(right.en,right.rw,right.fr):'')}</p><p>${esc(t(q.explanation,q.explanation_rw,q.explanation_fr))}</p></div></article>`;
       }).join('')}</div>
       <div class="rs-quiz-controls"><button class="rs-button secondary" type="button" id="rsReviewBack">${esc(t('Back to academy','Subira mu masomo'))}</button><button class="rs-button primary" type="button" id="rsRetry">${esc(t('Try another test','Ongera ugerageze'))}</button></div>`;
     $('rsReviewBack').addEventListener('click',()=>{$('roadSignReviewArea').hidden=true;$('roadSignStudyArea').hidden=false;});
@@ -269,16 +272,18 @@
     $('rsExamBest') && ($('rsExamBest').textContent=String(p.examBest)+'%');
   }
   function setLanguage(){
-    try{state.language=localStorage.getItem('quizmasterLanguage')==='rw'?'rw':'en';}catch(_){state.language='en';}
-    const title=$('roadSignTitle');if(title)title.textContent=t('Road Signs Encyclopedia','Ibyapa byo mu muhanda');
-    const intro=$('roadSignIntro');if(intro)intro.textContent=t('Search, study and practise with illustrated signs, clear notes and mock tests.','Shakisha, iga kandi ukore imyitozo ukoresheje ibyapa bifite amashusho, inyigisho zisobanutse n’ibizamini by’igerageza.');
-    $('roadSignsStudyBtn') && ($('roadSignsStudyBtn').textContent=t('Study library','Amasomo y’ibyapa'));
-    $('roadSignsQuizBtn') && ($('roadSignsQuizBtn').textContent=t('Sign practice','Imyitozo y’ibyapa'));
-    $('roadSignsExamBtn') && ($('roadSignsExamBtn').textContent=t('Road safety mock exam','Ikizamini cy’igerageza'));
-    $('roadScenesQuizBtn') && ($('roadScenesQuizBtn').textContent=t('Road scene practice','Imyitozo y’amashusho y’umuhanda'));
-    $('roadSignsHomeBtn') && ($('roadSignsHomeBtn').textContent=t('← Home','← Ahabanza'));
-    $('roadLessonHeading') && ($('roadLessonHeading').textContent=t('Road safety lessons','Amasomo y’umutekano wo mu muhanda'));
-    $('roadExamNote') && ($('roadExamNote').textContent=t('Sign practice: 10 questions • Road-scene practice: 16 questions • Mock exam: 30 questions in 30 minutes • Practice target: 70% (not an official exam standard).','Imyitozo y’ibyapa: ibibazo 10 • Imyitozo y’amashusho: ibibazo 16 • Ikizamini: ibibazo 30 mu minota 30 • Intego yo gutsinda mu myitozo: 70% (si igipimo cy’ikizamini cya Leta).'));
+    try{const saved=localStorage.getItem('quizmasterLanguage');state.language=['en','rw','fr'].includes(saved)?saved:'en';}catch(_){state.language='en';}
+    const title=$('roadSignTitle');if(title)title.textContent=t('Road Signs Encyclopedia','Ibyapa byo mu muhanda','Encyclopédie des panneaux routiers');
+    const intro=$('roadSignIntro');if(intro)intro.textContent=t('Search, study and practise with illustrated signs, clear notes and mock tests.','Shakisha, iga kandi ukore imyitozo ukoresheje ibyapa bifite amashusho, inyigisho zisobanutse n’ibizamini by’igerageza.','Recherchez, étudiez et pratiquez avec des panneaux illustrés, des explications claires et des examens blancs.');
+    $('roadSignsStudyBtn') && ($('roadSignsStudyBtn').textContent=t('Study library','Amasomo y’ibyapa','Bibliothèque des panneaux'));
+    $('roadSignsQuizBtn') && ($('roadSignsQuizBtn').textContent=t('Sign practice','Imyitozo y’ibyapa','Exercices sur les panneaux'));
+    $('roadSignsExamBtn') && ($('roadSignsExamBtn').textContent=t('Road safety mock exam','Ikizamini cy’igerageza','Examen blanc de sécurité routière'));
+    $('roadScenesQuizBtn') && ($('roadScenesQuizBtn').textContent=t('Road scene practice','Imyitozo y’amashusho y’umuhanda','Exercices sur les situations routières'));
+    $('roadSignsHomeBtn') && ($('roadSignsHomeBtn').textContent=t('← Home','← Ahabanza','← Accueil'));
+    $('roadLessonHeading') && ($('roadLessonHeading').textContent=t('Road safety lessons','Amasomo y’umutekano wo mu muhanda','Leçons de sécurité routière'));
+    $('roadExamNote') && ($('roadExamNote').textContent=state.language==='fr'?'Exercices sur les panneaux : 10 questions • Examen blanc : 30 questions disponibles en français • Les scénarios illustrés restent disponibles en anglais et en kinyarwanda. Objectif d’entraînement : 70 % (ce n’est pas une norme officielle).':t('Sign practice: 10 questions • Road-scene practice: 16 questions • Mock exam: 30 questions in 30 minutes • Practice target: 70% (not an official exam standard).','Imyitozo y’ibyapa: ibibazo 10 • Imyitozo y’amashusho: ibibazo 16 • Ikizamini: ibibazo 30 mu minota 30 • Intego yo gutsinda mu myitozo: 70% (si igipimo cy’ikizamini cya Leta).'));
+    const scenarioButton=$('roadScenesQuizBtn');if(scenarioButton){scenarioButton.disabled=state.language==='fr';scenarioButton.title=state.language==='fr'?'Les scénarios illustrés ne sont pas encore entièrement traduits en français.':'';}
+    updateAcademyCount();
     $('roadSignDisclaimer') && ($('roadSignDisclaimer').textContent=t('Independent educational resource. Sign illustrations are learning aids and may not reproduce every official national sign design. The applicable road sign, law and authorised instructions always take priority.','Urubuga rwigenga rugamije kwigisha. Ibishushanyo by’ibyapa ni ibyo gufasha kwiga kandi bishobora kudahuza n’imiterere yose y’ibyapa byemewe mu gihugu. Icyapa kiri mu muhanda, amategeko n’amabwiriza y’ababifitiye ububasha ni byo bigomba gukurikizwa.'));
   }
   function init(){

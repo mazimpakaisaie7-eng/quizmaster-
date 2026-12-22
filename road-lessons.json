@@ -1,8 +1,9 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "language": [
     "en",
-    "rw"
+    "rw",
+    "fr"
   ],
   "lessons": [
     {
@@ -10,11 +11,13 @@
       "category": "foundations",
       "title": {
         "en": "How to read road signs",
-        "rw": "Uko wasoma ibyapa byo mu muhanda"
+        "rw": "Uko wasoma ibyapa byo mu muhanda",
+        "fr": "Lire les panneaux routiers"
       },
       "summary": {
         "en": "Recognise common sign shapes, colours and what they usually communicate.",
-        "rw": "Menya imiterere n'amabara y'ibyapa n'ubutumwa bikunze gutanga."
+        "rw": "Menya imiterere n'amabara y'ibyapa n'ubutumwa bikunze gutanga.",
+        "fr": "Reconnaître les formes et les couleurs des panneaux et comprendre les messages qu’ils transmettent."
       },
       "points": {
         "en": [
@@ -30,11 +33,19 @@
           "Ibyapa bitegeka bigaragaza amabwiriza agomba gukurikizwa, urugero nk'icyerekezo ugomba kunyuramo. Mu buryo bwinshi biba ari uruziga rw'ubururu.",
           "Ibyapa bitanga amakuru biyobora abakoresha umuhanda ku bikorwa remezo, aho berekeza cyangwa inzira. Akenshi biba ari urukiramende kandi bigakoresha amabara agengwa n'igipimo cy'igihugu.",
           "Imiterere n'amabara ni ibimenyetso bigufasha kumva, ariko ntibisimbura gusoma ikimenyetso kiri ku cyapa, inyandiko y'inyongera n'amategeko y'aho uri."
+        ],
+        "fr": [
+          "Les panneaux d’avertissement signalent un danger ou un changement de situation à venir. Leur forme et leur couleur aident à attirer rapidement l’attention.",
+          "Les panneaux d’interdiction indiquent une action interdite ou une restriction. Les panneaux d’obligation précisent la conduite ou la direction à respecter.",
+          "Les panneaux d’indication orientent les usagers vers des lieux, des services ou des itinéraires. Lisez toujours le symbole et les éventuels panneaux complémentaires.",
+          "La forme et la couleur sont des indices utiles, mais elles ne remplacent pas la lecture du panneau ni la connaissance des règles locales.",
+          "À l’approche d’un panneau, adaptez votre vitesse, observez l’environnement et choisissez une action prudente."
         ]
       },
       "takeaway": {
         "en": "Always read the whole sign and any supplementary plate; do not guess from colour alone.",
-        "rw": "Buri gihe soma icyapa cyose n'inyandiko y'inyongera; ntugashingire ku ibara gusa."
+        "rw": "Buri gihe soma icyapa cyose n'inyandiko y'inyongera; ntugashingire ku ibara gusa.",
+        "fr": "Ne vous fiez pas uniquement à la couleur : identifiez le symbole, le message et l’action attendue."
       }
     },
     {
@@ -42,11 +53,13 @@
       "category": "warning",
       "title": {
         "en": "Warning signs and hazard anticipation",
-        "rw": "Ibyapa biburira n'uko witegura ibyago"
+        "rw": "Ibyapa biburira n'uko witegura ibyago",
+        "fr": "Panneaux d’avertissement et anticipation des dangers"
       },
       "summary": {
         "en": "Learn to notice hazards early and adjust speed and attention.",
-        "rw": "Menya kubona ibyago hakiri kare no guhindura umuvuduko n'uburyo witonda."
+        "rw": "Menya kubona ibyago hakiri kare no guhindura umuvuduko n'uburyo witonda.",
+        "fr": "Repérer les risques à l’avance et adapter sa conduite avant d’atteindre une zone dangereuse."
       },
       "points": {
         "en": [
@@ -62,11 +75,19 @@
           "Gabanya umuvuduko hakiri kare kandi buhoro igihe kureba, gufata neza amapine cyangwa ubugari bw'umuhanda bishobora guhinduka.",
           "Ibyapa by'agateganyo by'imirimo yo mu muhanda bishobora gutandukana n'iby'igihe cyose. Kurikiza uko umuhanda uteye ubu n'amabwiriza y'ababifitiye ububasha.",
           "Icyapa kiburira inyamaswa, abanyamaguru, abanyamagare cyangwa umurongo w'imodoka gisaba kwitegura, si ukuvuga ko icyo cyago gihari byanze bikunze."
+        ],
+        "fr": [
+          "Un panneau d’avertissement annonce un danger possible : virage, intersection, passage d’enfants, chaussée glissante ou travaux.",
+          "Ralentissez progressivement avant la zone indiquée. Évitez les freinages brusques et gardez une marge pour réagir.",
+          "Regardez au-delà du panneau : la visibilité, les piétons, les autres véhicules et l’état de la chaussée peuvent modifier le niveau de risque.",
+          "Un panneau ne décrit pas toujours toutes les conditions présentes. Restez attentif même après l’avoir dépassé.",
+          "En cas de doute, choisissez une vitesse plus prudente et évitez toute manœuvre précipitée."
         ]
       },
       "takeaway": {
         "en": "A warning sign means anticipate, slow down when needed and stay ready.",
-        "rw": "Icyapa kiburira gisaba gutekereza ibyago biri imbere, kugabanya umuvuduko igihe bikenewe no gukomeza kuba maso."
+        "rw": "Icyapa kiburira gisaba gutekereza ibyago biri imbere, kugabanya umuvuduko igihe bikenewe no gukomeza kuba maso.",
+        "fr": "Anticiper un danger signifie observer tôt, réduire le risque et garder le contrôle du véhicule."
       }
     },
     {
@@ -74,11 +95,13 @@
       "category": "regulatory",
       "title": {
         "en": "Prohibitory and mandatory signs",
-        "rw": "Ibyapa bibuza n'ibyapa bitegeka"
+        "rw": "Ibyapa bibuza n'ibyapa bitegeka",
+        "fr": "Panneaux d’interdiction et d’obligation"
       },
       "summary": {
         "en": "Understand restrictions, required movements and signs that end a restriction.",
-        "rw": "Sobanukirwa ibibujijwe, ibyerekezo bitegetswe n'ibyapa birangiza imbogamizi."
+        "rw": "Sobanukirwa ibibujijwe, ibyerekezo bitegetswe n'ibyapa birangiza imbogamizi.",
+        "fr": "Comprendre les restrictions, les mouvements imposés et les panneaux qui mettent fin à une restriction."
       },
       "points": {
         "en": [
@@ -92,11 +115,19 @@
           "Ibyapa bitegeka bisaba kunyura mu cyerekezo cyangwa inzira runaka. Bishyire mu bikorwa hakiri kare wirinde guhindura umurongo utunguranye.",
           "Icyapa kirangiza imbogamizi kirangiza gusa imbogamizi cyerekana. Indi mipaka y'umuvuduko, amategeko n'ibyago biracyakurikizwa.",
           "Ntukibwire ko icyapa cyo mu gihugu kimwe gifite imiterere cyangwa ingaruka z'amategeko bisa neza neza n'iby'ikindi gihugu."
+        ],
+        "fr": [
+          "Les panneaux réglementaires communiquent des interdictions, des limites ou des obligations applicables aux usagers.",
+          "Une interdiction peut concerner l’accès, le stationnement, le dépassement, un virage ou une catégorie de véhicule.",
+          "Un panneau d’obligation impose une direction ou une action. Il faut le respecter même si une autre manœuvre semble plus pratique.",
+          "Certains panneaux indiquent la fin d’une restriction. Ne supposez pas qu’une règle est terminée sans avoir identifié le panneau correspondant.",
+          "Observez les panneaux additionnels et les marquages au sol, qui peuvent préciser la portée d’une instruction."
         ]
       },
       "takeaway": {
         "en": "Read the symbol and every supplementary detail before acting.",
-        "rw": "Banza usome ikimenyetso n'ibisobanuro byose by'inyongera mbere yo kugira icyo ukora."
+        "rw": "Banza usome ikimenyetso n'ibisobanuro byose by'inyongera mbere yo kugira icyo ukora.",
+        "fr": "Respectez les panneaux réglementaires et vérifiez leur portée avant d’effectuer une manœuvre."
       }
     },
     {
@@ -104,11 +135,13 @@
       "category": "marking",
       "title": {
         "en": "Road markings and lane guidance",
-        "rw": "Imirongo yo mu muhanda n'uko igena inzira"
+        "rw": "Imirongo yo mu muhanda n'uko igena inzira",
+        "fr": "Marquages routiers et guidage des voies"
       },
       "summary": {
         "en": "Learn the purpose of centre lines, stop lines and pedestrian crossings.",
-        "rw": "Menya akamaro k'imirongo yo hagati, uwo guhagararaho n'iy'abanyamaguru."
+        "rw": "Menya akamaro k'imirongo yo hagati, uwo guhagararaho n'iy'abanyamaguru.",
+        "fr": "Comprendre les lignes centrales, les lignes d’arrêt et les passages réservés aux piétons."
       },
       "points": {
         "en": [
@@ -124,11 +157,19 @@
           "Imirongo yo hagati ishobora gutandukanya ibinyabiziga bigenda mu byerekezo bitandukanye. Kumenya niba wemerewe kuwambuka biterwa n'imiterere yawo n'amategeko y'aho uri.",
           "Ahambukira abanyamaguru hagaragaza aho bashobora kwambukira; wegera witonze kandi ukurikize amategeko agenga uburenganzira bwo gutambuka.",
           "Agace k'ihuriro kagaragajwe n'ibara cyangwa indi mirongo kagomba kuguma katambamiwe nk'uko amategeko y'aho abiteganya."
+        ],
+        "fr": [
+          "Les marquages au sol organisent la circulation, séparent les flux et indiquent les endroits où s’arrêter ou céder le passage.",
+          "Une ligne continue peut interdire le franchissement ou le dépassement selon la règle applicable. Une ligne discontinue peut autoriser un changement de voie lorsque la manœuvre est sûre.",
+          "La ligne d’arrêt indique l’endroit où immobiliser le véhicule lorsque le signal ou la situation l’exige.",
+          "Les passages piétons signalent un espace de traversée. Ralentissez et laissez traverser les personnes conformément aux règles en vigueur.",
+          "Les marquages peuvent être moins visibles sous la pluie ou la nuit : réduisez la vitesse et redoublez d’attention."
         ]
       },
       "takeaway": {
         "en": "Observe markings before you reach them; never make a sudden manoeuvre.",
-        "rw": "Reba imirongo hakiri kare mbere yo kuyigeraho; wirinde guhindura icyerekezo utunguranye."
+        "rw": "Reba imirongo hakiri kare mbere yo kuyigeraho; wirinde guhindura icyerekezo utunguranye.",
+        "fr": "Les marquages complètent les panneaux et les feux. Observez-les avant de changer de voie ou de traverser une intersection."
       }
     },
     {
@@ -136,11 +177,13 @@
       "category": "signal",
       "title": {
         "en": "Traffic lights and authorised directions",
-        "rw": "Amatara yo mu muhanda n'amabwiriza y'ababifitiye ububasha"
+        "rw": "Amatara yo mu muhanda n'amabwiriza y'ababifitiye ububasha",
+        "fr": "Feux de circulation et directions autorisées"
       },
       "summary": {
         "en": "Understand basic signal meanings and why instructions must be followed.",
-        "rw": "Sobanukirwa ibisobanuro by'amatara n'impamvu amabwiriza agomba gukurikizwa."
+        "rw": "Sobanukirwa ibisobanuro by'amatara n'impamvu amabwiriza agomba gukurikizwa.",
+        "fr": "Comprendre les indications de base des feux et respecter les instructions des agents habilités."
       },
       "points": {
         "en": [
@@ -156,11 +199,19 @@
           "Umukozi ubifitiye ububasha ashobora gutanga amabwiriza agenga ibinyabiziga mu rwego rwo kurinda abakoresha umuhanda.",
           "Itegeko ry'u Rwanda No 014/2026, Ingingo ya 6(3), rivuga ko amabwiriza atanzwe n'umugenzacyaha cyangwa umukozi ubifitiye ububasha asimbura ibimenyetso byo mu muhanda muri icyo gihe.",
           "Ntukongere umuvuduko ushaka kurenga itara rigiye guhinduka; rigereho ushobora guhagarara mu mutekano."
+        ],
+        "fr": [
+          "Les feux de circulation organisent les mouvements des véhicules et des piétons afin de réduire les conflits aux intersections.",
+          "Un feu rouge signifie l’arrêt. Immobilisez-vous à la ligne prévue et ne bloquez pas le passage piéton.",
+          "Un feu vert autorise le mouvement indiqué, mais ne garantit pas que la voie est libre. Vérifiez les piétons et les véhicules déjà engagés.",
+          "Un feu jaune ou orange demande une attention particulière et le respect de la règle applicable. N’accélérez pas pour franchir un carrefour.",
+          "Les instructions d’un agent habilité doivent être suivies selon les règles en vigueur, même si elles diffèrent de l’indication habituelle du feu."
         ]
       },
       "takeaway": {
         "en": "In Rwanda, follow an authorised officer's traffic directions when they are managing traffic.",
-        "rw": "Mu Rwanda, kurikiza amabwiriza y'umukozi ubifitiye ububasha igihe ayobora ibinyabiziga."
+        "rw": "Mu Rwanda, kurikiza amabwiriza y'umukozi ubifitiye ububasha igihe ayobora ibinyabiziga.",
+        "fr": "Un feu autorisant le passage ne dispense jamais de vérifier que la manœuvre peut être effectuée sans danger."
       }
     },
     {
@@ -168,11 +219,13 @@
       "category": "junction",
       "title": {
         "en": "Junctions, priority and safe decisions",
-        "rw": "Amahuriro y'imihanda, uburenganzira bwo gutambuka n'ibyemezo bitekanye"
+        "rw": "Amahuriro y'imihanda, uburenganzira bwo gutambuka n'ibyemezo bitekanye",
+        "fr": "Intersections, priorité et décisions prudentes"
       },
       "summary": {
         "en": "Approach junctions carefully and never assume another road user has seen you.",
-        "rw": "Egera amahuriro witonze kandi ntukibwire ko abandi bakubonye."
+        "rw": "Egera amahuriro witonze kandi ntukibwire ko abandi bakubonye.",
+        "fr": "Aborder les intersections avec attention et ne jamais supposer qu’un autre usager vous a vu."
       },
       "points": {
         "en": [
@@ -188,11 +241,19 @@
           "Ku cyapa gisaba gutanga inzira, gabanya umuvuduko kandi uhe inzira abafite uburenganzira bwo kubanza hakurikijwe amategeko.",
           "Ntukinjire mu ihuriro igihe ibinyabiziga biri imbere byafunze aho ushobora gusohokera.",
           "Wite ku banyamaguru, abanyamagare na moto kuko bishobora kutagaragara neza mu myanya utabona."
+        ],
+        "fr": [
+          "Une intersection rassemble plusieurs trajectoires. Réduisez la vitesse et observez les véhicules, les cyclistes et les piétons.",
+          "Identifiez les panneaux, les feux et les marquages qui déterminent la priorité. N’inventez pas une priorité lorsque la signalisation n’est pas claire.",
+          "Avant de tourner, signalez votre intention suffisamment tôt et vérifiez les angles morts.",
+          "Ne vous engagez pas si la sortie de l’intersection est bloquée. Gardez les passages piétons et les voies libres.",
+          "Lorsque la situation est incertaine, ralentissez et attendez que le mouvement soit sûr et conforme aux règles."
         ]
       },
       "takeaway": {
         "en": "Only enter when you can clear the junction safely.",
-        "rw": "Injira mu ihuriro gusa igihe ushobora kurivamo mu mutekano."
+        "rw": "Injira mu ihuriro gusa igihe ushobora kurivamo mu mutekano.",
+        "fr": "À une intersection, observez, signalez, vérifiez la priorité et ne vous engagez que si l’espace est libre."
       }
     },
     {
@@ -200,11 +261,13 @@
       "category": "safety",
       "title": {
         "en": "Safe driving habits",
-        "rw": "Imyitwarire itekanye mu gutwara ikinyabiziga"
+        "rw": "Imyitwarire itekanye mu gutwara ikinyabiziga",
+        "fr": "Habitudes de conduite sûre"
       },
       "summary": {
         "en": "Build habits that reduce risk for drivers and all other road users.",
-        "rw": "Itoze imyitwarire igabanya ibyago ku bashoferi n'abandi bakoresha umuhanda."
+        "rw": "Itoze imyitwarire igabanya ibyago ku bashoferi n'abandi bakoresha umuhanda.",
+        "fr": "Adopter des habitudes qui réduisent les risques pour les conducteurs et tous les autres usagers."
       },
       "points": {
         "en": [
@@ -220,11 +283,19 @@
           "Sigaza intera ihagije hagati yawe n'ikinyabiziga kiri imbere kugira ngo ubashe kugabanya umuvuduko buhoro.",
           "Reba mu ndorerwamo no mu myanya utabona mbere yo guhindura icyerekezo cyangwa umwanya.",
           "Menyesha abandi aho uri igihe bisabwa kandi urebe ko ikinyabiziga cyawe kimeze neza ku buryo gishobora kugenda mu mutekano."
+        ],
+        "fr": [
+          "Préparez votre trajet et vérifiez l’état général du véhicule avant de partir.",
+          "Concentrez-vous sur la conduite. Évitez le téléphone et toute activité qui détourne votre attention.",
+          "Adaptez votre vitesse à la visibilité, à la circulation, à la chaussée et aux conditions météorologiques.",
+          "Gardez une distance suffisante pour pouvoir réagir sans freinage brutal.",
+          "Respectez les panneaux, les feux et les autres usagers, en accordant une attention particulière aux personnes les plus vulnérables."
         ]
       },
       "takeaway": {
         "en": "Safe driving is a continuous process of observing, anticipating and choosing a controlled response.",
-        "rw": "Gutwara mu mutekano bisaba guhora ureba, utekereza ibishobora kuba no guhitamo igikorwa kigenzurwa."
+        "rw": "Gutwara mu mutekano bisaba guhora ureba, utekereza ibishobora kuba no guhitamo igikorwa kigenzurwa.",
+        "fr": "Une conduite sûre repose sur l’attention, la préparation, la patience et le respect des règles."
       }
     },
     {
@@ -232,11 +303,13 @@
       "category": "foundations",
       "title": {
         "en": "Rwanda road traffic law: key starting points",
-        "rw": "Amategeko y’u Rwanda agenga umuhanda: iby’ingenzi"
+        "rw": "Amategeko y’u Rwanda agenga umuhanda: iby’ingenzi",
+        "fr": "Premiers repères sur le droit routier rwandais"
       },
       "summary": {
         "en": "A short orientation to Law No. 014/2026 and where to verify the current legal text.",
-        "rw": "Intangiriro ngufi ku Itegeko No 014/2026 n’aho wagenzura inyandiko y’amategeko agezweho."
+        "rw": "Intangiriro ngufi ku Itegeko No 014/2026 n’aho wagenzura inyandiko y’amategeko agezweho.",
+        "fr": "S’orienter dans la Loi n° 014/2026 et savoir où vérifier le texte juridique en vigueur."
       },
       "points": {
         "en": [
@@ -254,11 +327,19 @@
           "Ingingo ya 6(3) ivuga ko amabwiriza atanzwe n’umugenzacyaha cyangwa umukozi ubifitiye ububasha asimbura ibimenyetso byo mu muhanda muri icyo gihe.",
           "Ingingo ya 5(2) ivuga ko Iteka rya Minisitiri rigena mu buryo burambuye ibyubahirizwa mu ikoreshwa ry’umuhanda. Iyi app ni inyigisho ifasha kwiga, ntisimbura itegeko ryose, amateka arishyira mu bikorwa cyangwa amahugurwa yemewe.",
           "Koresha umurongo wa Gazeti ya Leta uri hepfo kugira ngo urebe itegeko ryose n’ivugururwa rishya mbere yo kwishingikiriza ku ngingo y’amategeko."
+        ],
+        "fr": [
+          "Les règles routières définissent les responsabilités des conducteurs, des passagers et des autres usagers de la route.",
+          "La Loi rwandaise n° 014/2026 relative à l’utilisation de la route doit être lue dans sa publication officielle complète.",
+          "Un résumé pédagogique ne remplace pas les articles de loi, les arrêtés d’application ni les instructions des autorités compétentes.",
+          "Pour vérifier une obligation, consultez la version officielle la plus récente et identifiez l’article qui traite précisément de la situation.",
+          "Les sanctions et procédures peuvent dépendre du texte applicable et de ses mises à jour. Ne vous fiez pas à une information non vérifiée."
         ]
       },
       "takeaway": {
         "en": "For Rwanda-specific legal questions, verify the current Official Gazette and applicable Ministerial Orders.",
-        "rw": "Ku bibazo by’amategeko yihariye y’u Rwanda, genzura Igazeti ya Leta n’Amateka ya Minisitiri akurikizwa."
+        "rw": "Ku bibazo by’amategeko yihariye y’u Rwanda, genzura Igazeti ya Leta n’Amateka ya Minisitiri akurikizwa.",
+        "fr": "Pour toute question juridique, vérifiez le texte officiel complet et les dispositions d’application en vigueur."
       }
     },
     {
@@ -266,11 +347,13 @@
       "category": "road-safety",
       "title": {
         "en": "Pedestrian Awareness and Safe Crossing",
-        "rw": "Kwitwararika kw'abanyamaguru no kwambuka mu mutekano"
+        "rw": "Kwitwararika kw'abanyamaguru no kwambuka mu mutekano",
+        "fr": "Vigilance des piétons et traversée sûre"
       },
       "summary": {
         "en": "Learn how visibility, crossing points and attention reduce pedestrian risk.",
-        "rw": "Menya uko kugaragara neza, ahambukirwa no kwitwararika bigabanya ibyago ku banyamaguru."
+        "rw": "Menya uko kugaragara neza, ahambukirwa no kwitwararika bigabanya ibyago ku banyamaguru.",
+        "fr": "Comprendre comment la visibilité, les points de traversée et l’attention réduisent les risques pour les piétons."
       },
       "points": {
         "en": [
@@ -288,11 +371,19 @@
           "Ntukinjire mu muhanda ukoresha telefoni cyangwa uvuye inyuma y'ikikubuza kubona.",
           "Abashoferi bagomba kwitegura abanyamaguru hafi y'amashuri, ingo, amasoko n'ahambukirwa.",
           "Igihe hatagaragara neza gisaba kwitonda; imyenda igaragara cyangwa y'urumuri ishobora gufasha ariko ntisimbura gufata icyemezo cyiza."
+        ],
+        "fr": [
+          "Avant de traverser, choisissez un endroit adapté et utilisez un passage piéton lorsqu’il est disponible et approprié.",
+          "Arrêtez-vous, regardez dans toutes les directions et vérifiez que les véhicules ralentissent réellement.",
+          "Restez visible, évitez de traverser entre des véhicules stationnés et ne courez pas sur la chaussée.",
+          "Les conducteurs doivent ralentir à proximité des écoles, des marchés et des lieux fréquentés par les piétons.",
+          "Les enfants et les personnes ayant besoin d’aide doivent être accompagnés dans les situations de circulation complexes."
         ]
       },
       "takeaway": {
         "en": "Crossing safely requires a clear view, attention and a suitable crossing place.",
-        "rw": "Kwambuka mu mutekano bisaba kureba neza, kwitwararika no guhitamo ahabugenewe."
+        "rw": "Kwambuka mu mutekano bisaba kureba neza, kwitwararika no guhitamo ahabugenewe.",
+        "fr": "Une traversée sûre exige de choisir un endroit approprié, de regarder attentivement et de ne traverser que lorsque la voie est sûre."
       }
     },
     {
@@ -300,11 +391,13 @@
       "category": "road-safety",
       "title": {
         "en": "Motorcycle Protection and Passenger Conduct",
-        "rw": "Ibikoresho birinda kuri moto n'imyitwarire y'umugenzi"
+        "rw": "Ibikoresho birinda kuri moto n'imyitwarire y'umugenzi",
+        "fr": "Protection à moto et comportement du passager"
       },
       "summary": {
         "en": "Understand protective equipment, motorcycle checks and passenger responsibility.",
-        "rw": "Sobanukirwa n'ibikoresho birinda, igenzura rya moto n'inshingano z'umugenzi."
+        "rw": "Sobanukirwa n'ibikoresho birinda, igenzura rya moto n'inshingano z'umugenzi.",
+        "fr": "Comprendre les équipements de protection, les vérifications de la moto et la responsabilité du passager."
       },
       "points": {
         "en": [
@@ -322,11 +415,19 @@
           "Ntukagendere kuri moto igaragara ko itameze neza; saba umuhanga kuyisuzuma.",
           "Abagenzi bicare neza birinde kunyeganyega cyangwa kurangaza umutwara.",
           "Ibikoresho birinda bigabanya ibyago bimwe ariko ntibituma imyitwarire mibi iba umutekano."
+        ],
+        "fr": [
+          "Le conducteur et le passager doivent utiliser un casque adapté, correctement attaché et conforme aux exigences applicables.",
+          "Avant le départ, vérifiez notamment les pneus, les freins, les feux et les rétroviseurs.",
+          "Le passager doit s’asseoir correctement, garder les pieds sur les repose-pieds et suivre les consignes du conducteur.",
+          "Évitez la surcharge et les mouvements brusques qui peuvent déséquilibrer la moto.",
+          "Le conducteur doit adapter sa vitesse, garder une distance suffisante et ne transporter que le nombre de personnes autorisé."
         ]
       },
       "takeaway": {
         "en": "A safe motorcycle journey combines protective equipment, a well-maintained vehicle and responsible behaviour.",
-        "rw": "Urugendo rwa moto rutekanye ruhuza ibikoresho birinda, moto ibungabunzwe n'imyitwarire myiza."
+        "rw": "Urugendo rwa moto rutekanye ruhuza ibikoresho birinda, moto ibungabunzwe n'imyitwarire myiza.",
+        "fr": "La protection à moto dépend de l’équipement, de l’état du véhicule et du comportement coordonné du conducteur et du passager."
       }
     },
     {
@@ -334,11 +435,13 @@
       "category": "road-safety",
       "title": {
         "en": "Wet Roads and Poor Visibility",
-        "rw": "Imihanda itose no kutabona neza"
+        "rw": "Imihanda itose no kutabona neza",
+        "fr": "Chaussée mouillée et visibilité réduite"
       },
       "summary": {
         "en": "Recognise how weather changes visibility, grip and the space needed to respond.",
-        "rw": "Menya uko ikirere gihindura uko umuntu abona, uko amapine afata umuhanda n'intera ikenewe yo kwirinda."
+        "rw": "Menya uko ikirere gihindura uko umuntu abona, uko amapine afata umuhanda n'intera ikenewe yo kwirinda.",
+        "fr": "Reconnaître les effets de la météo sur la visibilité, l’adhérence et le temps de réaction."
       },
       "points": {
         "en": [
@@ -356,11 +459,19 @@
           "Irinde guhindukira cyangwa gufata feri gitunguranye ahanyerera.",
           "Teganya ko abanyamaguru n'abanyamagare bashobora kutagaragara neza mu mvura cyangwa mu mwijima.",
           "Iyo ibihe bitakiri umutekano, hagarara ahantu hatekanye kandi hemewe gusa."
+        ],
+        "fr": [
+          "La pluie peut réduire l’adhérence et rendre les distances de freinage plus longues. Réduisez votre vitesse progressivement.",
+          "Augmentez la distance avec le véhicule qui précède et évitez les changements brusques de direction.",
+          "Utilisez les feux adaptés aux conditions et assurez-vous que le pare-brise et les rétroviseurs restent propres.",
+          "Évitez les zones inondées et ne traversez pas une eau dont la profondeur ou le courant sont inconnus.",
+          "Si la visibilité devient insuffisante, arrêtez-vous dans un endroit sûr plutôt que de continuer à risque."
         ]
       },
       "takeaway": {
         "en": "Adjust speed, space and attention to the weather and road surface.",
-        "rw": "Huza umuvuduko, intera no kwitwararika n'uko ikirere n'umuhanda bimeze."
+        "rw": "Huza umuvuduko, intera no kwitwararika n'uko ikirere n'umuhanda bimeze.",
+        "fr": "Sous la pluie, ralentissez, augmentez la distance de sécurité et évitez les zones dangereuses."
       }
     },
     {
@@ -368,11 +479,13 @@
       "category": "road-safety",
       "title": {
         "en": "Safety at a Road Emergency Scene",
-        "rw": "Umutekano ahabereye ikibazo cyihutirwa mu muhanda"
+        "rw": "Umutekano ahabereye ikibazo cyihutirwa mu muhanda",
+        "fr": "Sécurité sur les lieux d’un accident routier"
       },
       "summary": {
         "en": "Learn safe first-response priorities and how to communicate with emergency responders.",
-        "rw": "Menya iby'ingenzi mu gutabara mu mutekano n'uko wavugana n'abatanga ubutabazi."
+        "rw": "Menya iby'ingenzi mu gutabara mu mutekano n'uko wavugana n'abatanga ubutabazi.",
+        "fr": "Apprendre les priorités de sécurité et la manière de communiquer avec les services de secours."
       },
       "points": {
         "en": [
@@ -390,147 +503,211 @@
           "Ntukimure uwakomeretse keretse hari akaga kihutirwa cyangwa amabwiriza y'umuhuguriwe.",
           "Ntugahe uwakomeretse ibiryo, amazi cyangwa imiti.",
           "Rinda ubuzima bwite bw'abahuye n'ikibazo kandi wirinde gushyira amafoto yabo kuri internet."
+        ],
+        "fr": [
+          "Protégez d’abord votre propre sécurité. N’entrez pas dans une zone de circulation dangereuse ou instable.",
+          "Alertez les services de secours compétents et donnez des informations claires sur le lieu et la situation.",
+          "Évitez de déplacer une personne blessée, sauf danger immédiat ou instruction d’un professionnel compétent.",
+          "Ne créez pas un second accident : gardez les autres usagers à distance et ne bloquez pas l’accès des secours.",
+          "Communiquez calmement les faits observés sans diffuser d’images ou d’informations personnelles inutiles."
         ]
       },
       "takeaway": {
         "en": "Stay safe, call trained responders and follow their instructions.",
-        "rw": "Guma mu mutekano, hamagara abahuguriwe ubutabazi kandi ukurikize amabwiriza yabo."
+        "rw": "Guma mu mutekano, hamagara abahuguriwe ubutabazi kandi ukurikize amabwiriza yabo.",
+        "fr": "Sur un lieu d’accident, la priorité est de rester en sécurité, d’alerter les secours et de ne pas aggraver la situation."
       }
     },
     {
-      "id": "digital-source-checking",
-      "category": "general",
+      "id": "scan-plan-act",
+      "category": "road-safety",
       "title": {
-        "en": "Checking Digital Information",
-        "rw": "Kugenzura amakuru yo kuri internet"
+        "en": "Observe, plan and act",
+        "rw": "Kureba, gutegura no gukora",
+        "fr": "Observer, prévoir et agir"
       },
       "summary": {
-        "en": "Use source, date and evidence checks before trusting or sharing online claims.",
-        "rw": "Genzura isoko, itariki n'ibimenyetso mbere yo kwemera cyangwa gusangiza abandi amakuru yo kuri internet."
+        "en": "A repeatable way to notice hazards early and choose a safe response.",
+        "rw": "Uburyo bwo kubona ibyago hakiri kare no guhitamo igisubizo gitekanye.",
+        "fr": "Une méthode pour repérer les dangers tôt et choisir une réponse sûre."
       },
       "points": {
         "en": [
-          "Find the original publisher rather than relying only on a forwarded message.",
-          "Check when the information was published and whether it is still current.",
-          "Look for evidence, references and independent confirmation.",
-          "Separate facts from opinions and advertisements.",
-          "Be careful with dramatic headlines, anonymous claims and edited images.",
-          "Never share passwords, PINs or private personal information."
+          "Look far ahead and scan road edges.",
+          "Anticipate more than one possible change.",
+          "Leave enough time and space to react.",
+          "Choose smooth actions; waiting can be safest."
         ],
         "rw": [
-          "Shaka uwatangaje amakuru ya mbere aho gushingira ku butumwa bwohererejwe abandi gusa.",
-          "Genzura igihe amakuru yatangarijweho n'uko akiri mashya.",
-          "Shaka ibimenyetso, amasoko n'andi makuru yigenga abyemeza.",
-          "Tandukanya ukuri, ibitekerezo n'amatangazo yamamaza.",
-          "Witondere imitwe y'inkuru ikabiriza, amakuru atagira uyiyemeza n'amafoto yahinduwe.",
-          "Ntugasangize abandi amagambo y'ibanga, PIN cyangwa amakuru yawe bwite."
+          "Reba kure imbere no ku mpande z’umuhanda.",
+          "Tekereza ku mpinduka zitandukanye zishoboka.",
+          "Siga igihe n’umwanya byo kwitwara.",
+          "Hitamo ibikorwa bituje; gutegereza bishobora kuba byo bitekanye."
+        ],
+        "fr": [
+          "Regardez loin devant et observez les côtés.",
+          "Anticipez plusieurs changements possibles.",
+          "Gardez assez de temps et d’espace pour réagir.",
+          "Privilégiez les gestes progressifs ; attendre peut être plus sûr."
         ]
       },
       "takeaway": {
-        "en": "Pause, verify the original source and protect personal information.",
-        "rw": "Banza utekereze, genzura isoko rya mbere kandi urinde amakuru bwite."
+        "en": "Regular observation gives you more time to decide.",
+        "rw": "Kwitegereza buri gihe biguha igihe kinini cyo gufata icyemezo.",
+        "fr": "Une observation régulière vous donne plus de temps pour décider."
       }
     },
     {
-      "id": "study-review-methods",
-      "category": "general",
+      "id": "safe-speed-context",
+      "category": "road-safety",
       "title": {
-        "en": "Active Recall and Spaced Review",
-        "rw": "Kwibuka no gusubiramo mu bihe bitandukanye"
+        "en": "Safe speed for real conditions",
+        "rw": "Umuvuduko utekanye bitewe n’ibihe",
+        "fr": "Vitesse sûre selon les conditions"
       },
       "summary": {
-        "en": "Use recall, feedback and short review sessions to strengthen understanding.",
-        "rw": "Koresha kwibuka, ibisubizo bigusubiza amakuru n'amasomo magufi kugira ngo urusheho gusobanukirwa."
+        "en": "Adapt speed to visibility, surface and traffic.",
+        "rw": "Hindura umuvuduko bitewe no kubona, uko umuhanda umeze n’urujya n’uruza.",
+        "fr": "Adaptez la vitesse à la visibilité, à la chaussée et à la circulation."
       },
       "points": {
         "en": [
-          "After reading a short section, close it and recall the main ideas.",
-          "Check your recall against the lesson and correct missing details.",
-          "Review topics on different days instead of cramming everything at once.",
-          "Use incorrect answers to identify what you need to understand better.",
-          "Explain concepts in your own words and connect them to examples.",
-          "Set small study goals and take breaks when needed."
+          "A speed limit is a maximum, not always a safe target.",
+          "Stopping distance includes reaction and braking.",
+          "Wet roads and poor visibility require more caution."
         ],
         "rw": [
-          "Nyuma yo gusoma agace gato, pfuka inyandiko ugerageze kwibuka ibitekerezo by'ingenzi.",
-          "Gereranya ibyo wibutse n'isomo maze ukosore ibisobanuro wibagiwe.",
-          "Subiramo ingingo mu minsi itandukanye aho kwiga byose icyarimwe.",
-          "Koresha ibisubizo bitari byo kugira ngo umenye ibyo ugomba gusobanukirwa kurushaho.",
-          "Sobanura ibitekerezo mu magambo yawe kandi ubihuze n'ingero.",
-          "Shyiraho intego nto zo kwiga kandi ufate akaruhuko igihe bikenewe."
+          "Umuvuduko ntarengwa ni uwo hejuru wemewe, si intego buri gihe.",
+          "Intera yo guhagarara irimo igihe cyo kwitwara n’iyo gufata feri.",
+          "Umuhanda utose no kutabona neza bisaba kwitonda kurushaho."
+        ],
+        "fr": [
+          "La limite est un maximum, pas toujours un objectif sûr.",
+          "La distance d’arrêt comprend la réaction et le freinage.",
+          "La pluie et la faible visibilité exigent plus de prudence."
         ]
       },
       "takeaway": {
-        "en": "Recall, check, explain and revisit: learning improves through active practice.",
-        "rw": "Ibuka, genzura, sobanura kandi wongere usubiremo: kwiga birushaho kunoga iyo ubigizemo uruhare."
+        "en": "Choose a speed that lets you stop in the visible space.",
+        "rw": "Hitamo umuvuduko ugufasha guhagarara mu ntera ubona.",
+        "fr": "Choisissez une vitesse qui permet de vous arrêter dans l’espace visible."
       }
     },
     {
-      "id": "water-hygiene",
-      "category": "general",
+      "id": "junction-communication",
+      "category": "road-safety",
       "title": {
-        "en": "Safe Water and Hand Hygiene",
-        "rw": "Amazi meza n'isuku y'intoki"
+        "en": "Communicate clearly at junctions",
+        "rw": "Menyesha neza ibyo ukora ku mahuriro",
+        "fr": "Communiquer aux intersections"
       },
       "summary": {
-        "en": "Learn safe water storage, handwashing and the role of sanitation.",
-        "rw": "Menya kubika amazi neza, gukaraba intoki n'akamaro k'isuku y'ubwiherero."
+        "en": "Use signals, observation and early lane choice.",
+        "rw": "Koresha amatara y’icyerekezo, kwitegereza no guhitamo umurongo hakiri kare.",
+        "fr": "Utilisez les clignotants, l’observation et le choix précoce de voie."
       },
       "points": {
         "en": [
-          "Water that looks clear is not automatically safe to drink.",
-          "Store drinking water in clean, covered containers.",
-          "Wash hands with soap and clean water after toilet use and before food preparation or eating.",
-          "Keep toilets and shared sanitation facilities clean.",
-          "Follow local health authority instructions during water-quality alerts.",
-          "Seek qualified health advice when someone is unwell."
+          "Read signs and markings before moving.",
+          "Indicators show intention but do not give priority.",
+          "Check mirrors and blind spots.",
+          "Do not enter a junction you cannot clear."
         ],
         "rw": [
-          "Amazi asa n'aho asukuye si ko buri gihe aba meza yo kunywa.",
-          "Bika amazi yo kunywa mu bikoresho bisukuye bifunze.",
-          "Karaba intoki n'isabune n'amazi meza nyuma yo kuva mu bwiherero na mbere yo gutegura cyangwa kurya ibiryo.",
-          "Sukura ubwiherero n'ibikoresho by'isuku rusange.",
-          "Kurikiza amabwiriza y'inzego z'ubuzima mu gihe hatanzwe umuburo ku bwiza bw'amazi.",
-          "Shaka inama z'umukozi w'ubuzima ubifitiye ubumenyi igihe umuntu arwaye."
+          "Soma ibyapa n’imirongo mbere yo kwimuka.",
+          "Amatara y’icyerekezo agaragaza umugambi ariko ntatanga uburenganzira.",
+          "Reba mu ndorerwamo no mu hantu utabona neza.",
+          "Ntukinjire mu ihuriro udashobora kuvamo."
+        ],
+        "fr": [
+          "Lisez les panneaux avant de manœuvrer.",
+          "Les clignotants annoncent une intention mais ne donnent pas la priorité.",
+          "Vérifiez les rétroviseurs et les angles morts.",
+          "N’entrez pas dans une intersection que vous ne pouvez pas dégager."
         ]
       },
       "takeaway": {
-        "en": "Safe water, handwashing and sanitation protect people together.",
-        "rw": "Amazi meza, gukaraba intoki n'isuku y'ubwiherero birinda abantu bifatanyije."
+        "en": "Signal early, check carefully and move only when safe.",
+        "rw": "Erekana icyerekezo hakiri kare, genzura neza kandi wimuke ari uko bitekanye.",
+        "fr": "Signalez tôt, vérifiez attentivement et avancez seulement lorsque c’est sûr."
       }
     },
     {
-      "id": "scientific-method",
-      "category": "general",
+      "id": "protect-vulnerable-users",
+      "category": "road-safety",
       "title": {
-        "en": "The Scientific Method and Fair Tests",
-        "rw": "Uburyo bwa siyansi n'igerageza riboneye"
+        "en": "Protect pedestrians and cyclists",
+        "rw": "Rinda abanyamaguru n’abanyamagare",
+        "fr": "Protéger les piétons et les cyclistes"
       },
       "summary": {
-        "en": "Understand questions, hypotheses, variables and evidence.",
-        "rw": "Sobanukirwa ibibazo, ibitekerezo byo kugerageza, ibihinduka n'ibimenyetso."
+        "en": "Some road users need more time, space and visibility.",
+        "rw": "Bamwe mu bakoresha umuhanda bakenera igihe, umwanya no kugaragara bihagije.",
+        "fr": "Certains usagers ont besoin de plus de temps, d’espace et de visibilité."
       },
       "points": {
         "en": [
-          "Start with a clear question that can be investigated.",
-          "A hypothesis is a testable prediction, not a proven fact.",
-          "Identify what changes, what is measured and what stays the same.",
-          "Record observations accurately, including unexpected results.",
-          "Consider measurement errors and other possible explanations.",
-          "Revise conclusions when stronger evidence becomes available."
+          "Keep crossings clear.",
+          "Check blind spots before turning.",
+          "Give cyclists space when passing.",
+          "Be patient with children and older people."
         ],
         "rw": [
-          "Tangira ikibazo gisobanutse gishobora gukorwaho ubushakashatsi.",
-          "Igitekerezo cyo kugerageza ni ibyo uteganya bishobora kugenzurwa, si ukuri kwamaze kwemezwa.",
-          "Menya icyo uhindura, icyo upima n'icyo ugumana uko kiri.",
-          "Andika ibyo witegereje neza, harimo n'ibyo utari witeze.",
-          "Tekereza ku makosa yo gupima n'ibindi bisobanuro bishoboka.",
-          "Vugurura imyanzuro igihe habonetse ibimenyetso bikomeye kurushaho."
+          "Reka ahambukira hafunguke.",
+          "Reba ahantu utabona neza mbere yo gukata.",
+          "Ha abanyamagare intera igihe ubanyuzeho.",
+          "Ihangane ku bana n’abageze mu zabukuru."
+        ],
+        "fr": [
+          "Gardez les passages libres.",
+          "Vérifiez les angles morts avant de tourner.",
+          "Laissez de l’espace aux cyclistes.",
+          "Soyez patient avec les enfants et les personnes âgées."
         ]
       },
       "takeaway": {
-        "en": "Good science tests explanations and reports evidence honestly.",
-        "rw": "Siyansi nziza igerageza ibisobanuro kandi ikavuga ibimenyetso mu kuri."
+        "en": "Give vulnerable road users time, space and attention.",
+        "rw": "Ha abakoresha umuhanda bashobora guhura n’akaga igihe, umwanya n’ubwitonzi.",
+        "fr": "Accordez du temps, de l’espace et de l’attention aux usagers vulnérables."
+      }
+    },
+    {
+      "id": "vehicle-pre-trip-check",
+      "category": "road-safety",
+      "title": {
+        "en": "Vehicle checks before a journey",
+        "rw": "Igenzura ry’ikinyabiziga mbere y’urugendo",
+        "fr": "Contrôles du véhicule avant le départ"
+      },
+      "summary": {
+        "en": "Check visible safety items before travelling.",
+        "rw": "Genzura ibice bigaragara by’umutekano mbere yo kugenda.",
+        "fr": "Vérifiez les éléments de sécurité visibles avant de partir."
+      },
+      "points": {
+        "en": [
+          "Check tyres for damage and suitable pressure.",
+          "Make sure lights and indicators work.",
+          "Keep windows and mirrors clean.",
+          "Do not ignore warning lights."
+        ],
+        "rw": [
+          "Reba amapine niba yangiritse n’umwuka wayo.",
+          "Wemeze ko amatara akora.",
+          "Sukura amadirishya n’indorerwamo.",
+          "Ntukirengagize amatara yo kuburira."
+        ],
+        "fr": [
+          "Vérifiez l’état et la pression des pneus.",
+          "Assurez-vous que les feux fonctionnent.",
+          "Gardez les vitres et rétroviseurs propres.",
+          "Ne négligez pas les voyants d’alerte."
+        ]
+      },
+      "takeaway": {
+        "en": "A simple check can reveal a problem before travel.",
+        "rw": "Igenzura ryoroshye rishobora kugaragaza ikibazo mbere y’urugendo.",
+        "fr": "Un contrôle simple peut révéler un problème avant le départ."
       }
     }
   ]

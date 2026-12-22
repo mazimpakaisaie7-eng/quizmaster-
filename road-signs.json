@@ -12,7 +12,11 @@
     "meaning_rw": "Hari ihuriro ry'imihanda imbere. Gabanya umuvuduko, urebe neza kandi witegure gutanga inzira ukurikije ibyapa n'amategeko.",
     "action": "A crossroads is ahead. Slow down, look carefully and be ready to give way according to signs and road rules.",
     "action_rw": "Hari ihuriro ry'imihanda imbere. Gabanya umuvuduko, urebe neza kandi witegure gutanga inzira ukurikije ibyapa n'amategeko.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Carrefour à quatre branches",
+    "description_fr": "Ce panneau indique : carrefour à quatre branches. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : carrefour à quatre branches. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_002",
@@ -27,7 +31,11 @@
     "meaning_rw": "Umuhanda wo ku ruhande winjira imbere. Gabanya umuvuduko kandi wite ku binyabiziga bishobora kwinjira bivuye ku mpande.",
     "action": "A side road joins ahead. Adjust speed and watch for traffic entering from either side.",
     "action_rw": "Umuhanda wo ku ruhande winjira imbere. Gabanya umuvuduko kandi wite ku binyabiziga bishobora kwinjira bivuye ku mpande.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Intersection en T",
+    "description_fr": "Ce panneau indique : intersection en t. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : intersection en t. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_003",
@@ -42,7 +50,11 @@
     "meaning_rw": "Uruziga rw’ihuriro ry’imihanda ruri imbere. Gabanya umuvuduko ukurikize ibyapa n’imirongo bigena gutanga inzira.",
     "action": "A roundabout is ahead. Slow down and follow give-way signs and lane markings.",
     "action_rw": "Uruziga rw’ihuriro ry’imihanda ruri imbere. Gabanya umuvuduko ukurikize ibyapa n’imirongo bigena gutanga inzira.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Rond-point à l’approche",
+    "description_fr": "Ce panneau indique : rond-point à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : rond-point à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_004",
@@ -57,7 +69,11 @@
     "meaning_rw": "Ikoni rijya iburyo riri imbere. Gabanya umuvuduko kandi ugume mu murongo wawe.",
     "action": "A bend to the right is ahead. Reduce speed and keep to your lane.",
     "action_rw": "Ikoni rijya iburyo riri imbere. Gabanya umuvuduko kandi ugume mu murongo wawe.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Virage à droite",
+    "description_fr": "Ce panneau indique : virage à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : virage à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_005",
@@ -72,7 +88,11 @@
     "meaning_rw": "Amakoni akurikirana ari imbere. Gabanya umuvuduko witegure ko umuhanda uhindura icyerekezo.",
     "action": "A series of bends is ahead. Slow down and be prepared for the road to change direction.",
     "action_rw": "Amakoni akurikirana ari imbere. Gabanya umuvuduko witegure ko umuhanda uhindura icyerekezo.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Double virage",
+    "description_fr": "Ce panneau indique : double virage. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : double virage. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_006",
@@ -87,7 +107,11 @@
     "meaning_rw": "Umuhanda umanuka cyane uri imbere. Koresha umuvuduko utekanye kandi ugumane igenzura.",
     "action": "A steep downhill section is ahead. Use a safe speed and maintain control.",
     "action_rw": "Umuhanda umanuka cyane uri imbere. Koresha umuvuduko utekanye kandi ugumane igenzura.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Forte descente",
+    "description_fr": "Ce panneau indique : forte descente. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : forte descente. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_007",
@@ -102,7 +126,11 @@
     "meaning_rw": "Abanyamaguru bashobora kwambuka imbere. Gabanya umuvuduko kandi witegure guhagarara.",
     "action": "People may cross ahead. Slow down and be ready to stop for pedestrians.",
     "action_rw": "Abanyamaguru bashobora kwambuka imbere. Gabanya umuvuduko kandi witegure guhagarara.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Passage de piétons à l’approche",
+    "description_fr": "Ce panneau indique : passage de piétons à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage de piétons à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_008",
@@ -117,7 +145,11 @@
     "meaning_rw": "Abana bashobora kuba hafi y’umuhanda cyangwa bawambuka. Twara witonze kandi gahoro.",
     "action": "Children may be near or crossing the road. Drive slowly and carefully.",
     "action_rw": "Abana bashobora kuba hafi y’umuhanda cyangwa bawambuka. Twara witonze kandi gahoro.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Passage d’enfants",
+    "description_fr": "Ce panneau indique : passage d’enfants. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage d’enfants. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_009",
@@ -132,7 +164,11 @@
     "meaning_rw": "Imirimo yo mu muhanda ishobora kugabanya cyangwa guhindura inzira. Kurikiza ibyapa by’agateganyo n’amabwiriza y’abakozi.",
     "action": "Road work may narrow or change the road. Follow temporary signs and workers’ directions.",
     "action_rw": "Imirimo yo mu muhanda ishobora kugabanya cyangwa guhindura inzira. Kurikiza ibyapa by’agateganyo n’amabwiriza y’abakozi.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Travaux routiers",
+    "description_fr": "Ce panneau indique : travaux routiers. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : travaux routiers. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_010",
@@ -147,7 +183,11 @@
     "meaning_rw": "Amatara ayobora ibinyabiziga ari imbere. Witegure kugabanya umuvuduko kandi ukurikize ibimenyetso byayo.",
     "action": "Traffic lights are ahead. Be ready to slow down and obey the signal.",
     "action_rw": "Amatara ayobora ibinyabiziga ari imbere. Witegure kugabanya umuvuduko kandi ukurikize ibimenyetso byayo.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Feux de circulation à l’approche",
+    "description_fr": "Ce panneau indique : feux de circulation à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : feux de circulation à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_011",
@@ -162,7 +202,11 @@
     "meaning_rw": "Hagarara burundu ku murongo wabigenewe. Komeza gusa igihe bitekanye kandi byemewe.",
     "action": "Come to a complete stop at the stop line. Proceed only when safe and permitted.",
     "action_rw": "Hagarara burundu ku murongo wabigenewe. Komeza gusa igihe bitekanye kandi byemewe.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Stop",
+    "description_fr": "Ce panneau indique : stop. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : stop. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_012",
@@ -177,7 +221,11 @@
     "meaning_rw": "Ibinyabiziga ntibyemerewe kwinjira bivuye muri iki cyerekezo. Shaka inzira yemewe.",
     "action": "Vehicles must not enter from this direction. Find a permitted route.",
     "action_rw": "Ibinyabiziga ntibyemerewe kwinjira bivuye muri iki cyerekezo. Shaka inzira yemewe.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Sens interdit",
+    "description_fr": "Ce panneau indique : sens interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : sens interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_013",
@@ -192,7 +240,11 @@
     "meaning_rw": "Ntunyure ku kindi kinyabiziga aho iki cyapa kibibujije. Tegereza aho byemewe kandi bitekanye.",
     "action": "Do not overtake where this restriction applies. Wait until overtaking is permitted and safe.",
     "action_rw": "Ntunyure ku kindi kinyabiziga aho iki cyapa kibibujije. Tegereza aho byemewe kandi bitekanye.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Dépassement interdit",
+    "description_fr": "Ce panneau indique : dépassement interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : dépassement interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_014",
@@ -207,7 +259,11 @@
     "meaning_rw": "Nturenze umuvuduko ntarengwa werekanwe. Nawugabanye bitewe n’ikirere, kureba n’uko umuhanda umeze.",
     "action": "Do not exceed the displayed maximum speed. Adjust further for weather, visibility and traffic.",
     "action_rw": "Nturenze umuvuduko ntarengwa werekanwe. Nawugabanye bitewe n’ikirere, kureba n’uko umuhanda umeze.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Vitesse maximale 50 km/h",
+    "description_fr": "Ce panneau indique : vitesse maximale 50 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : vitesse maximale 50 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_015",
@@ -222,7 +278,11 @@
     "meaning_rw": "Ntuvuze ihoni muri aka gace keretse igihe amategeko yemera kuburira kubera ibyago byihutirwa.",
     "action": "Do not sound the horn in the signed area except where the law permits an emergency warning.",
     "action_rw": "Ntuvuze ihoni muri aka gace keretse igihe amategeko yemera kuburira kubera ibyago byihutirwa.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Usage du klaxon interdit",
+    "description_fr": "Ce panneau indique : usage du klaxon interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : usage du klaxon interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_016",
@@ -237,7 +297,11 @@
     "meaning_rw": "Ntuhagarike imodoka mu gace kabujijwe. Reba icyerekezo cy’icyapa n’andi mabwiriza.",
     "action": "Do not park in the restricted area. Check the sign’s direction and any time plates.",
     "action_rw": "Ntuhagarike imodoka mu gace kabujijwe. Reba icyerekezo cy’icyapa n’andi mabwiriza.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Stationnement interdit",
+    "description_fr": "Ce panneau indique : stationnement interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : stationnement interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_017",
@@ -252,7 +316,11 @@
     "meaning_rw": "Ugomba kugana ibumoso aho herekanwe. Kurikiza imirongo yo mu muhanda.",
     "action": "You must turn left at the indicated point. Follow lane markings.",
     "action_rw": "Ugomba kugana ibumoso aho herekanwe. Kurikiza imirongo yo mu muhanda.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Tourner à gauche",
+    "description_fr": "Ce panneau indique : tourner à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tourner à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_018",
@@ -267,7 +335,11 @@
     "meaning_rw": "Ugomba kugana iburyo aho herekanwe. Kurikiza imirongo yo mu muhanda.",
     "action": "You must turn right at the indicated point. Follow lane markings.",
     "action_rw": "Ugomba kugana iburyo aho herekanwe. Kurikiza imirongo yo mu muhanda.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Tourner à droite",
+    "description_fr": "Ce panneau indique : tourner à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tourner à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_019",
@@ -282,7 +354,11 @@
     "meaning_rw": "Komeza ugana imbere gusa; guhindukira ntibyemewe aha hantu.",
     "action": "Continue straight ahead; turning movements are not permitted at this point.",
     "action_rw": "Komeza ugana imbere gusa; guhindukira ntibyemewe aha hantu.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Tout droit obligatoire",
+    "description_fr": "Ce panneau indique : tout droit obligatoire. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tout droit obligatoire. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_020",
@@ -297,7 +373,11 @@
     "meaning_rw": "Nyura ibumoso bw’ikintu kiri mu muhanda cyangwa ikirwa cy’umuhanda nk’uko byerekanwe.",
     "action": "Pass to the left of the obstruction or traffic island as directed.",
     "action_rw": "Nyura ibumoso bw’ikintu kiri mu muhanda cyangwa ikirwa cy’umuhanda nk’uko byerekanwe.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Obligation de rester à gauche",
+    "description_fr": "Ce panneau indique : obligation de rester à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : obligation de rester à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_021",
@@ -312,7 +392,11 @@
     "meaning_rw": "Iyi nzira yagenewe abanyamagare. Abatwara ibinyabiziga bagomba kuyubaha no kwitondera abanyamagare.",
     "action": "This route is designated for cycles. Drivers should respect the route and watch for cyclists.",
     "action_rw": "Iyi nzira yagenewe abanyamagare. Abatwara ibinyabiziga bagomba kuyubaha no kwitondera abanyamagare.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Piste cyclable",
+    "description_fr": "Ce panneau indique : piste cyclable. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : piste cyclable. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_022",
@@ -327,7 +411,11 @@
     "meaning_rw": "Ahantu ho guhagarika imodoka harerekanwa. Reba niba hari andi mabwiriza cyangwa amafaranga.",
     "action": "Parking is available in the signed area. Check any additional restrictions or fees.",
     "action_rw": "Ahantu ho guhagarika imodoka harerekanwa. Reba niba hari andi mabwiriza cyangwa amafaranga.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Stationnement",
+    "description_fr": "Ce panneau indique : stationnement. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : stationnement. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_023",
@@ -342,7 +430,11 @@
     "meaning_rw": "Ibitaro biri hafi. Twara wubaha abandi kandi wirinde urusaku rudakenewe.",
     "action": "A hospital is nearby. Drive considerately and avoid unnecessary noise.",
     "action_rw": "Ibitaro biri hafi. Twara wubaha abandi kandi wirinde urusaku rudakenewe.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Hôpital",
+    "description_fr": "Ce panneau indique : hôpital. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : hôpital. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_024",
@@ -357,7 +449,11 @@
     "meaning_rw": "Ibinyabiziga bigendera mu cyerekezo cyerekanwe. Ntugatware unyuranyije n’icyerekezo.",
     "action": "Traffic travels in the direction shown. Do not drive against the flow.",
     "action_rw": "Ibinyabiziga bigendera mu cyerekezo cyerekanwe. Ntugatware unyuranyije n’icyerekezo.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Sens unique",
+    "description_fr": "Ce panneau indique : sens unique. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : sens unique. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_025",
@@ -372,7 +468,11 @@
     "meaning_rw": "Iki cyapa cyerekana umuhanda munini ugenderwamo hakurikijwe amabwiriza yihariye. Kurikiza amategeko y’uwo muhanda.",
     "action": "This sign indicates a motorway or controlled-access road. Follow the rules applying to that road.",
     "action_rw": "Iki cyapa cyerekana umuhanda munini ugenderwamo hakurikijwe amabwiriza yihariye. Kurikiza amategeko y’uwo muhanda.",
-    "region": "Common international example; confirm local sign standards"
+    "region": "Common international example; confirm local sign standards",
+    "name_fr": "Autoroute",
+    "description_fr": "Ce panneau indique : autoroute. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : autoroute. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_026",
@@ -388,7 +488,11 @@
     "action_rw": "Gabanya umuvuduko buhoro, wirinde gufata feri cyangwa guhindura icyerekezo gitunguranye, kandi usige intera ihagije.",
     "image": "./road-signs/slippery-road.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Chaussée glissante",
+    "description_fr": "Ce panneau indique : chaussée glissante. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : chaussée glissante. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_027",
@@ -404,7 +508,11 @@
     "action_rw": "Gabanya umuvuduko witegure gusaranganya inzira mu mutekano.",
     "image": "./road-signs/road-narrows.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Réduction de chaussée",
+    "description_fr": "Ce panneau indique : réduction de chaussée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : réduction de chaussée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_028",
@@ -420,7 +528,11 @@
     "action_rw": "Kigenderere witonze kandi ukurikize ibyapa cyangwa amatara bigena uwambanza.",
     "image": "./road-signs/narrow-bridge.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Pont étroit",
+    "description_fr": "Ce panneau indique : pont étroit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : pont étroit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_029",
@@ -436,7 +548,11 @@
     "action_rw": "Gabanya umuvuduko kandi ugume mu nzira igenzurwa neza.",
     "image": "./road-signs/uneven-road.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Chaussée déformée",
+    "description_fr": "Ce panneau indique : chaussée déformée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : chaussée déformée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_030",
@@ -452,7 +568,11 @@
     "action_rw": "Gabanya umuvuduko mbere yo kukageraho kandi ukambuke utuje.",
     "image": "./road-signs/speed-hump.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Ralentisseur",
+    "description_fr": "Ce panneau indique : ralentisseur. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : ralentisseur. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_031",
@@ -468,7 +588,11 @@
     "action_rw": "Gabanya umuvuduko witegure kutabona kure cyangwa amazi.",
     "image": "./road-signs/dip.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Creux sur la chaussée",
+    "description_fr": "Ce panneau indique : creux sur la chaussée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : creux sur la chaussée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_032",
@@ -484,7 +608,11 @@
     "action_rw": "Komeza kuba maso, wirinde guhagarara munsi y’imisozi idatuje kandi ukurikize amabwiriza yo gufunga umuhanda.",
     "image": "./road-signs/falling-rocks.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Chute de pierres",
+    "description_fr": "Ce panneau indique : chute de pierres. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : chute de pierres. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_033",
@@ -500,7 +628,11 @@
     "action_rw": "Guma mu ruhande rwawe kandi witondere ibinyabiziga biva imbere.",
     "image": "./road-signs/two-way-traffic.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Circulation dans les deux sens",
+    "description_fr": "Ce panneau indique : circulation dans les deux sens. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : circulation dans les deux sens. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_034",
@@ -516,7 +648,11 @@
     "action_rw": "Gabanya umuvuduko kandi usige intera ihagije yo guhagarara.",
     "image": "./road-signs/traffic-queues.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Risque de file d’attente",
+    "description_fr": "Ce panneau indique : risque de file d’attente. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : risque de file d’attente. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_035",
@@ -532,7 +668,11 @@
     "action_rw": "Gabanya umuvuduko kandi ntuhindure icyerekezo gitunguranye.",
     "image": "./road-signs/animals.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage d’animaux",
+    "description_fr": "Ce panneau indique : passage d’animaux. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage d’animaux. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_036",
@@ -548,7 +688,11 @@
     "action_rw": "Komeza gahoro kandi uhe inyamaswa umwanya.",
     "image": "./road-signs/cattle.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage de bovins",
+    "description_fr": "Ce panneau indique : passage de bovins. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage de bovins. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_037",
@@ -564,7 +708,11 @@
     "action_rw": "Reba impande zombi kandi uhe abanyamagare umwanya utekanye.",
     "image": "./road-signs/cycle-crossing.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Traversée de cyclistes",
+    "description_fr": "Ce panneau indique : traversée de cyclistes. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : traversée de cyclistes. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_038",
@@ -580,7 +728,11 @@
     "action_rw": "Hitamo umuvuduko n’umuvuduko w’imbaraga bikwiye mbere yo kuzamuka.",
     "image": "./road-signs/steep-ascent.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Forte montée",
+    "description_fr": "Ce panneau indique : forte montée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : forte montée. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_040",
@@ -596,7 +748,11 @@
     "action_rw": "Ntuzenguruke inzitizi yamanuwe; tegereza izamurwe burundu.",
     "image": "./road-signs/level-crossing-gate.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage à niveau avec barrières",
+    "description_fr": "Ce panneau indique : passage à niveau avec barrières. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage à niveau avec barrières. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_041",
@@ -612,7 +768,11 @@
     "action_rw": "Gabanya umuvuduko, reba kandi utege amatwi; ambuka gusa igihe nta gari ya moshi iri hafi.",
     "image": "./road-signs/level-crossing-no-gate.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage à niveau sans barrières",
+    "description_fr": "Ce panneau indique : passage à niveau sans barrières. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage à niveau sans barrières. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_042",
@@ -628,7 +788,11 @@
     "action_rw": "Witegure urusaku cyangwa kurangara, ukomeze kugenzura ikinyabiziga.",
     "image": "./road-signs/aircraft.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Avions à basse altitude",
+    "description_fr": "Ce panneau indique : avions à basse altitude. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : avions à basse altitude. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_043",
@@ -644,7 +808,11 @@
     "action_rw": "Gabanya umuvuduko kandi ufate neza volan.",
     "image": "./road-signs/crosswind.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Vent latéral",
+    "description_fr": "Ce panneau indique : vent latéral. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : vent latéral. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_044",
@@ -660,7 +828,11 @@
     "action_rw": "Gabanya umuvuduko wirinde guhindukira cyangwa gufata feri bikaze.",
     "image": "./road-signs/loose-gravel.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Gravillons",
+    "description_fr": "Ce panneau indique : gravillons. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : gravillons. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_045",
@@ -676,7 +848,11 @@
     "action_rw": "Twara gahoro kandi uhe abanyamaguru uburenganzira aho bisabwa.",
     "image": "./road-signs/pedestrian-zone.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Zone piétonne",
+    "description_fr": "Ce panneau indique : zone piétonne. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : zone piétonne. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_046",
@@ -692,7 +868,11 @@
     "action_rw": "Ntukoreshe igare winjira muri iki gice.",
     "image": "./road-signs/no-cyclists.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Accès interdit aux cycles",
+    "description_fr": "Ce panneau indique : accès interdit aux cycles. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : accès interdit aux cycles. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_047",
@@ -708,7 +888,11 @@
     "action_rw": "Koresha inzira y’abanyamaguru yemewe.",
     "image": "./road-signs/no-pedestrians.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Accès interdit aux piétons",
+    "description_fr": "Ce panneau indique : accès interdit aux piétons. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : accès interdit aux piétons. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_048",
@@ -724,7 +908,11 @@
     "action_rw": "Ntukinjire ukoresheje moto.",
     "image": "./road-signs/no-motorcycles.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Accès interdit aux motocyclettes",
+    "description_fr": "Ce panneau indique : accès interdit aux motocyclettes. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : accès interdit aux motocyclettes. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_049",
@@ -740,7 +928,11 @@
     "action_rw": "Hitamo inzira yemewe ku bwoko bw’ikinyabiziga.",
     "image": "./road-signs/no-heavy-vehicles.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Accès interdit aux poids lourds",
+    "description_fr": "Ce panneau indique : accès interdit aux poids lourds. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : accès interdit aux poids lourds. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_050",
@@ -756,7 +948,11 @@
     "action_rw": "Koresha indi nzira yemewe.",
     "image": "./road-signs/no-buses.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Accès interdit aux autobus",
+    "description_fr": "Ce panneau indique : accès interdit aux autobus. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : accès interdit aux autobus. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_051",
@@ -772,7 +968,11 @@
     "action_rw": "Komeza ugeze ahantu guhindukira byemewe kandi bitekanye.",
     "image": "./road-signs/no-u-turn.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Demi-tour interdit",
+    "description_fr": "Ce panneau indique : demi-tour interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : demi-tour interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_052",
@@ -788,7 +988,11 @@
     "action_rw": "Kurikiza icyerekezo cyemewe.",
     "image": "./road-signs/no-left-turn.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Tourner à gauche interdit",
+    "description_fr": "Ce panneau indique : tourner à gauche interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tourner à gauche interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_053",
@@ -804,7 +1008,11 @@
     "action_rw": "Kurikiza icyerekezo cyemewe.",
     "image": "./road-signs/no-right-turn.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Tourner à droite interdit",
+    "description_fr": "Ce panneau indique : tourner à droite interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tourner à droite interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_054",
@@ -820,7 +1028,11 @@
     "action_rw": "Reba ubugari bw’ikinyabiziga ukoreshe indi nzira igihe bikenewe.",
     "image": "./road-signs/maximum-width.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Largeur maximale",
+    "description_fr": "Ce panneau indique : largeur maximale. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : largeur maximale. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_055",
@@ -836,7 +1048,11 @@
     "action_rw": "Banza urebe ubuhagarike bwose bw’ikinyabiziga mbere yo kwinjira.",
     "image": "./road-signs/maximum-height.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Hauteur maximale",
+    "description_fr": "Ce panneau indique : hauteur maximale. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : hauteur maximale. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_056",
@@ -852,7 +1068,11 @@
     "action_rw": "Genzura uburemere bw’ikinyabiziga n’imizigo mbere yo gukomeza.",
     "image": "./road-signs/maximum-weight.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Poids total maximal",
+    "description_fr": "Ce panneau indique : poids total maximal. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : poids total maximal. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_057",
@@ -868,7 +1088,11 @@
     "action_rw": "Nyuranaho gusa igihe andi mategeko abyemera kandi bitekanye.",
     "image": "./road-signs/end-no-overtaking.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Fin de l’interdiction de dépasser",
+    "description_fr": "Ce panneau indique : fin de l’interdiction de dépasser. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : fin de l’interdiction de dépasser. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_058",
@@ -884,7 +1108,11 @@
     "action_rw": "Kurikiza umuvuduko ntarengwa ukurikizwa n’uko umuhanda umeze.",
     "image": "./road-signs/end-speed-limit.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Fin de limitation de vitesse",
+    "description_fr": "Ce panneau indique : fin de limitation de vitesse. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : fin de limitation de vitesse. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_059",
@@ -900,7 +1128,11 @@
     "action_rw": "Gendera ku ruhande rwerekanwe rw’ikintu kiri mu muhanda.",
     "image": "./road-signs/pass-right.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passer à droite",
+    "description_fr": "Ce panneau indique : passer à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passer à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_060",
@@ -916,7 +1148,11 @@
     "action_rw": "Gendera ku ruhande rwerekanwe.",
     "image": "./road-signs/pass-left.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passer à gauche",
+    "description_fr": "Ce panneau indique : passer à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passer à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_061",
@@ -932,7 +1168,11 @@
     "action_rw": "Hitamo uruhande mu mutekano kandi ukurikize imirongo yo mu muhanda.",
     "image": "./road-signs/pass-either-side.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage possible des deux côtés",
+    "description_fr": "Ce panneau indique : passage possible des deux côtés. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage possible des deux côtés. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_062",
@@ -948,7 +1188,11 @@
     "action_rw": "Ntugende munsi y’umuvuduko werekanwe keretse imiterere y’umuhanda cyangwa umutekano bibisabye.",
     "image": "./road-signs/minimum-speed-30.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Vitesse minimale 30 km/h",
+    "description_fr": "Ce panneau indique : vitesse minimale 30 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : vitesse minimale 30 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_063",
@@ -964,7 +1208,11 @@
     "action_rw": "Saranganya inzira witonze kandi wubahe abandi bayikoresha.",
     "image": "./road-signs/shared-path.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Voie partagée piétons et cyclistes",
+    "description_fr": "Ce panneau indique : voie partagée piétons et cyclistes. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : voie partagée piétons et cyclistes. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_064",
@@ -980,7 +1228,11 @@
     "action_rw": "Koresha aho yinjirirwa herekanwe kandi uhagarare ahabugenewe gusa.",
     "image": "./road-signs/petrol-station.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Station-service",
+    "description_fr": "Ce panneau indique : station-service. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : station-service. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_065",
@@ -996,7 +1248,11 @@
     "action_rw": "Kurikiza ibyapa byinjira kandi uhagarare ahabugenewe.",
     "image": "./road-signs/restaurant.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Restaurant",
+    "description_fr": "Ce panneau indique : restaurant. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : restaurant. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_066",
@@ -1012,7 +1268,11 @@
     "action_rw": "Kurikiza icyerekezo cy’abanyamaguru kigana aho hantu.",
     "image": "./road-signs/toilets.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Toilettes publiques",
+    "description_fr": "Ce panneau indique : toilettes publiques. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : toilettes publiques. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_067",
@@ -1028,7 +1288,11 @@
     "action_rw": "Ntuzibire aho bisi zihagarara; witondere abagenzi.",
     "image": "./road-signs/bus-stop.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Arrêt d’autobus",
+    "description_fr": "Ce panneau indique : arrêt d’autobus. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : arrêt d’autobus. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_068",
@@ -1044,7 +1308,11 @@
     "action_rw": "Koresha ahabugenewe kandi wirinde guhagarara mu murongo w’ibinyabiziga.",
     "image": "./road-signs/taxi-rank.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Station de taxis",
+    "description_fr": "Ce panneau indique : station de taxis. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : station de taxis. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_069",
@@ -1060,7 +1328,11 @@
     "action_rw": "Kurikiza imyambi y’icyerekezo kandi ukomeze kwita ku muhanda.",
     "image": "./road-signs/airport.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Aéroport",
+    "description_fr": "Ce panneau indique : aéroport. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : aéroport. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_070",
@@ -1076,7 +1348,11 @@
     "action_rw": "Koresha iyi serivisi igihe ikenewe kandi ukurikize amabwiriza.",
     "image": "./road-signs/first-aid.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Premiers secours",
+    "description_fr": "Ce panneau indique : premiers secours. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : premiers secours. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_071",
@@ -1092,7 +1368,11 @@
     "action_rw": "Banza uhagarare ahatekanye habugenewe mbere yo gukoresha telefoni.",
     "image": "./road-signs/telephone.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Téléphone",
+    "description_fr": "Ce panneau indique : téléphone. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : téléphone. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_072",
@@ -1108,7 +1388,11 @@
     "action_rw": "Ruhukira gusa ahabugenewe.",
     "image": "./road-signs/rest-area.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Aire de repos",
+    "description_fr": "Ce panneau indique : aire de repos. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : aire de repos. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_073",
@@ -1124,7 +1408,11 @@
     "action_rw": "Hindura imyitwarire ukurikije amategeko n’imiterere y’umuhanda ukurikira.",
     "image": "./road-signs/end-motorway.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Fin d’autoroute",
+    "description_fr": "Ce panneau indique : fin d’autoroute. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : fin d’autoroute. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_074",
@@ -1140,7 +1428,11 @@
     "action_rw": "Gisome hakiri kare kandi uhindure umurongo igihe bitekanye gusa.",
     "image": "./road-signs/route-direction.svg",
     "shape": "square-green",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Direction vers la ville",
+    "description_fr": "Ce panneau indique : direction vers la ville. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : direction vers la ville. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_075",
@@ -1156,7 +1448,11 @@
     "action_rw": "Kwegera witonze kandi uhagarare igihe bisabwa kugira ngo abanyamaguru bambuke.",
     "image": "./road-signs/pedestrian-crossing.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage piéton",
+    "description_fr": "Ce panneau indique : passage piéton. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage piéton. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_076",
@@ -1172,7 +1468,11 @@
     "action_rw": "Ntuwambuke keretse aho amategeko abikemerera mu buryo bweruye.",
     "image": "./road-signs/solid-centre-line.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Ligne axiale continue",
+    "description_fr": "Ce panneau indique : ligne axiale continue. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : ligne axiale continue. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_077",
@@ -1188,7 +1488,11 @@
     "action_rw": "Banza urebe niba ubona neza, ibinyabiziga biva imbere n’amategeko akurikizwa mbere yo kuwambuka.",
     "image": "./road-signs/broken-centre-line.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Ligne axiale discontinue",
+    "description_fr": "Ce panneau indique : ligne axiale discontinue. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : ligne axiale discontinue. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_078",
@@ -1204,7 +1508,11 @@
     "action_rw": "Guma mu ruhande rwawe kandi ukurikize amategeko y’iyo mirongo.",
     "image": "./road-signs/double-solid-line.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Deux lignes axiales continues",
+    "description_fr": "Ce panneau indique : deux lignes axiales continues. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : deux lignes axiales continues. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_079",
@@ -1220,7 +1528,11 @@
     "action_rw": "Hagarara mbere y’umurongo.",
     "image": "./road-signs/stop-line.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Ligne d’arrêt",
+    "description_fr": "Ce panneau indique : ligne d’arrêt. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : ligne d’arrêt. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_080",
@@ -1236,7 +1548,11 @@
     "action_rw": "Gabanya umuvuduko kandi utange inzira nk’uko bisabwa mbere yo kwinjira.",
     "image": "./road-signs/give-way-lines.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Lignes de cédez-le-passage",
+    "description_fr": "Ce panneau indique : lignes de cédez-le-passage. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : lignes de cédez-le-passage. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_081",
@@ -1252,7 +1568,11 @@
     "action_rw": "Wite ku banyamaguru kandi uhagarare igihe bisabwa.",
     "image": "./road-signs/zebra-crossing.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Passage piéton zébré",
+    "description_fr": "Ce panneau indique : passage piéton zébré. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : passage piéton zébré. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_082",
@@ -1268,7 +1588,11 @@
     "action_rw": "Ntukinjiremo igihe aho usohokera hatari hafunguye.",
     "image": "./road-signs/yellow-box-junction.svg",
     "shape": "road",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Intersection à marquage jaune",
+    "description_fr": "Ce panneau indique : intersection à marquage jaune. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : intersection à marquage jaune. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_083",
@@ -1284,7 +1608,11 @@
     "action_rw": "Hagarara ku murongo wabigenewe utegereze ikimenyetso cyemerera kugenda.",
     "image": "./road-signs/red-light.svg",
     "shape": "signal",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Feu rouge",
+    "description_fr": "Ce panneau indique : feu rouge. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : feu rouge. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_084",
@@ -1300,7 +1628,11 @@
     "action_rw": "Ntukongere umuvuduko ushaka kurenga itara ritukura.",
     "image": "./road-signs/amber-light.svg",
     "shape": "signal",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Feu orange",
+    "description_fr": "Ce panneau indique : feu orange. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : feu orange. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_085",
@@ -1316,7 +1648,11 @@
     "action_rw": "Banza urebe ko ihuriro rifunguye mbere yo kugenda.",
     "image": "./road-signs/green-light.svg",
     "shape": "signal",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Feu vert",
+    "description_fr": "Ce panneau indique : feu vert. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : feu vert. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_086",
@@ -1332,7 +1668,11 @@
     "action_rw": "Komeza witonze kandi utange inzira aho bisabwa.",
     "image": "./road-signs/flashing-amber.svg",
     "shape": "signal",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Feu orange clignotant",
+    "description_fr": "Ce panneau indique : feu orange clignotant. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : feu orange clignotant. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_087",
@@ -1348,7 +1688,11 @@
     "action_rw": "Hindura umuvuduko usige umwanya ku binyabiziga byinjira.",
     "image": "./road-signs/merge-left.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Insertion de circulation par la gauche",
+    "description_fr": "Ce panneau indique : insertion de circulation par la gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : insertion de circulation par la gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_088",
@@ -1364,7 +1708,11 @@
     "action_rw": "Hindura umuvuduko usige umwanya ku binyabiziga byinjira.",
     "image": "./road-signs/merge-right.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Insertion de circulation par la droite",
+    "description_fr": "Ce panneau indique : insertion de circulation par la droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : insertion de circulation par la droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_089",
@@ -1380,7 +1728,11 @@
     "action_rw": "Koresha amatara asabwa kandi usige intera itekanye.",
     "image": "./road-signs/tunnel-ahead.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Tunnel à l’approche",
+    "description_fr": "Ce panneau indique : tunnel à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tunnel à l’approche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_090",
@@ -1396,7 +1748,11 @@
     "action_rw": "Wite ku binyabiziga biva imbere kandi ukurikize imirongo.",
     "image": "./road-signs/end-dual-carriageway.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Fin de chaussées séparées",
+    "description_fr": "Ce panneau indique : fin de chaussées séparées. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : fin de chaussées séparées. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_091",
@@ -1412,7 +1768,11 @@
     "action_rw": "Gabanya umuvuduko kandi witondere abana n’abanyamaguru.",
     "image": "./road-signs/school-zone.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Zone scolaire",
+    "description_fr": "Ce panneau indique : zone scolaire. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : zone scolaire. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_092",
@@ -1428,7 +1788,11 @@
     "action_rw": "Reba impande zombi witegure kugabanya umuvuduko.",
     "image": "./road-signs/traffic-from-side-road.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Débouché d’une route latérale",
+    "description_fr": "Ce panneau indique : débouché d’une route latérale. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : débouché d’une route latérale. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_093",
@@ -1444,7 +1808,11 @@
     "action_rw": "Ntuhagarare muri aka gace kabujijwe; kurikiza amasaha cyangwa icyerekezo by’inyongera.",
     "image": "./road-signs/no-stopping.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Arrêt interdit",
+    "description_fr": "Ce panneau indique : arrêt interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : arrêt interdit. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_094",
@@ -1460,7 +1828,11 @@
     "action_rw": "Nturenze umuvuduko werekanwe kandi uwugabanye kurushaho igihe bikenewe.",
     "image": "./road-signs/maximum-speed-30.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Vitesse maximale 30 km/h",
+    "description_fr": "Ce panneau indique : vitesse maximale 30 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : vitesse maximale 30 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_095",
@@ -1476,7 +1848,11 @@
     "action_rw": "Nturenze umuvuduko werekanwe; umuvuduko utekanye ushobora kuba muto kurushaho.",
     "image": "./road-signs/maximum-speed-80.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Vitesse maximale 80 km/h",
+    "description_fr": "Ce panneau indique : vitesse maximale 80 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : vitesse maximale 80 km/h. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_096",
@@ -1492,7 +1868,11 @@
     "action_rw": "Ntukinjiremo ukoresheje ikinyabiziga gifite moteri.",
     "image": "./road-signs/no-vehicles.svg",
     "shape": "circle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Accès interdit aux véhicules à moteur",
+    "description_fr": "Ce panneau indique : accès interdit aux véhicules à moteur. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : accès interdit aux véhicules à moteur. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_097",
@@ -1508,7 +1888,11 @@
     "action_rw": "Hitamo kimwe mu byerekezo byemewe mbere y’ihuriro.",
     "image": "./road-signs/straight-or-left.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Tout droit ou à gauche",
+    "description_fr": "Ce panneau indique : tout droit ou à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tout droit ou à gauche. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_098",
@@ -1524,7 +1908,11 @@
     "action_rw": "Hitamo kimwe mu byerekezo byemewe mbere y’ihuriro.",
     "image": "./road-signs/straight-or-right.svg",
     "shape": "circle-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Tout droit ou à droite",
+    "description_fr": "Ce panneau indique : tout droit ou à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : tout droit ou à droite. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_099",
@@ -1540,7 +1928,11 @@
     "action_rw": "Hagarara gusa ahatekanye habugenewe niba ukeneye kureba amakuru.",
     "image": "./road-signs/tourist-information.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Information touristique",
+    "description_fr": "Ce panneau indique : information touristique. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : information touristique. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_100",
@@ -1556,7 +1948,11 @@
     "action_rw": "Yikoreshe uri ahatekanye kandi ukurikize amabwiriza y’ubutabazi.",
     "image": "./road-signs/emergency-telephone.svg",
     "shape": "square-blue",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Téléphone d’urgence",
+    "description_fr": "Ce panneau indique : téléphone d’urgence. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : téléphone d’urgence. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   },
   {
     "id": "rs_101",
@@ -1572,6 +1968,10 @@
     "action_rw": "Guma mu muhanda neza, gabanya umuvuduko igihe bikenewe kandi ukurikize inzitizi cyangwa ibimenyetso biburira.",
     "image": "./road-signs/quayside.svg",
     "shape": "triangle",
-    "region": "International learning example; exact design and legal effect may vary by country"
+    "region": "International learning example; exact design and legal effect may vary by country",
+    "name_fr": "Quai ou berge",
+    "description_fr": "Ce panneau indique : quai ou berge. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "meaning_fr": "Ce panneau indique : quai ou berge. Observez le symbole, les indications complémentaires et le contexte avant d'agir.",
+    "action_fr": "Adaptez votre conduite à ce panneau, observez les autres usagers et respectez les règles officielles applicables."
   }
 ]

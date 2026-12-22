@@ -1,13 +1,13 @@
 
 /* =========================================================
    🇷🇼 QUIZ MASTER — COMPLETE QUIZ ENGINE
-   Version: 4.7.0
+   Version: 5.2.0
 
    Compatible with the existing index.html
    Questions file: ./questions.json
 
-   Categories: traffic, general
-   Languages: English, Kinyarwanda
+   Category: road safety only
+   Languages: English, Kinyarwanda, French
 
    Features:
    - Robust JSON loading and validation
@@ -17,9 +17,9 @@
    - Randomized questions and options
    - 10 questions per round (or fewer if fewer remain)
    - No repeated questions within a cycle
-   - Separate progress for each category
+   - Road-safety progress tracking
    - Traffic timer: 60 seconds
-   - General timer: 30 seconds
+   - Road-safety timer: 60 seconds
    - 10 points per correct answer
    - 70% pass mark
    - Saved and restorable quiz sessions
@@ -60,11 +60,11 @@
   });
 
   const LETTERS = ["A", "B", "C", "D"];
-  const CATEGORIES = ["traffic", "general"];
+  const CATEGORIES = ["traffic"];
 
   const state = {
     language: "en",
-    mode: "general",
+    mode: "traffic",
     setupConfirmed: false,
 
     questions: [],
@@ -176,10 +176,10 @@
     setText("homeMessage", message);
   }
 
-  function getText(english, kinyarwanda) {
-    return state.language === "rw"
-      ? (kinyarwanda || english || "")
-      : (english || kinyarwanda || "");
+  function getText(english, kinyarwanda, french) {
+    if (state.language === "rw") return kinyarwanda || english || french || "";
+    if (state.language === "fr") return french || english || kinyarwanda || "";
+    return english || kinyarwanda || french || "";
   }
 
   function isValidCategory(value) {
@@ -250,49 +250,21 @@
   ===================================================== */
 
   function normalizeLanguage(value) {
-    return String(value || "").toLowerCase().trim() === "rw"
-      ? "rw"
-      : "en";
+    const language = String(value || "").toLowerCase().trim();
+    return ["en", "rw", "fr"].includes(language) ? language : "en";
   }
 
   function normalizeMode(value) {
-    const mode = String(value || "")
-      .toLowerCase()
-      .trim()
-      .replace(/[\s_-]+/g, "");
-
-    if ([
-      "traffic",
-      "road",
-      "roadsafety",
-      "trafficrules",
-      "roadsafetyrules"
-    ].includes(mode)) {
-      return "traffic";
-    }
-
-    if ([
-      "general",
-      "generalknowledge",
-      "knowledge",
-      "generalquiz"
-    ].includes(mode)) {
-      return "general";
-    }
-
-    return "";
+    const mode = String(value || "").toLowerCase().trim().replace(/[\s_-]+/g, "");
+    // This release is exclusively about road rules and road safety.
+    // Older saved preferences are safely migrated to the single supported category.
+    return "traffic";
   }
 
   function getCategoryName(category = state.mode) {
-    if (state.language === "rw") {
-      return category === "traffic"
-        ? "Amategeko y'umuhanda"
-        : "Ubumenyi rusange";
-    }
-
-    return category === "traffic"
-      ? "Road Safety"
-      : "General Knowledge";
+    if (state.language === "rw") return "Amategeko y'umuhanda";
+    if (state.language === "fr") return "Sécurité routière";
+    return "Road Safety";
   }
 
   /* =====================================================
@@ -362,9 +334,7 @@
       storageGet(CONFIG.STORAGE.LANGUAGE, "en")
     );
 
-    state.mode = normalizeMode(
-      storageGet(CONFIG.STORAGE.MODE, "general")
-    ) || "general";
+    state.mode = "traffic";
 
     state.progress = normalizeSavedProgress(
       readJSON(CONFIG.STORAGE.PROGRESS, null)
@@ -527,14 +497,10 @@
 
   function getOptions(raw, language) {
     const candidates = language === "rw"
-      ? [
-          raw.options_rw,
-          raw.options_kinyarwanda
-        ]
-      : [
-          raw.options,
-          raw.options_en
-        ];
+      ? [raw.options_rw, raw.options_kinyarwanda]
+      : language === "fr"
+        ? [raw.options_fr]
+        : [raw.options, raw.options_en];
 
     /*
       Prefer the first complete four-option array.
@@ -699,11 +665,12 @@
     );
 
     if (!category) {
-      errors.push("Category must be traffic or general.");
+      errors.push("This release supports road-safety questions only.");
     }
 
     const questionEn = getQuestionText(raw);
     const questionRw = getKinyarwandaQuestion(raw);
+    const questionFr = firstNonEmptyString([raw.question_fr, raw.text_fr]);
 
     if (!questionEn && !questionRw) {
       errors.push("Missing question text.");
@@ -711,6 +678,7 @@
 
     let englishOptions = getOptions(raw, "en");
     let rwOptions = getOptions(raw, "rw");
+    const frOptions = getOptions(raw, "fr");
 
     /*
       If a language is completely absent, use the available
@@ -805,6 +773,7 @@
       raw.explanation,
       raw.explanation_en
     ]);
+    const explanationFr = firstNonEmptyString([raw.explanation_fr]);
 
     const image = firstNonEmptyString([
       raw.image,
@@ -818,16 +787,20 @@
 
         question: questionEn || questionRw,
         question_rw: questionRw || questionEn,
+        question_fr: questionFr,
 
         options: englishOptions,
         options_rw: rwOptions,
+        options_fr: frOptions,
 
         answerIndex: correctIndex,
         answer: englishOptions[correctIndex],
         answer_rw: rwOptions[correctIndex],
+        answer_fr: frOptions[correctIndex] || "",
 
         explanation: explanationEn,
         explanation_rw: explanationRw,
+        explanation_fr: explanationFr,
 
         image
       },
@@ -851,7 +824,9 @@
     showMessage(
       state.language === "rw"
         ? "Ibibazo birimo gufunguka. Tegereza akanya..."
-        : "Preparing your questions. This usually takes a moment..."
+        : state.language === "fr"
+          ? "Préparation des questions. Veuillez patienter..."
+          : "Preparing your questions. This usually takes a moment..."
     );
 
     clearError();
@@ -1070,8 +1045,8 @@
 
       const loadedMessage =
         state.language === "rw"
-          ? `${normalized.length} ibibazo byapakiwe neza. Umuhanda: ${trafficCount}. Ubumenyi rusange: ${generalCount}.`
-          : `Loaded ${normalized.length} questions successfully. Traffic: ${trafficCount}. General: ${generalCount}.`;
+          ? `${normalized.length} ibibazo byapakiwe neza. Ibibazo by’umutekano wo mu muhanda: ${trafficCount}.`
+          : `Loaded ${normalized.length} questions successfully. Road-safety questions: ${trafficCount}.`;
 
       showMessage(loadedMessage);
 
@@ -1137,9 +1112,18 @@
   ===================================================== */
 
   function getCategoryQuestions(category = state.mode) {
-    return state.questions.filter(
-      question => question.category === category
-    );
+    return state.questions.filter(question => {
+      if (question.category !== category) return false;
+      if (state.language === "fr") {
+        return Boolean(question.question_fr) &&
+          Array.isArray(question.options_fr) &&
+          question.options_fr.length === 4 &&
+          question.options_fr.every(Boolean) &&
+          Boolean(question.answer_fr) &&
+          Boolean(question.explanation_fr);
+      }
+      return true;
+    });
   }
 
   function getTotalRounds(category = state.mode) {
@@ -1195,10 +1179,11 @@
 
     const languageName = state.language === "rw"
       ? "Ikinyarwanda"
-      : "English";
+      : state.language === "fr" ? "Français" : "English";
 
-    summary.textContent =
-      `${languageName} • ${getCategoryName()} • ${getCategoryQuestions().length} questions available`;
+    summary.textContent = state.language === "fr"
+      ? `${languageName} • ${getCategoryName()} • ${getCategoryQuestions().length} questions disponibles`
+      : `${languageName} • ${getCategoryName()} • ${getCategoryQuestions().length} ${state.language === "rw" ? "ibibazo bihari" : "questions available"}`;
   }
 
   function updateSetupButtons() {
@@ -1334,7 +1319,37 @@
      13. HOME SCREEN
   ===================================================== */
 
+  function updateStaticLanguageLabels() {
+    const lang = state.language;
+    const set = (selector, value) => { const node = document.querySelector(selector); if (node) node.textContent = value; };
+    const homeTitle = lang === "fr" ? "Bienvenue sur Quiz Master Rwanda !" : lang === "rw" ? "Ikaze muri Quiz Master Rwanda!" : "Welcome to Quiz Master Rwanda!";
+    set("#homeScreen h1", homeTitle);
+    const heading = document.querySelector("#homeScreen .setup-section .section-heading");
+    if (heading) heading.innerHTML = `<span class="step-number">1</span> ${lang === "fr" ? "Choisissez votre langue" : lang === "rw" ? "Hitamo ururimi ushaka gukinamo" : "Choose your quiz language"}`;
+    set("#homeScreen .setup-hint", lang === "fr" ? "🚦 Règles de circulation, panneaux, leçons pratiques et examens blancs." : lang === "rw" ? "🚦 Ibibazo by’umutekano wo mu muhanda, ibyapa, amasomo n’ibizamini." : "🚦 Road safety quizzes, traffic signs, practical lessons and mock examinations.");
+    set("#homeScreen .tagline", lang === "fr" ? "Règles routières • Apprendre • Rester en sécurité" : lang === "rw" ? "Amategeko y'umuhanda • Kwiga • Kugira umutekano" : "Road Rules • Learn • Stay Safe");
+    set("#homeScreen .welcome-description", lang === "fr" ? "Choisissez une langue, apprenez les règles de circulation et entraînez-vous à utiliser la route en sécurité." : lang === "rw" ? "Hitamo ururimi, wige amategeko y'umuhanda, usobanukirwe ibyapa kandi witoze gukoresha umuhanda neza." : "Choose a language, learn road rules, understand traffic signs and practise safer road use.");
+    const quickLinks = document.querySelectorAll("#homeScreen .home-quick-links a, #homeScreen .home-quick-links button");
+    if (quickLinks[0]) quickLinks[0].textContent = lang === "fr" ? "📚 Leçons de sécurité routière" : lang === "rw" ? "📚 Amasomo y'umuhanda" : "📚 Road Safety Lessons";
+    if (quickLinks[1]) quickLinks[1].textContent = lang === "fr" ? "🚦 Panneaux et exercices" : lang === "rw" ? "🚦 Ibyapa n'imyitozo" : "🚦 Signs & Practice";
+    if (quickLinks[2]) quickLinks[2].textContent = lang === "fr" ? "ℹ️ À propos" : lang === "rw" ? "ℹ️ Abo turibo" : "ℹ️ About Quiz Master";
+    set("#confirmSetupBtn", lang === "fr" ? "Confirmer" : lang === "rw" ? "Emeza" : "Confirm setup");
+    set("#startBtn", lang === "fr" ? "Commencer" : lang === "rw" ? "Tangira" : "Start quiz");
+    set("#continueBtn", lang === "fr" ? "Continuer le quiz" : lang === "rw" ? "Komeza aho wari ugeze" : "Continue quiz");
+    set("#retryQuestionsBtn", lang === "fr" ? "Réessayer" : lang === "rw" ? "Ongera ugerageze" : "Retry loading questions");
+    set("#quizReviewBtn", lang === "fr" ? "Revoir les réponses" : lang === "rw" ? "Subiramo ibisubizo" : "Review answers");
+    set("#quizHomeBtn", lang === "fr" ? "Accueil" : lang === "rw" ? "Ahabanza" : "Home");
+    set("#nextQuestionBtn", lang === "fr" ? "Question suivante" : lang === "rw" ? "Ikibazo gikurikira" : "Next question");
+    set("#resultHomeBtn", lang === "fr" ? "Accueil" : lang === "rw" ? "Ahabanza" : "Home");
+    set("#retryRoundBtn", lang === "fr" ? "Recommencer la série" : lang === "rw" ? "Subiramo icyiciro" : "Retry round");
+    set("#nextRoundBtn", lang === "fr" ? "Série suivante" : lang === "rw" ? "Icyiciro gikurikira" : "Next round");
+    set("#reviewHomeBtn", lang === "fr" ? "Accueil" : lang === "rw" ? "Ahabanza" : "Home");
+    set("#roundsHomeBtn", lang === "fr" ? "Accueil" : lang === "rw" ? "Ahabanza" : "Home");
+    set("#settingsHomeBtn", lang === "fr" ? "Accueil" : lang === "rw" ? "Ahabanza" : "Home");
+  }
+
   function updateHome() {
+    updateStaticLanguageLabels();
     const category = state.mode;
     const progress = state.progress[category];
 
@@ -1522,6 +1537,9 @@
         ),
         rw: String(
           option.rw ?? currentQuestion.options_rw[option.originalIndex]
+        ),
+        fr: String(
+          option.fr ?? currentQuestion.options_fr?.[option.originalIndex] ?? ""
         ),
         originalIndex: option.originalIndex
       }));
@@ -1830,6 +1848,7 @@
     const options = question.options.map((english, index) => ({
       en: english,
       rw: question.options_rw[index] || english,
+      fr: question.options_fr?.[index] || "",
       originalIndex: index
     }));
 
@@ -1856,7 +1875,7 @@
       return;
     }
 
-    setText("roundLabel", `Round ${state.currentRound}`);
+    setText("roundLabel", state.language === "fr" ? `Série ${state.currentRound}` : state.language === "rw" ? `Icyiciro ${state.currentRound}` : `Round ${state.currentRound}`);
 
     setText(
       "questionCounter",
@@ -1868,7 +1887,8 @@
 
     const questionText = getText(
       question.question,
-      question.question_rw
+      question.question_rw,
+      question.question_fr
     );
 
     setText("questionText", questionText);
@@ -1914,7 +1934,7 @@
       label.textContent = `${LETTERS[displayIndex]}. `;
 
       const text = document.createElement("span");
-      text.textContent = getText(option.en, option.rw);
+      text.textContent = getText(option.en, option.rw, option.fr);
 
       button.append(label, text);
 
@@ -2008,7 +2028,7 @@
 
     button.textContent = state.language === "rw"
       ? "Ohereza igisubizo"
-      : "Submit Answer";
+      : state.language === "fr" ? "Valider la réponse" : "Submit Answer";
   }
 
   /* =====================================================
@@ -2022,16 +2042,19 @@
 
       question: question.question,
       question_rw: question.question_rw,
+      question_fr: question.question_fr,
 
       options: [...question.options],
       options_rw: [...question.options_rw],
+      options_fr: [...(question.options_fr || [])],
 
       answerIndex: question.answerIndex,
       selectedOption,
       correct,
 
       explanation: question.explanation,
-      explanation_rw: question.explanation_rw
+      explanation_rw: question.explanation_rw,
+      explanation_fr: question.explanation_fr
     };
   }
 
@@ -2124,14 +2147,15 @@
 
     const explanation = getText(
       question.explanation,
-      question.explanation_rw
+      question.explanation_rw,
+      question.explanation_fr
     );
 
     const explanationElement = $("explanation");
 
     if (explanationElement) {
       explanationElement.textContent = explanation
-        ? `${state.language === "rw" ? "Ibisobanuro" : "Explanation"}: ${explanation}`
+        ? `${state.language === "rw" ? "Ibisobanuro" : state.language === "fr" ? "Explication" : "Explanation"}: ${explanation}`
         : "";
 
       if (explanation) {
@@ -2673,7 +2697,8 @@
       title.textContent =
         `${index + 1}. ${getText(
           answer.question,
-          answer.question_rw
+          answer.question_rw,
+          answer.question_fr
         )}`;
 
       item.appendChild(title);
@@ -2692,7 +2717,8 @@
         paragraph.textContent =
           `${LETTERS[optionIndex]}. ${getText(
             option,
-            rwOptions[optionIndex]
+            rwOptions[optionIndex],
+            answer.options_fr?.[optionIndex]
           )}`;
 
         if (optionIndex === answer.answerIndex) {
@@ -2743,14 +2769,15 @@
 
       const explanationText = getText(
         answer.explanation,
-        answer.explanation_rw
+        answer.explanation_rw,
+        answer.explanation_fr
       );
 
       if (explanationText) {
         const explanation = document.createElement("p");
 
         explanation.textContent =
-          `${state.language === "rw" ? "Ibisobanuro" : "Explanation"}: ${explanationText}`;
+          `${state.language === "rw" ? "Ibisobanuro" : state.language === "fr" ? "Explication" : "Explanation"}: ${explanationText}`;
 
         item.appendChild(explanation);
       }

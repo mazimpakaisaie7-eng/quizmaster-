@@ -1,10 +1,10 @@
 
 /* =========================================================
    🇷🇼 QUIZ MASTER RWANDA
-   SERVICE WORKER — VERSION 4.7.1
+   SERVICE WORKER — VERSION 5.2.0
 
    Compatible with:
-   - questions.js VERSION 4.4.0 (existing quiz engine; unchanged)
+   - questions.js (road-safety-only question bank)
 
    Features:
    - Reliable cache management
@@ -26,7 +26,7 @@
    ========================================================= */
 
 const CACHE_PREFIX = "quizmaster-cache-";
-const CACHE_VERSION = "4.7.1";
+const CACHE_VERSION = "quizmaster-road-safety-5.2.0";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* =========================================================
@@ -167,37 +167,16 @@ const APP_SHELL = [
   "./learning/traffic-seatbelts-helmets.html",
   "./learning/traffic-distraction-speed.html",
   "./learning/traffic-signs-road-markings.html",
-  "./learning/general-scientific-method.html",
-  "./learning/general-water-cycle.html",
-  "./learning/general-biodiversity-ecosystems.html",
-  "./learning/general-geography-maps.html",
-  "./learning/general-media-information-literacy.html",
-  "./learning/general-climate-weather.html",
   "./learning/traffic-safe-speed-and-following-distance.html",
   "./learning/traffic-blind-spots-and-mirrors.html",
   "./learning/traffic-rain-night-driving.html",
   "./learning/traffic-fatigue-and-focus.html",
-  "./learning/general-energy-electricity.html",
-  "./learning/general-digital-safety-and-privacy.html",
-  "./learning/general-critical-thinking-evidence.html",
-  "./learning/general-climate-adaptation.html",
-  "./learning/general-water-health-and-conservation.html",
-  "./learning/general-rwanda-geography-landscape.html",
-  "./learning/general-money-and-budgeting-basics.html",
   "./learning/rwanda-road-law-2026-learning-guide.html",
   "./learning/reading-road-signs-and-markings.html",
   "./learning/safe-pedestrian-crossing.html",
   "./learning/motorcycle-passenger-safety.html",
   "./learning/safe-driving-in-rain.html",
   "./learning/first-response-road-emergency.html",
-  "./learning/learning-with-active-recall.html",
-  "./learning/digital-information-literacy.html",
-  "./learning/water-sanitation-and-health.html",
-  "./learning/climate-change-and-local-actions.html",
-  "./learning/basic-financial-literacy-budgeting.html",
-  "./learning/environmental-waste-management.html",
-  "./learning/basic-science-evidence-and-experiments.html",
-  "./learning/communication-and-critical-thinking.html",
 
   "./about.html",
   "./contact.html",
