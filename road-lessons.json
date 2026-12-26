@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "language": [
     "en",
     "rw",
@@ -709,6 +709,335 @@
         "rw": "Igenzura ryoroshye rishobora kugaragaza ikibazo mbere y’urugendo.",
         "fr": "Un contrôle simple peut révéler un problème avant le départ."
       }
+    },
+    {
+      "id": "roadworks-and-temporary-control",
+      "title": {
+        "en": "Driving Safely Through Roadworks",
+        "rw": "Gutwara neza ahakorerwa imirimo yo mu muhanda",
+        "fr": "Circuler en sécurité dans les zones de travaux"
+      },
+      "summary": {
+        "en": "Learn how to respond to temporary signs, narrowed lanes, workers and changing road surfaces.",
+        "rw": "Menya uko witwara ku byapa by'agateganyo, imihanda ifunganye, abakozi n'ubuso bw'umuhanda buhindutse.",
+        "fr": "Apprenez à réagir à la signalisation temporaire, aux voies rétrécies, aux ouvriers et aux changements de chaussée."
+      },
+      "points": {
+        "en": [
+          "Reduce speed before entering the work zone; do not wait until the last moment to react.",
+          "Follow temporary signs, cones, barriers and directions from authorised traffic controllers.",
+          "Expect lane shifts, loose material, uneven surfaces and vehicles entering or leaving the work area.",
+          "Leave extra space from workers and machinery; never drive around a barrier to save time.",
+          "If a queue forms, remain patient and avoid blocking junctions or access routes."
+        ],
+        "rw": [
+          "Gabanya umuvuduko mbere yo kwinjira ahakorerwa imirimo; ntutegereze ko ugeze hafi cyane ngo ugire icyo ukora.",
+          "Kurikiza ibyapa by'agateganyo, uturindantoki tw'umuhanda, inzitizi n'amabwiriza y'abashinzwe kuyobora urujya n'uruza.",
+          "Itegure imirongo yahinduwe, ibikoresho byasandaye, ahataringaniye n'ibinyabiziga byinjira cyangwa bisohoka ahakorerwa imirimo.",
+          "Siga umwanya uhagije hagati yawe n'abakozi cyangwa imashini; ntuzenguruke inzitizi ushaka kuzigama igihe.",
+          "Iyo habaye umurongo muremure, ihangane kandi wirinde gufunga amayira y'ihuriro cyangwa inzira z'abandi."
+        ],
+        "fr": [
+          "Réduisez votre vitesse avant d’entrer dans la zone de travaux ; n’attendez pas le dernier moment pour réagir.",
+          "Respectez les panneaux temporaires, les cônes, les barrières et les consignes des agents habilités.",
+          "Prévoyez des changements de voie, des matériaux au sol, une chaussée irrégulière et des véhicules de chantier en mouvement.",
+          "Laissez une marge suffisante aux ouvriers et aux engins ; ne contournez jamais une barrière pour gagner du temps.",
+          "En cas de file d’attente, restez patient et évitez de bloquer les carrefours ou les accès."
+        ]
+      },
+      "takeaway": {
+        "en": "Temporary traffic control is there to protect road users and workers. Slow down, observe and follow it.",
+        "rw": "Amabwiriza y'agateganyo arinda abakoresha umuhanda n'abakozi. Gabanya umuvuduko, reba neza kandi uyakurikize.",
+        "fr": "La signalisation temporaire protège les usagers et les ouvriers. Ralentissez, observez et respectez-la."
+      }
+    },
+    {
+      "id": "school-market-pedestrian-zones",
+      "title": {
+        "en": "Care Around Schools and Busy Markets",
+        "rw": "Kwitonda hafi y'amashuri n'amasoko",
+        "fr": "Prudence près des écoles et des marchés"
+      },
+      "summary": {
+        "en": "Understand why children, pedestrians, vendors and public transport require extra attention in busy areas.",
+        "rw": "Sobanukirwa impamvu abana, abanyamaguru, abacuruzi n'ibinyabiziga bitwara abantu bisaba kwitonderwa cyane ahantu hahurira abantu benshi.",
+        "fr": "Comprenez pourquoi les enfants, les piétons, les vendeurs et les transports publics exigent une vigilance accrue dans les zones animées."
+      },
+      "points": {
+        "en": [
+          "Approach slowly and scan both sides of the road for people who may enter unexpectedly.",
+          "Expect children to change direction quickly and avoid assuming that they have seen your vehicle.",
+          "Watch for people crossing between parked vehicles, buses stopping and passengers stepping into the road.",
+          "Do not stop or park where your vehicle blocks a crossing, sightline or access for emergency services.",
+          "Use extra caution at opening and closing times, market days and other periods of heavy pedestrian activity."
+        ],
+        "rw": [
+          "Egera buhoro kandi urebe impande zombi z'umuhanda witeguye abantu bashobora kuwugeramo batunguranye.",
+          "Itegure ko abana bashobora guhindura icyerekezo vuba; ntukibwire ko babonye ikinyabiziga cyawe.",
+          "Reba abantu bambukira hagati y'ibinyabiziga bihagaze, imodoka zitwara abagenzi zihagarara n'abamanuka bakinjira mu muhanda.",
+          "Ntuhagarare cyangwa ngo uparike ahafunga ahambukirwa, aho abandi barebera cyangwa inzira z'ubutabazi.",
+          "Rushaho kwitonda mu gihe amashuri afungura cyangwa afunga, ku minsi y'isoko no mu bihe by'abanyamaguru benshi."
+        ],
+        "fr": [
+          "Approchez lentement et surveillez les deux côtés de la route, car des personnes peuvent s’engager soudainement.",
+          "Prévoyez que les enfants peuvent changer rapidement de direction et ne supposez pas qu’ils vous ont vu.",
+          "Surveillez les personnes qui traversent entre des véhicules stationnés, les bus à l’arrêt et les passagers qui descendent.",
+          "Ne vous arrêtez pas et ne stationnez pas de manière à bloquer un passage, la visibilité ou l’accès des secours.",
+          "Soyez particulièrement vigilant aux heures d’entrée et de sortie des écoles, les jours de marché et lors des fortes affluences."
+        ]
+      },
+      "takeaway": {
+        "en": "In busy pedestrian areas, the safest speed is one that gives you time to notice and respond to people.",
+        "rw": "Ahantu hari abanyamaguru benshi, umuvuduko utekanye ni utuma ubona abantu hakiri kare kandi ukabona umwanya wo kwitwara.",
+        "fr": "Dans les zones fréquentées par les piétons, choisissez une vitesse qui vous laisse le temps d’observer et de réagir."
+      }
+    },
+    {
+      "id": "rural-roads-and-livestock",
+      "title": {
+        "en": "Sharing Rural Roads with Animals and Farm Traffic",
+        "rw": "Gusangira imihanda yo mu cyaro n'amatungo n'ibinyabiziga by'ubuhinzi",
+        "fr": "Partager les routes rurales avec les animaux et les véhicules agricoles"
+      },
+      "summary": {
+        "en": "Prepare for animals, slow farm vehicles, limited visibility and changing surfaces on rural roads.",
+        "rw": "Itegure amatungo, ibinyabiziga by'ubuhinzi bigenda buhoro, ahatagaragara neza n'ubuso bw'imihanda yo mu cyaro buhindagurika.",
+        "fr": "Anticipez les animaux, les véhicules agricoles lents, la visibilité réduite et les chaussées variables sur les routes rurales."
+      },
+      "points": {
+        "en": [
+          "Reduce speed where animals, people walking or farm vehicles may be present.",
+          "Do not sound the horn aggressively or make sudden movements that may frighten animals.",
+          "Expect tractors and other farm vehicles to turn into fields or move slowly; pass only with clear visibility and enough space.",
+          "Look out for mud, gravel, potholes, narrow bridges and unsealed road edges.",
+          "At night, use appropriate lights and be prepared for people or animals that are difficult to see."
+        ],
+        "rw": [
+          "Gabanya umuvuduko ahashobora kuba amatungo, abanyamaguru cyangwa ibinyabiziga by'ubuhinzi.",
+          "Ntukavuza ihoni mu buryo bukabije cyangwa ngo ukore ibikorwa bitunguranye bishobora gutera amatungo ubwoba.",
+          "Itegure imashini z'ubuhinzi zishobora kwinjira mu mirima cyangwa kugenda buhoro; nyura gusa aho ubona neza kandi hari umwanya uhagije.",
+          "Reba ibyondo, amabuye, ibyobo, ibiraro bifunganye n'inkombe z'umuhanda zitarashyirwamo kaburimbo.",
+          "Nijoro koresha amatara akwiye kandi wite ku bantu cyangwa amatungo bigoye kubona."
+        ],
+        "fr": [
+          "Réduisez votre vitesse dans les zones où des animaux, des piétons ou des véhicules agricoles peuvent se trouver.",
+          "Évitez les coups de klaxon agressifs et les mouvements brusques qui pourraient effrayer les animaux.",
+          "Prévoyez les tracteurs et autres engins agricoles qui tournent vers les champs ou roulent lentement ; ne dépassez que si la visibilité et l’espace sont suffisants.",
+          "Surveillez la boue, le gravier, les nids-de-poule, les ponts étroits et les bords de chaussée non revêtus.",
+          "La nuit, utilisez un éclairage adapté et restez attentif aux personnes et aux animaux difficiles à distinguer."
+        ]
+      },
+      "takeaway": {
+        "en": "Rural roads can change quickly. Slow down, expect unexpected road users and keep enough room to stop safely.",
+        "rw": "Imihanda yo mu cyaro ishobora guhinduka vuba. Genda buhoro, wite ku bakoresha umuhanda utari wabateganyije kandi usige umwanya uhagije wo guhagarara neza.",
+        "fr": "Les routes rurales peuvent réserver des surprises. Ralentissez, anticipez les usagers inattendus et gardez une distance permettant de vous arrêter."
+      }
+    },
+    {
+      "id": "safe-overtaking-and-lane-choice",
+      "title": {
+        "en": "Safe Overtaking and Choosing Your Lane",
+        "rw": "Kurenga mu mutekano no guhitamo umurongo ukwiye",
+        "fr": "Dépasser en sécurité et choisir sa voie"
+      },
+      "summary": {
+        "en": "Learn when not to overtake, how to assess visibility and why clear signalling and lane discipline matter.",
+        "rw": "Menya igihe utagomba kurenga, uko wagenzura niba ubona neza n'impamvu gutanga ibimenyetso no kuguma mu murongo bikwiye ari ingenzi.",
+        "fr": "Apprenez quand ne pas dépasser, comment évaluer la visibilité et pourquoi la signalisation et le respect des voies sont essentiels."
+      },
+      "points": {
+        "en": [
+          "Never begin an overtake unless it is permitted, visibility is sufficient and there is enough clear space to complete it.",
+          "Do not overtake near bends, hill crests, junctions, crossings or other places where the view or road rules make it unsafe.",
+          "Check mirrors and blind spots, signal clearly and make sure the vehicle ahead is not already overtaking.",
+          "Return to your lane only when there is adequate space; do not cut in sharply.",
+          "If uncertain, remain behind at a safe distance. Arriving later is better than creating a collision risk."
+        ],
+        "rw": [
+          "Ntutangire kurenga keretse byemewe, ubona neza kandi hari umwanya uhagije wo kubirangiza.",
+          "Nturenge hafi y'amakoni, ku mpinga z'imisozi, ku mahuriro, ahambukirwa cyangwa ahandi utabona neza cyangwa amategeko atabyemera.",
+          "Reba mu ndorerwamo no mu duce utabona neza, utange ikimenyetso kandi urebe ko ikinyabiziga kiri imbere kitari na cyo kirenga.",
+          "Subira mu murongo wawe ari uko hari umwanya uhagije; ntukate imbere y'ikindi kinyabiziga gitunguranye.",
+          "Niba ushidikanya, guma inyuma ku ntera itekanye. Kugera utinze biruta guteza ibyago by'impanuka."
+        ],
+        "fr": [
+          "Ne commencez un dépassement que s’il est autorisé, si la visibilité est suffisante et si l’espace permet de le terminer sans danger.",
+          "Ne dépassez pas près des virages, des sommets de côte, des carrefours, des passages piétons ou dans tout endroit où la visibilité ou les règles rendent la manœuvre dangereuse.",
+          "Vérifiez les rétroviseurs et les angles morts, signalez clairement et assurez-vous que le véhicule devant vous n’a pas déjà commencé à dépasser.",
+          "Ne revenez dans votre voie que lorsqu’il y a suffisamment d’espace ; ne vous rabattez pas brusquement.",
+          "En cas de doute, restez derrière à une distance sûre. Arriver plus tard vaut mieux que créer un risque de collision."
+        ]
+      },
+      "takeaway": {
+        "en": "A safe overtake is planned, legal and completed with room to spare. If any condition is uncertain, do not overtake.",
+        "rw": "Kurenga mu mutekano birategurwa, byemewe kandi bigasigira ibinyabiziga umwanya uhagije. Niba hari icyo ushidikanyaho, nturenge.",
+        "fr": "Un dépassement sûr est préparé, autorisé et réalisé avec suffisamment d’espace. Au moindre doute, renoncez."
+      }
+    },
+    {
+      "id": "vehicle-pretrip-safety-check",
+      "title": {
+        "en": "A Practical Pre-Trip Vehicle Safety Check",
+        "rw": "Igenzura ry'umutekano w'ikinyabiziga mbere y'urugendo",
+        "fr": "Vérification pratique du véhicule avant le départ"
+      },
+      "summary": {
+        "en": "Build a simple habit of checking tyres, lights, brakes, visibility and essential vehicle equipment before travel.",
+        "rw": "Itoze kugenzura amapine, amatara, feri, uko ubona n'ibikoresho by'ingenzi mbere yo gutangira urugendo.",
+        "fr": "Adoptez une routine simple pour vérifier les pneus, les feux, les freins, la visibilité et l’équipement essentiel avant le trajet."
+      },
+      "points": {
+        "en": [
+          "Check tyres for obvious damage and unsuitable pressure; seek qualified help if you notice a problem.",
+          "Test that headlights, brake lights, indicators and other required lights are working and clean.",
+          "Make sure the windscreen, mirrors and windows provide a clear view; clean them before moving.",
+          "Notice warning lights, unusual sounds, fluid leaks or changes in braking and steering.",
+          "Carry required safety equipment and documents according to current local requirements; do not drive a vehicle that is unsafe."
+        ],
+        "rw": [
+          "Reba amapine niba atangiritse cyangwa adafite umwuka ukwiye; saba ubufasha bw'umukanishi ubifitiye ubumenyi niba ubonye ikibazo.",
+          "Gerageza niba amatara yo imbere, ayo kuri feri, ayerekana icyerekezo n'andi matara asabwa akora kandi asukuye.",
+          "Reba ko ikirahure cy'imbere, indorerwamo n'amadirishya bituma ubona neza; bisukure mbere yo kugenda.",
+          "Wite ku matara y'iburira, amajwi adasanzwe, amavuta ava cyangwa impinduka mu mikorere ya feri na volanti.",
+          "Tegura ibikoresho n'inyandiko bisabwa n'amabwiriza y'aho uri; ntutware ikinyabiziga kidafite umutekano."
+        ],
+        "fr": [
+          "Vérifiez que les pneus ne présentent pas de dommages visibles et que leur pression est adaptée ; demandez l’aide d’un professionnel en cas de problème.",
+          "Testez les phares, les feux stop, les clignotants et les autres feux requis ; assurez-vous qu’ils sont propres.",
+          "Assurez-vous que le pare-brise, les rétroviseurs et les vitres offrent une bonne visibilité ; nettoyez-les avant de partir.",
+          "Soyez attentif aux voyants d’alerte, aux bruits inhabituels, aux fuites de liquide ou aux changements de freinage et de direction.",
+          "Emportez l’équipement et les documents exigés par les règles locales en vigueur ; ne conduisez pas un véhicule dangereux."
+        ]
+      },
+      "takeaway": {
+        "en": "A short check before departure can reveal problems early. If a safety-critical fault exists, have it assessed before driving.",
+        "rw": "Igenzura rito mbere yo kugenda rishobora gutuma umenya ikibazo hakiri kare. Niba hari ikibazo gishobora guteza akaga, banza ugisuzumishe mbere yo gutwara.",
+        "fr": "Un contrôle rapide avant le départ peut révéler un problème tôt. Faites examiner toute défaillance critique avant de conduire."
+      }
+    },
+    {
+      "id": "passenger-and-public-transport-safety",
+      "title": {
+        "en": "Passenger Safety and Responsible Travel",
+        "rw": "Umutekano w'abagenzi n'urugendo rwitondewe",
+        "fr": "Sécurité des passagers et déplacement responsable"
+      },
+      "summary": {
+        "en": "Explore how drivers, passengers and public transport users can help make every journey safer.",
+        "rw": "Menya uko abashoferi, abagenzi n'abakoresha imodoka zitwara abantu bose bagira uruhare mu mutekano w'urugendo.",
+        "fr": "Découvrez comment les conducteurs, les passagers et les usagers des transports publics peuvent contribuer à des trajets plus sûrs."
+      },
+      "points": {
+        "en": [
+          "Use available seat belts and other approved restraints correctly throughout the journey.",
+          "Do not distract the driver with arguments, sudden movements or requests that require unsafe attention.",
+          "Never encourage overloading; every passenger needs a suitable, safe place to travel.",
+          "Board and leave public transport from a safe place and wait away from moving traffic.",
+          "Keep aisles and exits clear, follow crew instructions and report an immediate safety concern calmly."
+        ],
+        "rw": [
+          "Koresha neza imikandara n'ibindi bikoresho byemewe birinda abagenzi mu rugendo rwose.",
+          "Ntukarangaze umushoferi ukoresheje impaka, ibikorwa bitunguranye cyangwa ibyo umusaba bimukuraho umutima ku muhanda.",
+          "Ntugashyigikire gutwara abagenzi barenze umubare; buri mugenzi agomba kugira umwanya utekanye.",
+          "Injira cyangwa umanuke mu modoka zitwara abantu ahatekanye, utegereze kure y'ibinyabiziga bigenda.",
+          "Irinde gufunga inzira n'aho basohokera, ukurikize amabwiriza y'abakozi kandi umenyeshe ikibazo cy'umutekano utuje."
+        ],
+        "fr": [
+          "Utilisez correctement les ceintures et les autres dispositifs de retenue homologués pendant tout le trajet.",
+          "Ne distrayez pas le conducteur par des disputes, des gestes brusques ou des demandes qui détournent son attention de la route.",
+          "N’encouragez jamais la surcharge ; chaque passager doit disposer d’une place adaptée et sûre.",
+          "Montez dans les transports publics et descendez à un endroit sûr, en attendant à distance de la circulation.",
+          "Gardez les allées et les sorties dégagées, suivez les consignes du personnel et signalez calmement tout danger immédiat."
+        ]
+      },
+      "takeaway": {
+        "en": "A safe journey is a shared effort. Drivers must focus on driving, and passengers should support safe, orderly travel.",
+        "rw": "Urugendo rufite umutekano rusaba ubufatanye. Umushoferi agomba kwibanda ku gutwara, abagenzi bagafasha urugendo kugenda neza.",
+        "fr": "Un trajet sûr est un effort collectif. Le conducteur doit rester concentré et les passagers contribuer à un déplacement ordonné."
+      }
+    },
+    {
+      "id": "emergency-scene-road-safety",
+      "title": {
+        "en": "Staying Safe at a Road Emergency Scene",
+        "rw": "Kwirinda ibyago ahabereye impanuka yo mu muhanda",
+        "fr": "Se protéger sur les lieux d’une urgence routière"
+      },
+      "summary": {
+        "en": "Learn safe priorities when you witness a collision or arrive at an emergency scene.",
+        "rw": "Menya ibyo ugomba gushyira imbere mu mutekano iyo ubonye impanuka cyangwa ugeze ahabereye ubutabazi.",
+        "fr": "Apprenez les priorités de sécurité si vous êtes témoin d’une collision ou arrivez sur les lieux d’une urgence."
+      },
+      "points": {
+        "en": [
+          "Protect yourself first; do not enter moving traffic or another dangerous area to help.",
+          "Contact the appropriate emergency services and give clear information about the location and visible hazards.",
+          "Warn approaching road users only from a safe position and follow instructions from responders.",
+          "Do not move an injured person unless there is an immediate danger or a qualified responder directs you to do so.",
+          "Avoid crowding the scene, taking unnecessary photos or blocking access for emergency vehicles."
+        ],
+        "rw": [
+          "Banza urinde umutekano wawe; ntukinjire mu modoka zigenda cyangwa ahandi hateje akaga ushaka gutabara.",
+          "Hamagara inzego z'ubutabazi zibishinzwe utange amakuru asobanutse ku hantu n'ibyago bigaragara.",
+          "Burira abandi bakoresha umuhanda uri ahatekanye kandi ukurikize amabwiriza y'abatabazi.",
+          "Ntukimure umuntu wakomeretse keretse hari akaga kari hafi cyangwa umutabazi ubifitiye ubumenyi akubwiye kubikora.",
+          "Irinde guteranira aho impanuka yabereye, gufotora bitari ngombwa cyangwa gufunga inzira y'ibinyabiziga by'ubutabazi."
+        ],
+        "fr": [
+          "Protégez-vous d’abord ; n’entrez pas dans la circulation ni dans une autre zone dangereuse pour porter secours.",
+          "Contactez les services d’urgence compétents et donnez des informations claires sur le lieu et les dangers visibles.",
+          "Avertissez les usagers qui approchent uniquement depuis un endroit sûr et suivez les consignes des secours.",
+          "Ne déplacez pas une personne blessée, sauf danger immédiat ou instruction d’un intervenant qualifié.",
+          "Évitez les attroupements, les photos inutiles et tout blocage de l’accès des véhicules de secours."
+        ]
+      },
+      "takeaway": {
+        "en": "At an emergency scene, personal safety and a prompt call for professional help come before risky intervention.",
+        "rw": "Ahabereye ubutabazi, kubanza kurinda umutekano wawe no guhamagara inzego zibifitiye ubumenyi ni byo by'ibanze kuruta kwishyira mu kaga.",
+        "fr": "Sur les lieux d’une urgence, votre sécurité et l’appel rapide aux secours professionnels priment sur toute intervention risquée."
+      }
+    },
+    {
+      "id": "night-visibility-and-light-use",
+      "title": {
+        "en": "Visibility and Safe Driving at Night",
+        "rw": "Kugaragara no gutwara neza nijoro",
+        "fr": "Visibilité et conduite sûre de nuit"
+      },
+      "summary": {
+        "en": "Understand how darkness changes what drivers can see and how lights, speed and attention reduce risk.",
+        "rw": "Sobanukirwa uko umwijima uhindura ibyo umushoferi ashobora kubona n'uko amatara, umuvuduko n'ubushishozi bigabanya ibyago.",
+        "fr": "Comprenez comment l’obscurité modifie la visibilité et comment l’éclairage, la vitesse et l’attention réduisent les risques."
+      },
+      "points": {
+        "en": [
+          "Use the correct vehicle lights for the conditions and make sure lenses are clean and working.",
+          "Reduce speed so you can stop within the distance you can clearly see ahead.",
+          "Avoid looking directly at bright oncoming lights; keep attention on the road edge and your safe path.",
+          "Expect pedestrians, cyclists, animals and unlit obstacles to be harder to notice.",
+          "If visibility becomes too poor to continue safely, stop at a suitable safe place."
+        ],
+        "rw": [
+          "Koresha amatara akwiye ukurikije uko ikirere n'umuhanda bimeze kandi urebe ko asukuye kandi akora.",
+          "Gabanya umuvuduko ku buryo ushobora guhagarara mu ntera ubona neza imbere yawe.",
+          "Irinde kureba amatara akaze y'ibinyabiziga bikureba; komeza kwitegereza umuhanda n'inzira yawe itekanye.",
+          "Itegure ko abanyamaguru, abanyamagare, amatungo n'inzitizi zidafite amatara bigorana kubona.",
+          "Niba utagishobora kubona neza ku buryo wakomeza mu mutekano, hagarara ahantu hatekanye habugenewe."
+        ],
+        "fr": [
+          "Utilisez les feux adaptés aux conditions et assurez-vous que les optiques sont propres et fonctionnelles.",
+          "Réduisez votre vitesse afin de pouvoir vous arrêter dans la distance que vous voyez clairement devant vous.",
+          "Évitez de fixer les phares puissants des véhicules venant en sens inverse ; gardez votre attention sur la route et votre trajectoire sûre.",
+          "Attendez-vous à voir plus difficilement les piétons, les cyclistes, les animaux et les obstacles non éclairés.",
+          "Si la visibilité devient trop mauvaise pour continuer en sécurité, arrêtez-vous dans un endroit approprié et sûr."
+        ]
+      },
+      "takeaway": {
+        "en": "At night, drive at a speed that matches the distance you can see and the time you need to react.",
+        "rw": "Nijoro, hitamo umuvuduko ujyanye n'intera ubona n'igihe ukeneye kugira ngo witware.",
+        "fr": "La nuit, adaptez votre vitesse à la distance visible et au temps nécessaire pour réagir."
+      }
     }
-  ]
+  ],
+  "last_updated": "2026-12-26"
 }
