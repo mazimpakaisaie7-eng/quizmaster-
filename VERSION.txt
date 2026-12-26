@@ -1,6 +1,0 @@
-Quiz Master Rwanda — Road Safety Edition
-Version: 5.2.0
-Scope: Road rules and road safety only
-Languages: English, Kinyarwanda, French
-
-Note: The French quiz question bank is a translated subset; the road-sign catalogue and learning library are available in all three languages.
