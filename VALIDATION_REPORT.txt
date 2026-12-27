@@ -1,0 +1,8 @@
+Quiz Master Rwanda Road Safety Edition 5.2.0
+Questions: 553; categories: ['traffic']
+French full quiz questions: 30
+Articles: 22; all French core fields: True
+Road lessons: 17; all French fields: True
+Road signs: 100; all French fields: True
+AdSense script pages: 45
+GA4 script pages: 45
