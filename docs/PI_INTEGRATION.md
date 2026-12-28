@@ -1,5 +1,5 @@
 # Pi Network Integration — RoadWise Rwanda
-Release: 5.3.0 — production/Mainnet build
+Release: 5.3.3 — production/Mainnet build
 
 ## Implemented in this archive
 - Official Pi SDK loaded from `https://sdk.minepi.com/pi-sdk.js`.
@@ -7,7 +7,7 @@ Release: 5.3.0 — production/Mainnet build
 - Optional Pi authentication requesting the `username` scope only.
 - Road-safety lessons and quizzes remain available without Pi sign-in.
 - Server-side token verification through `GET https://api.minepi.com/v2/me`.
-- Vercel function: `POST /api/pi/verify`.
+- Vercel function included in this release: `api/pi/verify.js` (`POST /api/pi/verify`).
 - Access tokens are sent in an Authorization header and are not intentionally persisted in browser storage or logged.
 - Basic quiz access remains available without Pi sign-in.
 - No payment flow, paid access, wallet interaction or Pi transaction is implemented.

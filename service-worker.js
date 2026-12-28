@@ -1,7 +1,7 @@
 
 /* =========================================================
    🇷🇼 QUIZ MASTER RWANDA
-   SERVICE WORKER — VERSION 5.3.2
+   SERVICE WORKER — VERSION 5.3.3
 
    Compatible with:
    - questions.js (road-safety-only question bank)
@@ -26,7 +26,7 @@
    ========================================================= */
 
 const CACHE_PREFIX = "quizmaster-cache-";
-const CACHE_VERSION = "roadwise-rwanda-road-safety-5.3.2";
+const CACHE_VERSION = "roadwise-rwanda-road-safety-5.3.3";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* =========================================================

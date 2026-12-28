@@ -1244,6 +1244,52 @@ main{margin-top:12px!important}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--rw-amber)!important;outline-offset:3px!important}
 footer{background:#E9E1D3!important;color:var(--rw-muted)!important;border-top:2px solid var(--rw-amber)!important}
 @media(max-width:620px){main{width:calc(100% - 12px)!important;margin:7px auto 18px!important}.app-header{padding:9px 10px!important}.brand{font-size:15px!important}#homeScreen .home-quick-links{grid-template-columns:repeat(2,minmax(0,1fr))!important}#homeScreen .home-quick-links a,#homeScreen .home-quick-links button{min-height:58px!important}#homeScreen .choice-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important}#homeScreen .choice{min-height:48px!important;font-size:.82rem!important}#homeScreen .setup-section{margin:0 4px 8px!important;padding:10px!important}#homeScreen .panel{padding:10px!important}#homeScreen .hero-banner{max-height:82px!important}.pi-auth-panel{margin:7px 8px!important;padding:8px 10px!important}}
+
+
+    /* Pi sign-in is intentionally contained inside the Menu dropdown. */
+    .menu .pi-auth-menu-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      width: auto;
+      max-width: none;
+      min-width: 0;
+      margin: 5px 0;
+      padding: 10px;
+      gap: 8px;
+      border: 1px solid #dce9e0;
+      border-radius: 11px;
+      background: #f0f7f2;
+      color: #151b18;
+    }
+    .menu .pi-auth-menu-panel .pi-auth-copy { min-width: 0; }
+    .menu .pi-auth-menu-panel .pi-auth-copy strong { color: #151b18; }
+    .menu .pi-auth-menu-panel .pi-auth-copy p {
+      margin: 4px 0;
+      color: #52635a;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .menu .pi-auth-menu-panel #piLoginBtn {
+      width: 100%;
+      min-height: 42px;
+      padding: 10px;
+      text-align: center;
+      color: #fff;
+      background: #1769C2;
+    }
+    .menu .pi-auth-menu-panel #piAuthStatus {
+      display: block;
+      color: #52635a;
+      font-size: 12px;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+    }
+    .menu .pi-auth-menu-panel #piAccountName {
+      display: block;
+      color: #087E62;
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
 </style>
 
 </head>
@@ -1267,6 +1313,15 @@ footer{background:#E9E1D3!important;color:var(--rw-muted)!important;border-top:2
       <button type="button" id="reviewAnswersBtn">📝 Review Answers</button>
       <button type="button" id="roadSignsMenuBtn">🚦 Road Safety Academy</button>
       <button type="button" id="settingsBtn">⚙️ Settings</button>
+      <div class="pi-auth-panel pi-auth-menu-panel" aria-label="Pi Network account">
+        <div class="pi-auth-copy">
+          <strong>Pi Network sign-in</strong>
+          <p>Verify your Pioneer account securely in Pi Browser. Basic learning remains available without signing in.</p>
+          <span id="piAccountName" aria-live="polite"></span>
+        </div>
+        <button id="piLoginBtn" type="button">Sign in with Pi</button>
+        <div id="piAuthStatus" role="status" aria-live="polite">Open RoadWise in Pi Browser to use Pi sign-in.</div>
+      </div>
       <button type="button" id="shareBtn">📤 Share RoadWise</button>
       <a href="./articles.html">📚 Learning Centre</a>
       <a href="./about.html">ℹ️ About</a>
@@ -1275,15 +1330,7 @@ footer{background:#E9E1D3!important;color:var(--rw-muted)!important;border-top:2
   </div>
 </header>
 
-<section class="pi-auth-panel" aria-label="Pi Network account">
-  <div class="pi-auth-copy">
-    <strong>Pi Network sign-in</strong>
-    <p>Verify your Pioneer account securely in Pi Browser. Basic quiz access remains available without signing in.</p>
-    <span id="piAccountName" aria-live="polite"></span>
-  </div>
-  <button id="piLoginBtn" type="button">Sign in with Pi</button>
-  <div id="piAuthStatus" role="status" aria-live="polite">Open RoadWise in Pi Browser to use Pi sign-in.</div>
-</section>
+
 
 
 <main>

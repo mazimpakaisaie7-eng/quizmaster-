@@ -1,5 +1,5 @@
 RoadWise Rwanda — Road Rules & Road Safety Learning
-Version: 5.3.2
+Version: 5.3.3
 Scope: Rwanda road rules and road safety education
 Languages: Kinyarwanda, English, French
 
@@ -9,9 +9,9 @@ Verified source-package inventory:
 - 25 structured trilingual road-safety lessons.
 - 30 trilingual Learning Centre articles with objectives and practical activities.
 - Road-sign practice, road-scene practice, timed mock examinations, answer review and local progress.
-- Optional Pi sign-in interface; basic learning is designed to remain available without signing in.
+- Optional Pi sign-in is located in the Menu; basic learning remains available without signing in.
+- Includes api/pi/verify.js for server-side verification against the official Pi /v2/me endpoint.
 
 This release refreshes visible branding, PWA theme, mobile home layout and service-worker cache version.
-It preserves the original question, lesson, sign and policy content. The Pi server verification endpoint
-is not included in this ZIP and must be preserved from the existing Vercel project/repository before
-replacing a live deployment.
+It preserves the original question, lesson, sign and policy content. Release 5.3.3 moves Pi sign-in into the Menu and includes the server-side verification route.
+The route must be tested on the deployed Vercel project and in Pi Browser before relying on sign-in.
