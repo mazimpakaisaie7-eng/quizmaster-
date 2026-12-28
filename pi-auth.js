@@ -1,4 +1,4 @@
-/* Quiz Master Rwanda — Pi Network Authentication
+/* RoadWise Rwanda — Pi Network Authentication
  * Release 4.5.1
  * Pi access tokens stay in memory and are sent only to the same-origin verifier.
  * They are never written to browser storage or intentionally logged.
@@ -110,7 +110,7 @@
             // This app has no purchase or payment feature. Do not pretend to
             // complete a payment from an unrelated or earlier integration.
             setStatus(
-              "Pi reported an incomplete payment. Quiz Master has no payment feature; contact support if you previously started a purchase.",
+              "Pi reported an incomplete payment. RoadWise has no payment feature; contact support if you previously started a purchase.",
               "notice"
             );
           }

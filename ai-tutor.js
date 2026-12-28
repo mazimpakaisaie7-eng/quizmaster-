@@ -1,4 +1,4 @@
-/* Quiz Master Rwanda — Smart Study Helper (offline/local knowledge search)
+/* RoadWise Rwanda — Smart Study Helper (offline/local knowledge search)
  * Uses only the app's reviewed local learning files. No API key, network AI,
  * account, or paid service is required. It retrieves and explains matching
  * material; it does not generate unrestricted answers.

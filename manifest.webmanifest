@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Quiz Master Rwanda – Road Safety Learning",
-  "short_name": "Quiz Master",
-  "description": "Learn road rules, traffic signs and safer road use through quizzes, illustrated signs, lessons and learning articles in English, Kinyarwanda and French.",
+  "name": "RoadWise Rwanda – Amategeko y’Umuhanda",
+  "short_name": "RoadWise Rwanda",
+  "description": "Learn road rules, traffic signs and safer road use through original lessons and practice in Kinyarwanda, English and French.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/",
@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "portrait",
-  "background_color": "#f5faf7",
-  "theme_color": "#167a45",
+  "background_color": "#F3EBDD",
+  "theme_color": "#1B5E3B",
   "categories": [
     "education"
   ],

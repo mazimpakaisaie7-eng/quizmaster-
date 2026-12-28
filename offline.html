@@ -8,12 +8,12 @@
 
   <meta
     name="description"
-    content="Quiz Master Rwanda is temporarily unavailable offline. Check your internet connection and try again."
+    content="RoadWise Rwanda is temporarily unavailable offline. Check your internet connection and try again."
   >
 
   <meta name="robots" content="noindex, nofollow">
 
-  <title>Offline - Quiz Master 🇷🇼</title>
+  <title>Offline - RoadWise 🇷🇼</title>
 
   <link rel="icon" type="image/png" href="./icon-192-4.png">
   <link rel="apple-touch-icon" href="./icon-192-4.png">
@@ -204,6 +204,20 @@
       }
     }
   </style>
+
+<style id="roadwise-supporting-pages-theme">
+:root{color-scheme:light;--bg:#F3EBDD;--background:#F3EBDD;--panel:#FBF7EE;--surface:#FBF7EE;--surface-light:#E7EDE3;--primary:#1B5E3B;--primary-hover:#123F2B;--primary-light:#1B5E3B;--accent:#D99A1B;--accent2:#1B5E3B;--blue:#1B5E3B;--blue-light:#1B5E3B;--green:#1B5E3B;--ink:#252B27;--text:#252B27;--muted:#5D665F;--line:#D7D0C1;--border:#D7D0C1}
+body{background:#F3EBDD!important;color:#252B27!important}
+header,.site-header,.app-header,nav{background:#EEE5D5!important;color:#252B27!important;border-color:#D7D0C1!important}
+h1{color:#123F2B!important}h2,h3{color:#1B5E3B!important}
+a{color:#1B5E3B!important}a:hover{color:#123F2B!important}
+button,.button,.btn,.read-button{background:#1B5E3B!important;color:#F3EBDD!important;border-color:#1B5E3B!important}
+input,textarea,select{background:#FBF7EE!important;color:#252B27!important;border-color:#D7D0C1!important}
+article,.card,.panel,.content,.article-card,.lesson-card,.policy-content,.main-content{background:#FBF7EE!important;color:#252B27!important;border-color:#D7D0C1!important}
+.notice,.callout,.highlight{background:#E7EDE3!important;color:#252B27!important;border-left-color:#D99A1B!important}
+footer{background:#E9E1D3!important;color:#5D665F!important;border-color:#D99A1B!important}
+</style>
+
 </head>
 
 <body>
@@ -213,12 +227,12 @@
     <img
       class="logo"
       src="./icon-192-4.png"
-      alt="Quiz Master Rwanda logo"
+      alt="RoadWise Rwanda logo"
       width="90"
       height="90"
     >
 
-    <h1 id="pageTitle">Quiz Master 🇷🇼</h1>
+    <h1 id="pageTitle">RoadWise 🇷🇼</h1>
 
     <div class="offline-icon" aria-hidden="true">📡</div>
 
@@ -250,7 +264,7 @@
     </button>
 
     <a class="home-link" href="./index.html">
-      🏠 Return to Quiz Master
+      🏠 Return to RoadWise
     </a>
 
     <p class="help-text" id="helpText">
@@ -258,7 +272,7 @@
     </p>
 
     <footer>
-      Quiz Master 🇷🇼 · 2026
+      RoadWise 🇷🇼 · 2026
       <br>
       Learn • Play • Improve
     </footer>
@@ -302,7 +316,7 @@
         statusElement.className = "status online";
 
         helpText.textContent =
-          "Your device is connected. Try opening Quiz Master again.";
+          "Your device is connected. Try opening RoadWise again.";
       }
 
       async function checkWebsite() {
@@ -338,7 +352,7 @@
 
         statusElement.setAttribute("aria-busy", "true");
         statusElement.textContent =
-          "🟡 Checking Quiz Master website...";
+          "🟡 Checking RoadWise website...";
 
         statusElement.className = "status checking";
 
@@ -364,7 +378,7 @@
           statusElement.className = "status online";
 
           helpText.textContent =
-            "Quiz Master is reachable. Opening the homepage.";
+            "RoadWise is reachable. Opening the homepage.";
 
           window.location.replace(HOME_URL);
           return;

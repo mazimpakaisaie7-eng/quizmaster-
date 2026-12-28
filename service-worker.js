@@ -1,7 +1,7 @@
 
 /* =========================================================
    🇷🇼 QUIZ MASTER RWANDA
-   SERVICE WORKER — VERSION 5.3.0
+   SERVICE WORKER — VERSION 5.3.2
 
    Compatible with:
    - questions.js (road-safety-only question bank)
@@ -26,7 +26,7 @@
    ========================================================= */
 
 const CACHE_PREFIX = "quizmaster-cache-";
-const CACHE_VERSION = "quizmaster-road-safety-5.3.0";
+const CACHE_VERSION = "roadwise-rwanda-road-safety-5.3.2";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* =========================================================
@@ -46,7 +46,6 @@ const APP_SHELL = [
   "./learning/school-market-pedestrian-zones-guide.html",
   "./learning/rural-roads-and-livestock-guide.html",
   "./learning/safe-overtaking-and-lane-choice-guide.html",
-  "./learning/vehicle-pretrip-safety-check-guide.html",
   "./learning/passenger-and-public-transport-safety-guide.html",
   "./learning/emergency-scene-road-safety-guide.html",
   "./learning/night-visibility-and-light-use-guide.html",
@@ -172,16 +171,12 @@ const APP_SHELL = [
   "./editorial-policy.html",
   "./learning/traffic-road-safety-basics.html",
   "./learning/traffic-pedestrian-safety.html",
-  "./learning/traffic-seatbelts-helmets.html",
   "./learning/traffic-distraction-speed.html",
-  "./learning/traffic-signs-road-markings.html",
-  "./learning/traffic-safe-speed-and-following-distance.html",
   "./learning/traffic-blind-spots-and-mirrors.html",
   "./learning/traffic-rain-night-driving.html",
   "./learning/traffic-fatigue-and-focus.html",
   "./learning/rwanda-road-law-2026-learning-guide.html",
   "./learning/reading-road-signs-and-markings.html",
-  "./learning/safe-pedestrian-crossing.html",
   "./learning/motorcycle-passenger-safety.html",
   "./learning/safe-driving-in-rain.html",
   "./learning/first-response-road-emergency.html",
@@ -195,9 +190,9 @@ const APP_SHELL = [
 
   "./icon-192-4.png",
   "./icon-512-3.png",
-  "./priority-road.svg",
-  "./give-way.svg",
-  "./stop.svg",
+  "./road-signs/priority-road.svg",
+  "./road-signs/give-way.svg",
+  "./road-signs/stop.svg",
 
   "./robots.txt",
   "./sitemap.xml",
@@ -229,7 +224,7 @@ async function saveToCache(cache, request, response) {
     await cache.put(request, response.clone());
   } catch (error) {
     console.warn(
-      "[Quiz Master] Cache save failed:",
+      "[RoadWise] Cache save failed:",
       request.url || request,
       error
     );
@@ -274,14 +269,14 @@ self.addEventListener("install", (event) => {
               await cache.put(url, response);
             } else {
               console.warn(
-                "[Quiz Master] File not cached:",
+                "[RoadWise] File not cached:",
                 file,
                 response.status
               );
             }
           } catch (error) {
             console.warn(
-              "[Quiz Master] Could not cache:",
+              "[RoadWise] Could not cache:",
               file,
               error
             );
@@ -290,7 +285,7 @@ self.addEventListener("install", (event) => {
       );
 
       console.log(
-        "[Quiz Master] Service Worker installed:",
+        "[RoadWise] Service Worker installed:",
         CACHE_VERSION
       );
 
@@ -302,7 +297,7 @@ self.addEventListener("install", (event) => {
 /* =========================================================
    5. ACTIVATE
 
-   Delete only old Quiz Master caches.
+   Delete only old RoadWise caches.
    Do not delete unrelated website caches.
    ========================================================= */
 
@@ -320,7 +315,7 @@ self.addEventListener("activate", (event) => {
             await caches.delete(name);
 
             console.log(
-              "[Quiz Master] Deleted old cache:",
+              "[RoadWise] Deleted old cache:",
               name
             );
           }
@@ -330,7 +325,7 @@ self.addEventListener("activate", (event) => {
       await self.clients.claim();
 
       console.log(
-        "[Quiz Master] Service Worker activated:",
+        "[RoadWise] Service Worker activated:",
         CACHE_VERSION
       );
     })()
@@ -438,7 +433,7 @@ async function offlineFallback() {
       <meta name="viewport" content="width=device-width, initial-scale=1">
       <meta name="robots" content="noindex, nofollow">
       <meta name="theme-color" content="#08172b">
-      <title>Quiz Master - Offline</title>
+      <title>RoadWise - Offline</title>
       <style>
         body {
           margin: 0;
@@ -470,7 +465,7 @@ async function offlineFallback() {
     </head>
     <body>
       <main>
-        <h1>Quiz Master Rwanda 🇷🇼</h1>
+        <h1>RoadWise Rwanda 🇷🇼</h1>
         <h2>You are offline</h2>
         <p>Please check your internet connection and try again.</p>
         <button onclick="location.reload()">Try Again</button>
@@ -532,7 +527,7 @@ self.addEventListener("fetch", (event) => {
           return await networkFirst(request);
         } catch (error) {
           console.warn(
-            "[Quiz Master] Navigation offline:",
+            "[RoadWise] Navigation offline:",
             request.url
           );
 
@@ -567,7 +562,7 @@ self.addEventListener("fetch", (event) => {
           return await networkFirst(request);
         } catch (error) {
           console.warn(
-            "[Quiz Master] JSON unavailable:",
+            "[RoadWise] JSON unavailable:",
             request.url
           );
 
@@ -607,7 +602,7 @@ self.addEventListener("fetch", (event) => {
           return await networkFirst(request);
         } catch (error) {
           console.warn(
-            "[Quiz Master] Code asset unavailable:",
+            "[RoadWise] Code asset unavailable:",
             request.url
           );
 
@@ -638,7 +633,7 @@ self.addEventListener("fetch", (event) => {
         return await cacheFirst(request);
       } catch (error) {
         console.warn(
-          "[Quiz Master] Static resource unavailable:",
+          "[RoadWise] Static resource unavailable:",
           request.url
         );
 
@@ -675,6 +670,6 @@ self.addEventListener("message", (event) => {
    ========================================================= */
 
 console.log(
-  "[Quiz Master] Service Worker script loaded:",
+  "[RoadWise] Service Worker script loaded:",
   CACHE_VERSION
 );

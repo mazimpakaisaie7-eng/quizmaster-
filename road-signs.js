@@ -1,4 +1,4 @@
-/* Quiz Master Rwanda — Road Safety Academy
+/* RoadWise Rwanda — Road Safety Academy
  * Searchable bilingual sign encyclopedia, lessons, practice and mock tests.
  * Educational examples only; always apply the current local traffic rules.
  */

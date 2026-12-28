@@ -1043,7 +1043,7 @@
       restoreSession();
 
       console.info(
-        "Quiz Master question diagnostics:",
+        "RoadWise question diagnostics:",
         state.diagnostics
       );
 
@@ -1303,7 +1303,7 @@
   function updateStaticLanguageLabels() {
     const lang = state.language;
     const set = (selector, value) => { const node = document.querySelector(selector); if (node) node.textContent = value; };
-    const homeTitle = lang === "fr" ? "Bienvenue sur Quiz Master Rwanda !" : lang === "rw" ? "Ikaze muri Quiz Master Rwanda!" : "Welcome to Quiz Master Rwanda!";
+    const homeTitle = lang === "fr" ? "Bienvenue sur RoadWise Rwanda !" : lang === "rw" ? "Ikaze muri RoadWise Rwanda!" : "Welcome to RoadWise Rwanda!";
     set("#homeScreen h1", homeTitle);
     const heading = document.querySelector("#homeScreen .setup-section .section-heading");
     if (heading) heading.innerHTML = `<span class="step-number">1</span> ${lang === "fr" ? "Choisissez votre langue" : lang === "rw" ? "Hitamo ururimi ushaka gukinamo" : "Choose your quiz language"}`;
@@ -1313,7 +1313,7 @@
     const quickLinks = document.querySelectorAll("#homeScreen .home-quick-links a, #homeScreen .home-quick-links button");
     if (quickLinks[0]) quickLinks[0].textContent = lang === "fr" ? "📚 Leçons de sécurité routière" : lang === "rw" ? "📚 Amasomo y'umuhanda" : "📚 Road Safety Lessons";
     if (quickLinks[1]) quickLinks[1].textContent = lang === "fr" ? "🚦 Panneaux et exercices" : lang === "rw" ? "🚦 Ibyapa n'imyitozo" : "🚦 Signs & Practice";
-    if (quickLinks[2]) quickLinks[2].textContent = lang === "fr" ? "ℹ️ À propos" : lang === "rw" ? "ℹ️ Abo turibo" : "ℹ️ About Quiz Master";
+    if (quickLinks[2]) quickLinks[2].textContent = lang === "fr" ? "ℹ️ À propos" : lang === "rw" ? "ℹ️ Abo turibo" : "ℹ️ About RoadWise";
     set("#confirmSetupBtn", lang === "fr" ? "Confirmer" : lang === "rw" ? "Emeza" : "Confirm setup");
     set("#startBtn", lang === "fr" ? "Commencer" : lang === "rw" ? "Tangira" : "Start quiz");
     set("#continueBtn", lang === "fr" ? "Continuer le quiz" : lang === "rw" ? "Komeza aho wari ugeze" : "Continue quiz");
@@ -1329,9 +1329,9 @@
     set("#settingsHomeBtn", lang === "fr" ? "Accueil" : lang === "rw" ? "Ahabanza" : "Home");
 
     const menuLabels = {
-      fr: ["☰ Menu", "🤖 Assistant d’étude", "🏆 Mes progrès et séries", "📝 Revoir les réponses", "🚦 Académie de sécurité routière", "⚙️ Paramètres", "📤 Partager Quiz Master"],
-      rw: ["☰ Ibikubiyemo", "🤖 Umufasha wo kwiga", "🏆 Iterambere n'ibice by'ibizamini", "📝 Subiramo ibisubizo", "🚦 Ishuri ry'umutekano wo mu muhanda", "⚙️ Igenamiterere", "📤 Sangiza Quiz Master"],
-      en: ["☰ Menu", "🤖 Smart Study Helper", "🏆 My Progress & Quiz Rounds", "📝 Review Answers", "🚦 Road Safety Academy", "⚙️ Settings", "📤 Share Quiz Master"]
+      fr: ["☰ Menu", "🤖 Assistant d’étude", "🏆 Mes progrès et séries", "📝 Revoir les réponses", "🚦 Académie de sécurité routière", "⚙️ Paramètres", "📤 Partager RoadWise"],
+      rw: ["☰ Ibikubiyemo", "🤖 Umufasha wo kwiga", "🏆 Iterambere n'ibice by'ibizamini", "📝 Subiramo ibisubizo", "🚦 Ishuri ry'umutekano wo mu muhanda", "⚙️ Igenamiterere", "📤 Sangiza RoadWise"],
+      en: ["☰ Menu", "🤖 Smart Study Helper", "🏆 My Progress & Quiz Rounds", "📝 Review Answers", "🚦 Road Safety Academy", "⚙️ Settings", "📤 Share RoadWise"]
     }[lang];
     ["#moreMenuBtn", "#qmTutorMenuBtn", "#roundsBtn", "#reviewAnswersBtn", "#roadSignsMenuBtn", "#settingsBtn", "#shareBtn"]
       .forEach((selector, index) => set(selector, menuLabels[index]));

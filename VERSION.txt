@@ -1,14 +1,17 @@
-Quiz Master Rwanda — Road Safety Edition
-Version: 5.3.0
-Scope: Road rules and road safety only
-Languages: English, Kinyarwanda, French
+RoadWise Rwanda — Road Rules & Road Safety Learning
+Version: 5.3.2
+Scope: Rwanda road rules and road safety education
+Languages: Kinyarwanda, English, French
 
-Content inventory:
-- 577 road-safety quiz questions: 577 English/Kinyarwanda; 54 fully translated French questions.
-- 100 illustrated road signs with English, Kinyarwanda and French names and explanations.
+Verified source-package inventory:
+- 577 road-safety quiz questions; 54 have complete French quiz translations.
+- 100 illustrated road signs with multilingual names and explanations.
 - 25 structured trilingual road-safety lessons.
-- 30 trilingual Learning Centre articles with learning objectives and practical activities.
+- 30 trilingual Learning Centre articles with objectives and practical activities.
 - Road-sign practice, road-scene practice, timed mock examinations, answer review and local progress.
-- Optional Pi Mainnet sign-in; basic learning remains available without signing in.
+- Optional Pi sign-in interface; basic learning is designed to remain available without signing in.
 
-French quiz mode intentionally includes only questions with complete French translations.
+This release refreshes visible branding, PWA theme, mobile home layout and service-worker cache version.
+It preserves the original question, lesson, sign and policy content. The Pi server verification endpoint
+is not included in this ZIP and must be preserved from the existing Vercel project/repository before
+replacing a live deployment.
