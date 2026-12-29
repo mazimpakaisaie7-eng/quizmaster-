@@ -1,8 +1,17 @@
-Quiz Master Rwanda Road Safety Edition 5.2.0
-Questions: 553; categories: ['traffic']
-French full quiz questions: 30
-Articles: 22; all French core fields: True
-Road lessons: 17; all French fields: True
-Road signs: 100; all French fields: True
-AdSense script pages: 45
-GA4 script pages: 45
+ROADWISE RWANDA 5.4.0 — PACKAGE VALIDATION
+Date: 29 December 2026
+
+PASS — ZIP archive integrity checked.
+PASS — JSON syntax: questions.json, road-lessons.json, road-signs.json, articles.json.
+PASS — 577 quiz questions; all have category=traffic.
+PASS — 100 road-sign entries and their referenced local images exist.
+PASS — 26 structured lessons, including Law No. 014/2026 overview.
+PASS — 31 Learning Centre articles, including Law No. 014/2026 guide.
+PASS — JavaScript syntax checked with Node.js for all shipped .js files.
+PASS — Pi sign-in button and same-origin verifier retained.
+PASS — Google Analytics 4 tag G-3FP8R0NDZN retained.
+PASS — AdSense publisher ca-pub-2666698676518429 and ads.txt retained.
+PASS — No general-knowledge category or learner-facing general-knowledge labels found in core app/data files.
+PASS — New Law No. 014/2026 learning page included in sitemap and offline app shell.
+NOTE — Live Pi Browser authentication, Vercel deployment, Google Analytics receipt, and AdSense serving/approval must be checked after deployment. No source ZIP can guarantee external service availability or AdSense approval.
+NOTE — The free Study Assistant performs local retrieval/search over the app's learning content; it is not an unrestricted generative AI model and does not require a paid API.

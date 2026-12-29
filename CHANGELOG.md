@@ -1,5 +1,14 @@
 # Changelog
 
+## 5.4.0 — Rwanda Road Traffic Academy
+- Added trilingual study guide grounded in Law No. 014/2026 and the 10 March 2026 Official Gazette.
+- Added the law guide to structured lessons, articles, sitemap and offline app shell.
+- Refreshed the home screen with orange, white and green styling and clearer road-law navigation.
+- Improved French support in the free local study assistant.
+- Removed accidental archive artifact and byte-identical duplicate root SVGs.
+
+# Changelog
+
 ## 5.3.0 — 26 December 2026
 - Expanded the road-safety quiz bank from 553 to 577 original questions.
 - Expanded the fully translated French quiz set from 30 to 54 questions.

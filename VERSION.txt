@@ -1,17 +1,28 @@
-RoadWise Rwanda — Road Rules & Road Safety Learning
-Version: 5.3.3
-Scope: Rwanda road rules and road safety education
+RoadWise Rwanda — Rwanda Road Traffic Academy
+Version: 5.4.0
+Scope: Rwanda road traffic law, traffic signs and road safety education only
 Languages: Kinyarwanda, English, French
 
-Verified source-package inventory:
-- 577 road-safety quiz questions; 54 have complete French quiz translations.
-- 100 illustrated road signs with multilingual names and explanations.
-- 25 structured trilingual road-safety lessons.
-- 30 trilingual Learning Centre articles with objectives and practical activities.
-- Road-sign practice, road-scene practice, timed mock examinations, answer review and local progress.
-- Optional Pi sign-in is located in the Menu; basic learning remains available without signing in.
-- Includes api/pi/verify.js for server-side verification against the official Pi /v2/me endpoint.
+Learning library:
+- 577 original road-safety quiz questions (all category=traffic).
+- 100 illustrated road signs.
+- 26 structured trilingual road-safety / road-law lessons, including a new overview of Law No. 014/2026.
+- 31 trilingual Learning Centre articles, including a Gazette-based Law No. 014/2026 guide.
+- Road-sign practice, road-scene practice, timed mock examinations, answer review and locally saved progress.
+- Free local Study Assistant: searches the app's reviewed learning library; no paid AI API key is required.
+- Optional Pi sign-in remains in the Menu; learning remains available without Pi sign-in.
 
-This release refreshes visible branding, PWA theme, mobile home layout and service-worker cache version.
-It preserves the original question, lesson, sign and policy content. Release 5.3.3 moves Pi sign-in into the Menu and includes the server-side verification route.
-The route must be tested on the deployed Vercel project and in Pi Browser before relying on sign-in.
+Official legal basis added:
+- Law No. 014/2026 of 06/03/2026, published in Official Gazette Special issue of 10/03/2026.
+- New lesson page: learning/rwanda-road-traffic-law-014-2026.html.
+- Primary source link points to the Rwanda Law Reform Commission-hosted Official Gazette PDF.
+
+Google services preserved:
+- Google Analytics 4: G-3FP8R0NDZN.
+- AdSense publisher: ca-pub-2666698676518429.
+- ads.txt: google.com, pub-2666698676518429, DIRECT, f08c47fec0942fa0.
+
+Important:
+- No ZIP can guarantee AdSense approval, ad serving, or revenue.
+- Pi sign-in, AdSense delivery, Analytics events and Vercel deployment require live-environment testing.
+- The Study Assistant is a free local search/retrieval helper, not a general-purpose generative AI service.

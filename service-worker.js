@@ -26,7 +26,7 @@
    ========================================================= */
 
 const CACHE_PREFIX = "quizmaster-cache-";
-const CACHE_VERSION = "roadwise-rwanda-road-safety-5.3.3";
+const CACHE_VERSION = "roadwise-rwanda-road-safety-5.4.0";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 /* =========================================================
@@ -40,6 +40,7 @@ const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./learning/rwanda-road-traffic-law-014-2026.html",
   "./quizmaster-kigali-hero.webp",
   "./offline.html",
   "./learning/roadworks-and-temporary-control-guide.html",

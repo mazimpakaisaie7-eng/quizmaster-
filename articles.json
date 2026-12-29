@@ -1,5 +1,5 @@
 {
-  "version": "5.3.0",
+  "version": "5.4.0",
   "language": [
     "en",
     "rw",
@@ -3934,6 +3934,139 @@
       },
       "reading_time_minutes": 4,
       "page_url": "./learning/night-visibility-and-light-use-guide.html"
+    },
+    {
+      "id": "rwanda-road-traffic-law-014-2026",
+      "category": "traffic",
+      "icon": "⚖️",
+      "title": {
+        "rw": "Itegeko N° 014/2026: uko rigenga ikoreshwa ry’umuhanda",
+        "en": "Rwanda Law No. 014/2026: How Road Traffic Is Governed",
+        "fr": "Loi rwandaise n° 014/2026 : règles de circulation routière"
+      },
+      "description": {
+        "rw": "Incamake ishingiye ku Igazeti ya Leta igufasha kumenya uko itegeko rishya riteye n’ingingo zaryo z’ingenzi.",
+        "en": "An Official Gazette-based guide to the structure and main provisions of Rwanda’s current road traffic law.",
+        "fr": "Un guide fondé sur le Journal officiel présentant la structure et les principales dispositions de la loi rwandaise actuelle."
+      },
+      "definition": {
+        "rw": "Itegeko N° 014/2026 ryo ku wa 06/03/2026 ni itegeko rigenga ikoreshwa ry’umuhanda hagamijwe gukumira impanuka zo mu muhanda.",
+        "en": "Law No. 014/2026 of 6 March 2026 is Rwanda’s law governing road traffic with the aim of preventing road traffic accidents.",
+        "fr": "La Loi n° 014/2026 du 6 mars 2026 est la loi rwandaise régissant la circulation routière afin de prévenir les accidents."
+      },
+      "body": {
+        "rw": [
+          "Iri tegeko ryasohotse mu Igazeti ya Leta idasanzwe yo ku wa 10 Werurwe 2026. Ingingo ya 45 ivuga ko ritangira gukurikizwa ku munsi ritangarijweho. Ingingo ya 1 isobanura intego yo gukumira impanuka zo mu muhanda.",
+          "Ingingo ya 4 ivuga ko ibinyabiziga bigendera ku ruhande rw’iburyo. Ingingo ya 5 ikubiyemo uburyo abanyamaguru, ibinyabiziga n’amatungo bigenda mu muhanda; inshingano z’abakoresha umuhanda igihe habaye impanuka; kubahiriza amabwiriza y’umukozi ubifitiye ububasha; imiterere ya tekiniki y’ikinyabiziga; imizigo; igenzura n’ibimenyetso byo mu muhanda.",
+          "Ingingo ya 6–10 zivuga ku kugenzura ikoreshwa ry’umuhanda n’ibikoresho byifashishwa mu kurinda umutekano. Ingingo ya 11–22 zivuga ku kubuza ikinyabiziga kugenda no kugifunga. Ingingo ya 23–28 zivuga ku bashoferi, impushya n’imyitwarire. Ingingo ya 29–32 zivuga ku binyabiziga n’isuzuma rya tekiniki.",
+          "Ingingo ya 33–41 zivuga ku makosa, ibihano byo mu rwego rw’ubutegetsi, uburyo bwo gusaba ko icyemezo gisubirwamo n’uburyo bwo gukurikirana ibyaha. Ingingo ya 43 ivana mu mategeko Itegeko N° 34/87. Ingingo ya 44 ivuga ko itegeko ryateguwe, risuzumwa kandi ryemezwa mu Kinyarwanda."
+        ],
+        "en": [
+          "The Law was published in the Official Gazette, Special issue of 10 March 2026. Article 45 provides that it enters into force on the date of publication. Article 1 states its purpose: governing road traffic to prevent road traffic accidents.",
+          "Article 4 provides for vehicles to use the right-hand side of the road. Article 5 covers the movement of pedestrians, vehicles and animals; road-user duties after a crash; compliance with authorised officers; vehicle technical condition and loading; inspections; and road signs.",
+          "Articles 6–10 address traffic control and safety tools. Articles 11–22 address vehicle immobilisation and impoundment. Articles 23–28 concern drivers, licences and driver conduct. Articles 29–32 concern motor vehicles and technical inspection.",
+          "Articles 33–41 address faults, administrative sanctions, review and appeal, and investigation procedures. Article 43 repeals Law No. 34/87. Article 44 states that the Law was drafted, considered and adopted in Ikinyarwanda."
+        ],
+        "fr": [
+          "La loi a été publiée au Journal officiel, numéro spécial du 10 mars 2026. L’article 45 prévoit son entrée en vigueur à la date de publication. L’article premier précise son objectif : régir la circulation routière afin de prévenir les accidents.",
+          "L’article 4 prévoit la circulation des véhicules du côté droit de la route. L’article 5 porte sur la circulation des piétons, véhicules et animaux ; les obligations après un accident ; le respect des instructions des agents habilités ; l’état technique et le chargement des véhicules ; les contrôles et les panneaux.",
+          "Les articles 6 à 10 traitent du contrôle de la circulation et des équipements de sécurité. Les articles 11 à 22 concernent l’immobilisation et la mise en fourrière. Les articles 23 à 28 concernent les conducteurs, les permis et leur comportement. Les articles 29 à 32 concernent les véhicules et le contrôle technique.",
+          "Les articles 33 à 41 traitent des fautes, sanctions administratives, recours et procédures d’enquête. L’article 43 abroge la Loi n° 34/87. L’article 44 précise que la loi a été initiée, examinée et adoptée en Ikinyarwanda."
+        ]
+      },
+      "key_points": {
+        "rw": [
+          "Itegeko: N° 014/2026 ryo ku wa 06/03/2026.",
+          "Itangazwa: Igazeti ya Leta idasanzwe yo ku wa 10/03/2026.",
+          "Uruhande rw’iburyo: Ingingo ya 4.",
+          "Inshingano z’abakoresha umuhanda n’ibimenyetso: Ingingo ya 5.",
+          "Igihe ritangira gukurikizwa: Ingingo ya 45."
+        ],
+        "en": [
+          "Law: No. 014/2026 of 6 March 2026.",
+          "Publication: Official Gazette, Special issue of 10 March 2026.",
+          "Right-hand traffic: Article 4.",
+          "Road-user duties and signs: Article 5.",
+          "Entry into force: Article 45."
+        ],
+        "fr": [
+          "Loi : n° 014/2026 du 6 mars 2026.",
+          "Publication : Journal officiel, numéro spécial du 10 mars 2026.",
+          "Circulation à droite : article 4.",
+          "Obligations des usagers et panneaux : article 5.",
+          "Entrée en vigueur : article 45."
+        ]
+      },
+      "conclusion": {
+        "rw": "Itegeko risobanurwa neza iyo uhuje ingingo yaryo n’uko ikoreshwa mu buzima busanzwe. Soma inyandiko y’umwimerere mbere yo gufata umwanzuro ku kibazo cy’amategeko.",
+        "en": "Understand the Law by connecting its articles to real road-use situations. Read the official text before reaching a legal conclusion.",
+        "fr": "Comprenez la loi en reliant ses articles aux situations réelles de circulation. Consultez le texte officiel avant toute conclusion juridique."
+      },
+      "quiz_connection": {
+        "rw": "Nyuma yo gusoma, kora imyitozo ku ruhande rw’iburyo, ibyapa, inshingano z’abakoresha umuhanda n’umutekano.",
+        "en": "After reading, practise questions on right-hand traffic, signs, road-user duties and safety.",
+        "fr": "Après la lecture, entraînez-vous sur la circulation à droite, les panneaux, les obligations des usagers et la sécurité."
+      },
+      "sources": [
+        {
+          "title": {
+            "rw": "Igazeti ya Leta: Itegeko N° 014/2026",
+            "en": "Official Gazette: Law No. 014/2026",
+            "fr": "Journal officiel : Loi n° 014/2026"
+          },
+          "publisher": "Rwanda Law Reform Commission / Official Gazette",
+          "url": "https://www.rlrc.gov.rw/fileadmin/user_upload/RLRC/Laws_of_Rwanda_v2/Domestic_laws/Laws_in_force/5._Security/5.2._Security_activities/5.2.2._Road_Traffic_Security/5.2.2.1._Road_traffic__Law_n___014-2026_of_2026.pdf"
+        },
+        {
+          "title": {
+            "rw": "Amasoko y’Igazeti ya Leta",
+            "en": "Official Gazette resources",
+            "fr": "Ressources du Journal officiel"
+          },
+          "publisher": "Rwanda National Police",
+          "url": "https://www.police.gov.rw/resources/official-gazette"
+        }
+      ],
+      "learning_objectives": {
+        "rw": [
+          "Kumenya itariki n’intego by’itegeko.",
+          "Gusobanura ingingo ya 4 n’iya 5.",
+          "Kumenya aho wasomera itegeko ry’umwimerere."
+        ],
+        "en": [
+          "Identify the Law’s date and purpose.",
+          "Explain Articles 4 and 5 at a high level.",
+          "Locate the official text."
+        ],
+        "fr": [
+          "Identifier la date et l’objet de la loi.",
+          "Expliquer les articles 4 et 5 dans leurs grandes lignes.",
+          "Trouver le texte officiel."
+        ]
+      },
+      "real_world_activity": {
+        "rw": "Reba ibyapa n’ibimenyetso mu muhanda uri hafi yawe, wandike ibyo usobanukiwe, hanyuma ugereranye n’ingingo z’itegeko n’amabwiriza yemewe.",
+        "en": "Observe road signs and markings from a safe place, note what they communicate, then compare your understanding with the Law and official rules.",
+        "fr": "Observez les panneaux et marquages depuis un endroit sûr, notez leur signification puis comparez avec la loi et les règles officielles."
+      },
+      "reflection_questions": {
+        "rw": [
+          "Kuki itegeko rigaragaza uruhande rw’iburyo?",
+          "Ni izihe nshingano z’abakoresha umuhanda zivugwa mu ngingo ya 5?",
+          "Kuki ari ngombwa gusoma Igazeti ya Leta aho kwishingikiriza ku ncamake gusa?"
+        ],
+        "en": [
+          "Why does the Law specify the right-hand side?",
+          "What road-user duties are included in Article 5?",
+          "Why should a learner consult the Official Gazette rather than rely only on a summary?"
+        ],
+        "fr": [
+          "Pourquoi la loi précise-t-elle la circulation à droite ?",
+          "Quelles obligations des usagers sont prévues à l’article 5 ?",
+          "Pourquoi consulter le Journal officiel plutôt que de se fier uniquement à un résumé ?"
+        ]
+      },
+      "reading_time_minutes": 8
     }
   ],
   "content_note": {

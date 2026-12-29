@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "language": [
     "en",
     "rw",
@@ -1036,6 +1036,48 @@
         "en": "At night, drive at a speed that matches the distance you can see and the time you need to react.",
         "rw": "Nijoro, hitamo umuvuduko ujyanye n'intera ubona n'igihe ukeneye kugira ngo witware.",
         "fr": "La nuit, adaptez votre vitesse à la distance visible et au temps nécessaire pour réagir."
+      }
+    },
+    {
+      "id": "rwanda-road-traffic-law-014-2026",
+      "category": "rwanda-road-law",
+      "title": {
+        "rw": "Gusobanukirwa Itegeko N° 014/2026 rigenga ikoreshwa ry’umuhanda",
+        "en": "Understanding Rwanda Law No. 014/2026 on Road Traffic",
+        "fr": "Comprendre la Loi rwandaise n° 014/2026 sur la circulation routière"
+      },
+      "summary": {
+        "rw": "Menya intego, imiterere n’ingingo z’ingenzi z’itegeko rishya rigenga ikoreshwa ry’umuhanda mu Rwanda.",
+        "en": "Learn the purpose, structure and key subject areas of Rwanda’s current road traffic law.",
+        "fr": "Découvrez l’objet, la structure et les principaux thèmes de la loi rwandaise actuelle sur la circulation routière."
+      },
+      "points": {
+        "rw": [
+          "Itegeko N° 014/2026 ryo ku wa 06/03/2026 ryasohotse mu Igazeti ya Leta idasanzwe yo ku wa 10/03/2026. Ingingo ya 45 ivuga ko ritangira gukurikizwa ku munsi ryatangarijweho.",
+          "Ingingo ya 1 igaragaza intego yo kugenga ikoreshwa ry’umuhanda hagamijwe gukumira impanuka.",
+          "Ingingo ya 4 ivuga ko ibinyabiziga bigendera ku ruhande rw’iburyo. Ingingo ya 5 ikubiyemo imyitwarire y’abakoresha umuhanda, inshingano nyuma y’impanuka, amabwiriza y’ababifitiye ububasha, imiterere ya tekiniki, imizigo, igenzura n’ibimenyetso byo mu muhanda.",
+          "Ingingo ya 11–22 zivuga ku kubuza ikinyabiziga kugenda no kugifunga. Ingingo ya 23–28 zivuga ku bashoferi n’impushya. Ingingo ya 29–32 zivuga ku binyabiziga. Ingingo ya 33–41 zivuga ku makosa, ibihano n’uburyo bwo kubikurikirana.",
+          "Ingingo ya 43 ivana mu mategeko Itegeko N° 34/87. Ingingo ya 44 ivuga ku rurimi rw’itegeko, naho iya 45 ikavuga igihe ritangira gukurikizwa."
+        ],
+        "en": [
+          "Law No. 014/2026 of 6 March 2026 was published in the Official Gazette, Special issue of 10 March 2026. Article 45 says it enters into force on the date of publication.",
+          "Article 1 states that the Law governs road traffic to prevent road traffic accidents.",
+          "Article 4 establishes right-hand traffic. Article 5 covers road-user movement and duties, responsibilities after crashes, authorised officers’ instructions, vehicle technical condition and loading, inspections and road signs.",
+          "Articles 11–22 address vehicle immobilisation and impoundment. Articles 23–28 regulate drivers and licences. Articles 29–32 concern motor vehicles. Articles 33–41 cover faults, sanctions and related procedures.",
+          "Article 43 repeals Law No. 34/87. Article 44 addresses the language of the Law, and Article 45 sets its entry into force."
+        ],
+        "fr": [
+          "La Loi n° 014/2026 du 6 mars 2026 a été publiée au Journal officiel, numéro spécial du 10 mars 2026. L’article 45 prévoit son entrée en vigueur à la date de publication.",
+          "L’article premier indique que la loi régit la circulation routière afin de prévenir les accidents.",
+          "L’article 4 établit la circulation à droite. L’article 5 porte sur les usagers, leurs obligations après un accident, les instructions des agents habilités, l’état technique et le chargement des véhicules, les contrôles et les panneaux.",
+          "Les articles 11 à 22 concernent l’immobilisation et la mise en fourrière. Les articles 23 à 28 réglementent les conducteurs et les permis. Les articles 29 à 32 concernent les véhicules. Les articles 33 à 41 traitent des fautes, sanctions et procédures.",
+          "L’article 43 abroge la Loi n° 34/87. L’article 44 concerne la langue de la loi et l’article 45 fixe son entrée en vigueur."
+        ]
+      },
+      "takeaway": {
+        "rw": "Igihe wiga itegeko, banza urebe ingingo nyayo mu Igazeti ya Leta; incamake y’isomo ntisimbura inyandiko yemewe.",
+        "en": "When studying the Law, check the exact article in the Official Gazette; a lesson summary is not a substitute for the official text.",
+        "fr": "Pour étudier la loi, consultez l’article exact dans le Journal officiel ; un résumé pédagogique ne remplace pas le texte officiel."
       }
     }
   ],

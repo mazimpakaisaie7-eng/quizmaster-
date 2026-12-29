@@ -15,11 +15,51 @@
   let lastFocus = null;
   const language = () => {
     try {
-      return (localStorage.getItem('quizmasterLanguage') || 'rw').toLowerCase() === 'en' ? 'en' : 'rw';
+      const saved = (localStorage.getItem('quizmasterLanguage') || 'rw').toLowerCase();
+      return ['rw','en','fr'].includes(saved) ? saved : 'rw';
     } catch (_) {
       return 'rw';
     }
   };
+
+  function applyTutorLocale() {
+    const lang = language();
+    const copy = {
+      rw: {
+        heading:'🤖 Umufasha w’amasomo',
+        description:'Baza ku mategeko y’umuhanda, ibyapa n’amasomo. Umufasha ashakisha mu masomo yagenzuwe ari muri uru rubuga.',
+        label:'Andika ikibazo', placeholder:'Urugero: Icyapa cya STOP gisobanura iki?',
+        send:'Shaka igisubizo', close:'Funga umufasha',
+        quick:[['Ibyapa biburira','Ibyapa biburira'],['Amatara yo mu muhanda','Amatara yo mu muhanda'],['Kwambuka umuhanda','Kwambuka umuhanda'],['Itegeko rishya 2026','Itegeko N° 014/2026']]
+      },
+      en: {
+        heading:'🤖 Road Rules Study Assistant',
+        description:'Ask about Rwanda road rules, traffic signs and lessons. The assistant searches the reviewed learning library included in this app.',
+        label:'Ask a question', placeholder:'Example: What does a STOP sign mean?',
+        send:'Find an answer', close:'Close assistant',
+        quick:[['Warning signs','warning road signs'],['Traffic lights','traffic lights'],['Pedestrian crossing','pedestrian crossing'],['2026 road law','Law 014/2026']]
+      },
+      fr: {
+        heading:'🤖 Assistant d’apprentissage routier',
+        description:'Posez vos questions sur le code de la route rwandais, les panneaux et les leçons. L’assistant recherche dans les ressources vérifiées de cette application.',
+        label:'Saisissez une question', placeholder:'Exemple : que signifie un panneau STOP ?',
+        send:'Rechercher', close:'Fermer l’assistant',
+        quick:[['Panneaux de danger','panneaux de danger'],['Feux de circulation','feux de circulation'],['Passage piéton','passage piéton'],['Loi routière 2026','Loi 014/2026']]
+      }
+    }[lang];
+    const setText = (id, value) => { const el=$(id); if(el) el.textContent=value; };
+    setText('qmTutorHeading',copy.heading);
+    setText('qmTutorDescription',copy.description);
+    setText('qmTutorLabel',copy.label);
+    setText('qmTutorSend',copy.send);
+    const input=$('qmTutorInput'); if(input) input.placeholder=copy.placeholder;
+    const close=$('qmTutorClose'); if(close) close.setAttribute('aria-label',copy.close);
+    if(ui.quick){
+      [...ui.quick.querySelectorAll('button[data-query]')].forEach((b,i)=>{
+        if(copy.quick[i]){b.textContent=copy.quick[i][0];b.dataset.query=copy.quick[i][1];}
+      });
+    }
+  }
   const value = (obj, key, lang) => { const raw=obj?.[key]; if(raw && typeof raw==='object' && !Array.isArray(raw)) return raw[lang] ?? raw.en ?? ''; if(lang==='rw' && obj?.[key+'_rw']) return obj[key+'_rw']; return raw ?? ''; };
   const clean = v => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9\s']/g, ' ').replace(/\s+/g, ' ').trim();
   const words = s => [...new Set(clean(s).split(' ').filter(w => w.length > 2))];
@@ -54,9 +94,10 @@
       (s||[]).forEach(x=>add('sign',x,lang));
       (l.lessons||[]).forEach(x=>add('lesson',x,lang));
       ready=true;
-      ui.status.textContent = lang==='rw' ? `Umufasha yiteguye: amasoko ${records.length} yo kwigiraho.` : `Study helper ready: ${records.length} learning references loaded.`;
+      ui.status.textContent = lang==='rw' ? `Umufasha yiteguye: amasoko ${records.length} yo kwigiraho.` : lang==='fr' ? `Assistant prêt : ${records.length} ressources pédagogiques chargées.` : `Study helper ready: ${records.length} learning references loaded.`;
     } catch (e) {
-      ui.status.textContent = language()==='rw' ? 'Amakuru yo kwigiraho ntiyafungutse. Ongera ugerageze internet cyangwa refresh.' : 'Learning files could not be loaded. Refresh and try again.';
+      const lang=language();
+      ui.status.textContent = lang==='rw' ? 'Amakuru yo kwigiraho ntiyafungutse. Ongera ugerageze internet cyangwa refresh.' : lang==='fr' ? 'Les ressources pédagogiques ne sont pas accessibles. Actualisez la page et réessayez.' : 'Learning files could not be loaded. Refresh and try again.';
     } finally {
       loading = false;
     }
@@ -74,9 +115,9 @@
     return parts.join(' ').trim();
   }
   function answer(query) {
-    if (!ready) { ui.results.textContent = language()==='rw'?'Tegereza amasomo abanze gufunguka.':'Please wait for the learning library to load.'; return; }
+    if (!ready) { const l=language(); ui.results.textContent = l==='rw'?'Tegereza amasomo abanze gufunguka.':l==='fr'?'Veuillez attendre le chargement des ressources.':'Please wait for the learning library to load.'; return; }
     const lang=language(), terms=words(query);
-    if (!terms.length) { ui.results.textContent=lang==='rw'?'Andika ikibazo kirimo amagambo make asobanura icyo ushaka kumenya.':'Type a question with a few topic words.'; return; }
+    if (!terms.length) { ui.results.textContent=lang==='rw'?'Andika ikibazo kirimo amagambo make asobanura icyo ushaka kumenya.':lang==='fr'?'Saisissez quelques mots décrivant ce que vous souhaitez apprendre.':'Type a question with a few topic words.'; return; }
     const ranked=records.map(r=>{
       let score=0;
       const title=clean(recordTitle(r,lang)), hay=r.hay;
@@ -94,11 +135,12 @@
       const card=document.createElement('article'); card.className='qm-tutor-result';
       const title=recordTitle(r,lang);
       const h=document.createElement('h3'); h.textContent=title; card.append(h);
-      const label=document.createElement('span'); label.className='qm-tutor-tag'; label.textContent=({question:lang==='rw'?'Ikibazo cyo kwitoza':'Practice question',article:lang==='rw'?'Learning Centre':'Learning Centre',sign:lang==='rw'?'Icyapa':'Road sign',lesson:lang==='rw'?'Isomo':'Lesson'})[r.type]; card.append(label);
+      const labels={rw:{question:'Ikibazo cyo kwitoza',article:'Isomo rirerire',sign:'Icyapa',lesson:'Isomo'},en:{question:'Practice question',article:'Learning Centre',sign:'Road sign',lesson:'Lesson'},fr:{question:'Question pratique',article:'Centre d’apprentissage',sign:'Panneau',lesson:'Leçon'}};
+      const label=document.createElement('span'); label.className='qm-tutor-tag'; label.textContent=labels[lang][r.type]; card.append(label);
       if(r.type==='sign' && r.item.image){const img=document.createElement('img');img.src=r.item.image;img.alt=title;img.loading='lazy';card.append(img);}
       if(r.type==='question'){
         const correct=value(r.item,'answer',lang); const explanation=value(r.item,'explanation',lang);
-        const p=document.createElement('p');p.textContent=lang==='rw'?'Igisubizo cy’icyo kibazo: ':'Answer: '; const strong=document.createElement('strong');strong.textContent=correct;p.append(strong);card.append(p);
+        const p=document.createElement('p');p.textContent=lang==='rw'?'Igisubizo cy’icyo kibazo: ':lang==='fr'?'Réponse : ':'Answer: '; const strong=document.createElement('strong');strong.textContent=correct;p.append(strong);card.append(p);
         if(explanation){const e=document.createElement('p');e.textContent=explanation;card.append(e);}
       } else {
         const body=recordBody(r.item,lang);
@@ -114,6 +156,7 @@
   }
   function open(){
     lastFocus = document.activeElement;
+    applyTutorLocale();
     ui.modal.hidden = false;
     document.body.classList.add('qm-tutor-open');
     ui.input.focus();
@@ -148,5 +191,6 @@
       }
     }
   });
+  applyTutorLocale();
   load();
 })();

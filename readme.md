@@ -1,4 +1,4 @@
-# RoadWise Rwanda — Road Safety Edition 5.3.3
+# RoadWise Rwanda — Rwanda Road Traffic Academy 5.4.0
 
 A mobile-friendly, trilingual road-safety learning PWA focused exclusively on road rules, traffic signs and safer road use.
 
@@ -6,14 +6,16 @@ A mobile-friendly, trilingual road-safety learning PWA focused exclusively on ro
 - 577 original road-safety quiz questions in English and Kinyarwanda.
 - 54 questions have complete French translations; French quiz mode uses only these fully translated questions.
 - 100 illustrated road signs with English, Kinyarwanda and French names and explanations.
-- 25 structured road-safety lessons in English, Kinyarwanda and French.
-- 30 original Learning Centre articles in all three languages, with explanations, key points, learning objectives, practical activities and reflection questions.
+- 26 structured road-safety and road-law lessons in English, Kinyarwanda and French.
+- 31 original Learning Centre articles in all three languages, with explanations, key points, learning objectives, practical activities and reflection questions.
 - Road-sign practice, road-scene practice, timed mock examinations, answer review and locally saved progress.
+
+- New trilingual learning guide based on Rwanda Law No. 014/2026 of 06/03/2026, published 10/03/2026.
 
 ## Main features
 - Simple mobile-first home screen and clear language selection.
 - English, Kinyarwanda and French content.
-- Optional Pi Mainnet sign-in; learning and quizzes remain available without Pi sign-in.
+- Optional Pi sign-in; learning and quizzes remain available without Pi sign-in.
 - Offline-capable Progressive Web App with automatic cache-version updates.
 - Privacy, Terms, About, Contact and Editorial Policy pages.
 
@@ -47,3 +49,14 @@ This release includes `api/pi/verify.js`. It accepts POST requests only, reads t
 
 No ZIP can guarantee Google AdSense approval, ad serving or revenue. Check the live pages, policies,
 ads.txt, Google account status and applicable privacy requirements before requesting another review.
+
+
+## 5.4.0 release notes
+- Updated the home screen to a clean orange, white and green road-academy design.
+- Added a trilingual, Official Gazette-based guide to Law No. 014/2026.
+- Added the new law guide to the lesson and article libraries and the offline app shell.
+- Improved French-language support in the free local Study Assistant.
+- Removed accidental archive noise and duplicate root-level road-sign SVG files; canonical artwork remains in `road-signs/`.
+- Preserved Pi sign-in in the Menu, Google Analytics 4, the AdSense publisher loader and `ads.txt`.
+
+The local Study Assistant searches reviewed app content. It does not call a paid AI API and should not be described as unrestricted generative AI.
